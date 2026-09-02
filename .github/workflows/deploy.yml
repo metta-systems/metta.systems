@@ -11,8 +11,9 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install Zola
-        run: |
-          sudo snap install --edge zola
+        uses: taiki-e/install-action@v2
+        with:
+          tool: zola@0.23.4
       - name: Run Zola
         run: |
           zola build
