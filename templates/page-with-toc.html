@@ -1,5 +1,4 @@
 {% extends "base.html" %}
-{% import "macros/post.html" as post %}
 
 {% block title %}
     {% if page.title %}
@@ -10,5 +9,5 @@
 {% endblock title %}
 
 {% block content %}
-{{ post::show(post=page, link=false, read_more=false, toc_depth=2) }}
+{{<post post={page} link={false} read_more={false} toc_depth={2} config />}}
 {% endblock content %}

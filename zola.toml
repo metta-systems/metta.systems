@@ -16,13 +16,10 @@ taxonomies = [{ name = "tags" }, { name = "category", render = false }]
 generate_feeds = true
 feed_filenames = ["atom.xml", "rss.xml"]
 
-[markdown]
-highlight_code = true
-highlight_theme = "css"
-highlight_themes_css = [
-    { theme = "base16-ocean-dark", filename = "css/syntax-theme-dark.css" },
-    { theme = "gruvbox-light", filename = "css/syntax-theme-light.css" },
-]
+[markdown.highlighting]
+theme = "Woopwoop"
+style = "class"
+extra_themes = ["extra/modernist_theme.json"]
 
 [extra]
 # Put all your custom variables here

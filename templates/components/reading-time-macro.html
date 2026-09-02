@@ -1,4 +1,4 @@
-{% macro reading_time(post) %}
+{% component reading_time(post) %}
     {% if post.reading_time == 0 %}
         less than a minute
     {% elif post.reading_time == 1 %}
@@ -6,4 +6,4 @@
     {% else %}
         {{ post.reading_time }} minutes
     {% endif %}
-{% endmacro reading_time %}
+{% endcomponent reading_time %}

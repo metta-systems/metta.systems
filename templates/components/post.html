@@ -1,4 +1,4 @@
-{% macro show(post, link, read_more, toc_depth) %}
+{% component post(post, link, read_more, toc_depth, config) %}
 
 {% if post.taxonomies %}
 {% if not post.taxonomies.category %}
@@ -28,14 +28,14 @@
             {% endif %}
         </column>
         <column>
-            <span class="post-date">{{ post_meta::show(post=post) }}</span>
+            <span class="post-date">{{<post.meta post config />}}</span>
         </column>
     </post-header>
     {% if toc_depth > 0 %}
     <div class="post-toc">
-        {% if page.toc %}
+        {% if post.toc %}
             <ul>
-            {% for h1 in page.toc %}
+            {% for h1 in post.toc %}
                 <li>
                     <a href="{{ h1.permalink | safe }}">{{ h1.title }}</a>
                     {% if toc_depth > 1 %}
@@ -78,4 +78,4 @@
 {% include "partial/comments.html" %}
 {% endif %}
 
-{% endmacro show %}
+{% endcomponent post %}
