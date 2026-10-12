@@ -1,0 +1,35 @@
+{% extends "products/Vesper/base.html" %}
+
+{% block title %}
+    {{ section.title }}
+{% endblock title %}
+
+{% block content %}
+    <section class="hero">
+        <h1>{{ section.title }}</h1>
+        <p>{{ section.description }}</p>
+    </section>
+
+    <section class="intro">
+        {{ section.content | safe }}
+    </section>
+
+    <section class="pages">
+        {% for page in section.pages %}
+            <a href="{{ page.permalink }}">
+                <h2>{{ page.title }}</h2>
+                <p>{{ page.description }}</p>
+            </a>
+        {% endfor %}
+    </section>
+
+    <section class="subsections">
+        {% for path in section.subsections %}
+            {% set child = get_section(path=path) %}
+            <a href="{{ child.permalink }}">
+                <h2>{{ child.title }}</h2>
+                <p>{{ child.description }}</p>
+            </a>
+        {% endfor %}
+    </section>
+{% endblock content %}

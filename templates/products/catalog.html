@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>{{ section.title }}</h1>
+
+    {{ section.content | safe }}
+
+    <div class="product-grid">
+        {% for path in section.subsections %}
+            {% set product = get_section(path=path) %}
+
+            <a class="product-card"
+               href="{{ product.permalink }}">
+
+                <img src="{{ product.permalink }}{{ product.extra.logo }}"
+                     alt="{{ product.title }}">
+
+                <h2>{{ product.title }}</h2>
+                <p>{{ product.extra.tagline }}</p>
+                <p>{{ product.description }}</p>
+            </a>
+
+        {% endfor %}
+    </div>
+{% endblock content %}
