@@ -1,0 +1,63 @@
+/* Products, journal and everything unbranded: cream paper, navy ink, fjord painting. */
+:root {
+    --gutter: max(20px, calc((100% - 1120px) / 2));
+    --body: "Noto Sans", "Segoe UI", sans-serif;
+    --ui: "Noto Sans", "Segoe UI", sans-serif;
+    --display: "Source Serif 4", Georgia, serif;
+    --subtitle: "Noto Sans", sans-serif;
+    --paper: #fdf8ef; --panel: #f5eddd; --ink: #0b1a4a; --heading: #07135a; --subtitle-ink: #07135a;
+    --link: #0a32d0; --line: #a9bbdc; --rule: #3558b8; --accent: #fbc600; --hover: #f3ecdd; --tab-ink: #07135a;
+    --header-paper: transparent; --header-ink: #07135a;
+    --footer-paper: transparent; --footer-ink: #07135a; --footer-rule: 0;
+    --mark-front: #00218e; --mark-light: #fff07a; --mark-side: #fddd1f; --mark-line: #07135a;
+    --button-ink: #07135a; --button-paper: var(--paper); --button-line: #07135a;
+    --primary-ink: #fff; --primary-paper: linear-gradient(#0a3fd6, #0427a8); --primary-line: #0427a8;
+    --entry-ink: #07135a; --entry-weight: 600;
+    --code-ink: #07135a; --code-paper: #e6ecf8; --quote-paper: #e4ecfa; --quote-ink: #07135a;
+    --tag-ink: #fff; --tag-paper: #2a4fb5;
+}
+
+.catalog-page .hero {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, var(--paper) 41%, transparent 64%), url("/images/design/products-hero.webp") right center / auto 100% no-repeat;
+    background-size: auto, max(60%, 620px) 112%;
+}
+.catalog-page .hero h1 { font-family: var(--ui); font-size: clamp(42px, 5.4vw, 66px); }
+.catalog-page .hero .lede { max-width: 23em; font-size: 18px; }
+
+.catalog-card { display: grid; grid-template-columns: 200px minmax(0, 1fr) 240px 40px; align-items: center; gap: 30px; padding: 14px 0; border-bottom: 2px solid var(--rule); color: var(--ink); }
+.catalog-card:last-child { border: 0; }
+.catalog-card:hover .card-arrow { transform: translateX(6px); }
+.catalog-card img { height: 138px; width: auto; max-width: 100%; justify-self: center; object-fit: contain; }
+.catalog-card > div { padding-left: 40px; border-left: 1px solid var(--rule); }
+.catalog-card h3 { margin: 0; font: 700 32px/1.15 var(--ui); }
+.catalog-card em { font-size: 21px; color: var(--heading); }
+.catalog-card p { margin: 6px 0 0; max-width: 24em; }
+.card-arrow { color: #f2b800; font-size: 36px; transition: transform 0.15s; }
+
+.foundation { grid-template-columns: 1fr 2fr; align-items: center; }
+.foundation .features img { height: 58px; }
+.foundation .features h3 { font: 700 17px/1.3 var(--ui); }
+.foundation .features p { font-size: 14px; }
+.foundation .features article { padding: 0 8px; }
+.catalog-journal { grid-template-columns: 1fr 1fr; }
+.catalog-journal > img { width: 100%; border-radius: 6px; }
+
+.catalog-page .scenery, .journal-page .scenery { aspect-ratio: 1020 / 44; background-image: url("/images/design/products-mountains.webp"); mix-blend-mode: multiply; }
+.journal-index { max-width: 900px; margin: 0 auto; }
+
+@media (max-width: 900px) {
+    .catalog-card { grid-template-columns: 120px minmax(0, 1fr) 30px; gap: 16px; }
+    .catalog-card .card-scene { display: none; }
+    .catalog-card img { height: 96px; }
+    .catalog-card > div { padding-left: 18px; }
+}
+@media (max-width: 640px) {
+    .catalog-page .hero { display: block; padding-top: 16px; padding-bottom: 54vw; background: linear-gradient(var(--paper), transparent 12%) 0 100% / 100% 51vw no-repeat, url("/images/design/products-hero.webp") right bottom / 100% auto no-repeat; }
+    .catalog-card { grid-template-columns: 84px minmax(0, 1fr) 20px; gap: 10px; }
+    .catalog-card h3 { font-size: 25px; }
+    .catalog-card em { font-size: 18px; }
+    .card-arrow { font-size: 26px; }
+}

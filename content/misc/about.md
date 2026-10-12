@@ -1,9 +1,8 @@
 +++
-date = 2009-12-30
-title = "About"
-[taxonomies]
-category = ["notes"]
-tags = ["exocortex","metta","blog-meta"]
+title "About"
+date "2009-12-30"
+layout "/journal/_layout.html"
+tags "exocortex" "metta" "blog-meta"
 +++
 > To dream a dream as big\
 As big could ever dream to be\

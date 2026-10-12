@@ -1,0 +1,12 @@
+{% extends "_base.html" %}
+
+{% block content %}
+<section class="hero band">
+    <div class="hero-copy">
+        <h1>404</h1>
+        <p class="subtitle">Page not found</p>
+        <p class="lede">Sorry, we've misplaced that URL or it's pointing to something that doesn't exist.</p>
+        <div class="button-row"><a class="button primary" href="{{ site.base_url }}">Head back home</a> to try finding it again.</div>
+    </div>
+</section>
+{% endblock content %}

@@ -1,0 +1,12 @@
+{% from "_tags_meta.html" import tags_meta %}
+{% from "_reading_time.html" import reading_time %}
+
+{% macro post_meta(_post) %}
+
+{% if _post.draft %}Unpublished draft{% elif _post.date %}{{ _post.date | date("%-d. %B %Y") }}{% endif %} &middot;
+{{ reading_time(_post) }} read &middot; <a class="meta"
+    href="#comments">Comments</a>
+<br />
+{{ tags_meta(_post) }}
+
+{% endmacro %}

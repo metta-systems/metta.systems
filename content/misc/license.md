@@ -1,10 +1,9 @@
 +++
-date = 2017-01-18
-title = "License"
-description = "License for the contents of this website and blog"
-[taxonomies]
-category = ["notes"]
-tags = ["blog-meta"]
+title "License"
+description "License for the contents of this website and blog"
+date "2017-01-18"
+layout "/journal/_layout.html"
+tags "blog-meta"
 +++
 ### Content license
 

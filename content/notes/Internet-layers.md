@@ -1,9 +1,8 @@
 +++
-date = 2016-03-07
-title = "Слои интернетов"
-[taxonomies]
-category = ["notes"]
-tags = ["metta"]
+title "Слои интернетов"
+date "2016-03-07"
+tags "metta"
+aliases "/notes/internet-layers/"
 +++
 (беркус: я болдом выделяю понравившуюся терминологию, чтобы было за что зацепиться)
 

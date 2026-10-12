@@ -1,0 +1,17 @@
+{% extends "products/Metta/_base.html" %}
+
+{% block title %}{% include "_document_title.html" %} — Mettā{% endblock title %}
+
+{% block content %}
+<div class="band prose">
+    {% set product = page_by_path("/products/Metta/") %}
+    <nav class="document-trail" aria-label="Breadcrumb"><a href="{{ product.url }}">Mettā</a> / {% include "_document_title.html" %}</nav>
+    <article class="window">
+        <h1 class="window-tab">{% include "_document_title.html" %}</h1>
+        <div class="window-body">
+        {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+        {{ content }}
+        </div>
+    </article>
+</div>
+{% endblock content %}

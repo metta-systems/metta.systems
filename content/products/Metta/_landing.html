@@ -1,0 +1,54 @@
+{% extends "products/Metta/_base.html" %}
+
+{% block title %}{{ page.title }}{% endblock title %}
+{% block body_class %}product-page metta-page has-scenery{% endblock body_class %}
+
+{% block content %}
+<section class="hero band">
+    <div class="hero-copy">
+        <h1>{{ page.title }}</h1>
+        <p class="subtitle">{{ page.extra.subtitle }}</p>
+        <p class="lede">{{ page.description }}</p>
+        <div class="button-row"><a class="button primary" href="#documentation">Documentation</a><a class="button" href="#design">System Design</a></div>
+    </div>
+</section>
+
+<section class="band">
+    <div class="columns metta-intro">
+        <div><h2>A capability-oriented OS for a decentralized world.</h2><p>{{ page.description }}</p></div>
+        <img class="on-paper" src="/images/design/metta-workstation.webp" alt="" />
+        <ul class="check-list"><li>Small and composable core</li><li>Explicit authority and isolation</li><li>Designed for distributed systems</li></ul>
+    </div>
+    <div class="features">
+        <article><img class="on-paper" src="/images/design/metta-capabilities.webp" alt="" /><h3>Capabilities</h3><p>Explicit authority and fine-grained control over resources.</p></article>
+        <article><img class="on-paper" src="/images/design/metta-composability.webp" alt="" /><h3>Composability</h3><p>A flexible foundation with clear, minimal interfaces.</p></article>
+        <article><img class="on-paper" src="/images/design/metta-distributed.webp" alt="" /><h3>Distributed</h3><p>Built to span devices and network boundaries from the start.</p></article>
+        <article><img class="on-paper" src="/images/design/metta-usable.webp" alt="" /><h3>Usable</h3><p>A focused, efficient desktop experience for everyday use.</p></article>
+    </div>
+</section>
+
+<section class="band">
+    <div class="columns metta-columns">
+        <div class="window" id="design">
+            <h2 class="window-tab">System Design</h2>
+            <div class="window-body system-design">
+                <div class="layer">Applications</div><div class="layer">System Services</div>
+                <div class="kernel">Vesper Kernel</div>
+                <div><b>Capabilities</b><small>(authority)</small></div><div><b>Objects</b><small>(resources)</small></div><div><b>Schedulers</b><small>(time, budget)</small></div>
+            </div>
+        </div>
+        <div class="window">
+            <h2 class="window-tab">In this section</h2>
+            <div class="window-body">{{ content }}</div>
+        </div>
+    </div>
+    <div class="columns metta-columns">
+        <div class="window" id="documentation">
+            <h2 class="window-tab">Documentation</h2>
+            <div class="window-body">{% include "_document_list.html" %}</div>
+        </div>
+        <div><h2 class="ruled">From the Journal</h2>{% include "_journal_list.html" %}</div>
+    </div>
+</section>
+<div class="scenery" aria-hidden="true"></div>
+{% endblock content %}

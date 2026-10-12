@@ -1,0 +1,8 @@
+{% extends "_base.html" %}
+{% from "_post.html" import post_body %}
+
+{% block content %}
+<div class="band prose">
+{{ post_body(page, content, previous, next, link=false, read_more=false, toc_depth=0) }}
+</div>
+{% endblock content %}

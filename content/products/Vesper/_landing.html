@@ -1,0 +1,58 @@
+{% extends "products/Vesper/_base.html" %}
+
+{% block title %}{{ page.title }}{% endblock title %}
+{% block body_class %}product-page vesper-page has-scenery{% endblock body_class %}
+
+{% block content %}
+<section class="hero band">
+    <div class="hero-copy">
+        <img class="on-dark" src="/images/design/vesper-cubes.webp" alt="" />
+        <div>
+            <h1>{{ page.title }}</h1>
+            <p class="subtitle">{{ page.extra.subtitle }}</p>
+            <p class="lede">{{ page.description }}</p>
+        </div>
+    </div>
+</section>
+<div class="band">
+    <nav class="tabs" aria-label="On this page"><a href="#overview" aria-current="true">Overview</a><a href="#architecture">Architecture</a><a href="#documentation">Documentation</a><a href="#kernel">Kernel</a></nav>
+</div>
+
+<section class="band" id="overview">
+    <div class="columns vesper-overview">
+        <div>
+            <div class="vesper-intro">
+                <div>
+                    <h2>A foundational backend for the decentralized world.</h2>
+                    <p>Vesper provides the essential backend building blocks for Mettā and related systems: services, data, coordination, and integration for distributed deployments.</p>
+                    <p>It is designed to be modular, auditable, and straightforward to operate, with a focus on clear boundaries and composable components.</p>
+                </div>
+                <img class="on-dark" src="/images/design/vesper-servers.webp" alt="" />
+            </div>
+            <div class="features">
+                <article><svg viewBox="0 0 48 48"><path d="M24 4 44 14 24 24 4 14ZM4 24l20 10 20-10M4 33l20 10 20-10"/></svg><h3>Modular</h3><p>A set of focused, well-defined services.</p></article>
+                <article><svg viewBox="0 0 48 48"><path d="M24 2l11 6v12l-11 6-11-6V8ZM13 8l11 6 11-6M24 14v12M13 20 2 26v12l11 6 11-6V26M2 26l11 6 11-6M13 32v12M35 20l11 6v12l-11 6-11-6M24 26l11 6 11-6M35 32v12"/></svg><h3>Composable</h3><p>Clear interfaces and boundaries.</p></article>
+                <article><svg viewBox="0 0 48 48"><path d="M24 3 42 9v14c0 11-8 18-18 22C14 41 6 34 6 23V9ZM15 24l7 7 12-14"/></svg><h3>Auditable</h3><p>Designed for transparency and control.</p></article>
+                <article><svg viewBox="0 0 48 48"><path d="M28 20 44 4M32 4h12v12M20 28 4 44M16 44H4V32M20 20 4 4M16 4H4v12M28 28l16 16M32 44h12V32"/></svg><h3>Distributed</h3><p>From a single node to multi-site deployments.</p></article>
+            </div>
+        </div>
+    </div>
+    <details class="chamfer vesper-notes" id="kernel"><summary>Kernel overview and design notes</summary>{{ content }}</details>
+</section>
+
+<section class="band">
+    <div class="columns vesper-columns">
+        <div class="chamfer" id="architecture">
+            <h2 class="ruled">System Architecture</h2>
+            <div class="architecture">
+                <b>Clients</b><span>Desktop</span><span>Laptop</span><span>Mobile</span>
+                <b class="accent">Vesper</b><div class="core"><span>API</span><span>Services</span><span>Data</span></div>
+                <b>Storage</b><span>Node</span><span>Node</span><span>Node</span>
+            </div>
+        </div>
+        <div class="chamfer" id="documentation"><h2 class="ruled">Documentation</h2>{% include "_document_list.html" %}</div>
+    </div>
+    <!--aside class="chamfer"><h2>From the Journal</h2>{% include "_journal_list.html" %}</aside-->
+</section>
+<div class="scenery" aria-hidden="true"></div>
+{% endblock content %}

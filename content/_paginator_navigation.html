@@ -1,0 +1,9 @@
+{% if paginator and paginator.total_pages > 1 %}
+<div class="paginator">
+{% if paginator.number != 1 %}<a href="{{ paginator.first_url }}"><i class="lni lni-arrow-left-circle"></i></a>{% endif %}
+{% if paginator.previous_url %}<a href="{{ paginator.previous_url }}"><i class="lni lni-chevron-left-circle"></i></a>{% endif %}
+{{ paginator.number }} of {{ paginator.total_pages }}
+{% if paginator.next_url %}<a href="{{ paginator.next_url }}"><i class="lni lni-chevron-right-circle"></i></a>{% endif %}
+{% if paginator.number != paginator.total_pages %}<a href="{{ paginator.last_url }}"><i class="lni lni-arrow-right-circle"></i></a>{% endif %}
+</div>
+{% endif %}

@@ -1,9 +1,0 @@
-{% component post.meta(post, config) %}
-
-{% if post.draft %}Unpublished draft{% else %}{{ post.date | date(format="%-d. %B %Y") }}{% endif %} &middot;
-{{<reading_time post />}} read{% if config.extra.utterances %} &middot; <a class="meta"
-    href="{{ post.permalink }}#comments">Comments</a>{% endif %}
-<br />
-{{<tags.meta page={post} />}}
-
-{% endcomponent post.meta %}

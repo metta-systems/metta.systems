@@ -1,10 +1,8 @@
 +++
-date = 2025-11-05
-title = "Resumé"
-description = "Resumé page"
-render = true
-in_search_index = false
-template = "resume-with-toc.html"
+title "Resumé"
+description "Resumé page"
+date "2025-11-05"
+layout "_resume-with-toc.html"
 +++
 # Brief
 

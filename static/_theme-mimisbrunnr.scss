@@ -1,0 +1,59 @@
+/* Mímisbrunnr: parchment, leather brown and ink engravings. */
+.mimisbrunnr-page {
+    --body: "Alegreya", Georgia, serif;
+    --display: "Alegreya", Georgia, serif;
+    --subtitle: "Alegreya", Georgia, serif;
+    --paper: #f7e7cf; --panel: #f3dfc2; --ink: #33221a; --heading: #3d1c12; --subtitle-ink: #4a2c1e;
+    --link: #8f1d12; --line: #c8a678; --rule: #a67c49; --accent: #dd9a12; --hover: #f0d9b6; --tab-ink: #7d2b12;
+    --header-paper: linear-gradient(#333a3e, #262d31); --header-ink: #fbf3e4;
+    --footer-paper: #262d31; --footer-ink: #fbf3e4; --footer-rule: 3px solid #a67c49;
+    --mark-front: #e39b0c; --mark-light: #ffe08a; --mark-side: #f9c22e; --mark-line: none;
+    --button-ink: #3d1c12; --button-line: #6b4428;
+    --primary-ink: #fff5e2; --primary-paper: #7d2b12; --primary-line: #5a1c0b;
+    --entry-ink: #33221a; --entry-weight: 400;
+    --code-ink: #5a1c0b; --code-paper: #eed7b3; --quote-paper: #f0d9b6; --quote-ink: #3d1c12;
+    --tag-ink: #fff5e2; --tag-paper: #7d4a2a;
+    font-size: 19px;
+}
+.mimisbrunnr-page .site-header { border-bottom: 3px solid #a67c49; }
+.mimisbrunnr-page .hero { min-height: 400px; display: flex; align-items: center; background: linear-gradient(transparent 88%, var(--paper)), linear-gradient(90deg, var(--paper), transparent 12%), url("/images/design/mimisbrunnr-hero.webp") right center / auto 100% no-repeat; }
+.mimisbrunnr-page .hero-copy { display: flex; align-items: center; gap: 30px; }
+.mimisbrunnr-page .hero-copy img { width: 220px; }
+.mimisbrunnr-page .hero-copy > div { padding-left: 28px; border-left: 1px solid var(--rule); }
+.mimisbrunnr-page .hero h1 { font-size: clamp(42px, 5vw, 66px); }
+.mimisbrunnr-page .hero .subtitle { margin: 2px 0 14px; }
+.mimisbrunnr-page .hero .lede { max-width: 18em; }
+
+.knot { display: flex; align-items: center; gap: 12px; max-width: 280px; margin-top: 18px; color: var(--rule); }
+.knot::before, .knot::after { flex: 1; height: 1px; background: currentColor; content: ""; }
+.knot svg { width: 44px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; }
+
+.mimisbrunnr-overview { grid-template-columns: 2.1fr 1fr; margin-top: 28px; }
+.mimisbrunnr-intro { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; align-items: center; }
+.mimisbrunnr-intro h2 { margin: 0 0 12px; font-size: clamp(29px, 3.2vw, 40px); }
+.mimisbrunnr-page .features article { padding: 0 12px; }
+
+/* Double rule with knotwork in each corner. */
+.frame { position: relative; padding: 28px 30px; border: 1px solid var(--rule); outline: 1px solid var(--line); outline-offset: -6px; }
+.frame::before, .frame::after { position: absolute; left: -1px; right: -1px; height: 24px; background: url("/images/design/mimisbrunnr-corner.webp") left top no-repeat, url("/images/design/mimisbrunnr-corner-right.webp") right top no-repeat; mix-blend-mode: multiply; pointer-events: none; content: ""; }
+.frame::before { top: -1px; }
+.frame::after { bottom: -1px; transform: rotate(180deg); }
+.frame > h2 { margin: 0 0 12px; font-size: 30px; }
+
+.parchment-quote { display: grid; grid-template-columns: 240px 1fr; align-items: center; gap: 34px; max-width: 800px; margin: 36px 0 0; padding: 14px 30px; color: var(--quote-ink); background: var(--quote-paper); border-radius: 2px; box-shadow: 0 0 0 1px var(--line), inset 0 0 40px rgba(166, 124, 73, 0.25); font-style: italic; }
+.parchment-quote p { margin: 0; text-align: left; font-size: 25px; line-height: 1.35; }
+.mimisbrunnr-page .scenery { margin-top: 12px; aspect-ratio: 1190 / 146; background-image: linear-gradient(var(--paper), transparent 35%), url("/images/design/mimisbrunnr-forest.webp"); }
+
+@media (max-width: 1000px) {
+    .mimisbrunnr-page .hero { display: block; padding-top: 34px; padding-bottom: 60vw; background-position: 0 0, 0 0, right bottom; background-size: 100% 100%, 0 0, auto 58vw; }
+}
+@media (max-width: 640px) {
+    .mimisbrunnr-page .hero-copy { gap: 12px; }
+    .mimisbrunnr-page .hero-copy img { width: 92px; }
+    .mimisbrunnr-page .hero-copy > div { padding-left: 12px; }
+    .mimisbrunnr-page .hero h1 { font-size: 36px; }
+    .mimisbrunnr-intro, .parchment-quote { grid-template-columns: 1fr; }
+    .mimisbrunnr-intro > img { justify-self: center; }
+    .parchment-quote img { max-width: 200px; }
+    .frame { padding: 24px 20px; }
+}

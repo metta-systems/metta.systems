@@ -1,0 +1,17 @@
+{% extends "products/Mimisbrunnr/_base.html" %}
+
+{% block title %}{% include "_document_title.html" %} — Mímisbrunnr{% endblock title %}
+
+{% block content %}
+<div class="band prose">
+    {% set product = page_by_path("/products/Mimisbrunnr/") %}
+    <nav class="document-trail" aria-label="Breadcrumb"><a href="{{ product.url }}">Mímisbrunnr</a> / {% include "_document_title.html" %}</nav>
+    <article class="frame">
+        <h1 class="ruled">{% include "_document_title.html" %}</h1>
+        <div class="document-body">
+        {% if page.description %}<p>{{ page.description }}</p>{% endif %}
+        {{ content }}
+        </div>
+    </article>
+</div>
+{% endblock content %}

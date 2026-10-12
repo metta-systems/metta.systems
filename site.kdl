@@ -1,0 +1,29 @@
+// Hand-maintained: lives in overlay/ and is copied into place by migration/convert.py.
+
+site {
+    title "Mettā"
+    description "decentralized internets"
+    base-url "https://metta.systems/"
+}
+
+collection "journal" {
+    path "journal"
+    page-size 15
+    rss "rss.xml"
+    atom "atom.xml"
+}
+
+taxonomy "tags"
+
+highlight {
+    theme "Woopwoop"
+    theme-file "themes/modernist_theme.json"
+    stylesheet "giallo.css"
+}
+
+search {
+    output "search_index.en.js"
+    exclude "search.md" "misc"
+}
+
+mermaid

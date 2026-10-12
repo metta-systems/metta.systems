@@ -1,1 +1,5 @@
 public/
+static/processed_images/
+.obsidian/
+target/
+dist/

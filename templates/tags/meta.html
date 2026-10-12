@@ -1,7 +1,0 @@
-{% component tags.meta(page) %}
-{% if page.taxonomies and page.taxonomies.tags %}
-    {% for tag in page.taxonomies.tags | sort %}
-        <a class="label" href="/tags/{{ tag | escape_html }}">{{ tag }}</a>
-    {% endfor %}
-{% endif %}
-{% endcomponent tags.meta %}

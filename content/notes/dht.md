@@ -1,9 +1,7 @@
 +++
-draft = true
-date = 2099-01-01
-title = "DHT"
-[taxonomies]
-category = ["notes"]
+title "DHT"
+date "2099-01-01"
+draft #true
 +++
 In Kademlia each node and each key has a 160 bit id. A key in Kademlia is the hash value of a data object
 (for example a file). The value corresponding to a key is a pointer to the host that has stored the data object.

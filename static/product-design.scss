@@ -1,0 +1,11 @@
+/*
+ * Section identities, after the explorations in _design/:
+ * a shared structure plus one theme each for the catalogue/journal, Mettā, Vesper and Mímisbrunnr.
+ */
+@import url("https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Fira+Code:wght@400;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Source+Serif+4:ital,wght@0,400;0,700;1,400&display=swap");
+
+@import "theme-products";
+@import "shared";
+@import "theme-metta";
+@import "theme-vesper";
+@import "theme-mimisbrunnr";

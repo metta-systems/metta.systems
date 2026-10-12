@@ -1,0 +1,22 @@
+{% extends "_base.html" %}
+
+{% block title %}
+Tag "{{ term.name }}" &middot; {{ site.title }}
+{% endblock title %}
+
+{% block content %}
+<div class="band prose">
+
+<h1>Tag {{ term.name }}</h1>
+<ul>
+    {% for page in term.pages %}
+    <li>{{ page.date | date("%Y-%m-%d") }} &ndash; <a href="{{ page.url }}">{{ page.title }}</a></li>
+    {% endfor %}
+</ul>
+
+<page-nav>
+    <a class="label" href="{{ taxonomy_by_name("tags").url }}">All tags</a>
+</page-nav>
+
+</div>
+{% endblock content %}

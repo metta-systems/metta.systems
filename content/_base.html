@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ site.description }}">
+    <meta name="keywords" content="devlog,blog,metta,decentralised,peer-to-peer,vesper,rust">
+
+    <link rel="profile" href="http://gmpg.org/xfn/11" />
+
+    <title>{% block title %}
+        {% if page and page.title %}
+        {{ page.title }} &middot; {{ site.title }}
+        {% else %}
+        {{ site.title }}
+        {% endif %}
+        {% endblock title %}
+    </title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ asset("modernist.css") }}" />
+    <link rel="stylesheet" href="{{ asset("giallo.css") }}" />
+    <link rel="stylesheet" href="{{ asset("product-design.css") }}" />
+
+    <!-- Icons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ asset("touch-icon-144-precomposed.png")
+        }}" />
+    <link rel="icon" href="{{ asset("favicon.png") }}" />
+
+    {% block rss %}
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ asset("rss.xml") }}">
+    <link rel="alternate" type="application/atom+xml" title="Atom" href="{{ asset("atom.xml") }}">
+    {% endblock %}
+</head>
+
+<body class="{% block body_class %}site-shell{% endblock body_class %}">
+    <div class="container">
+        <header class="site-header">
+            {% block header %}
+            {% include "_header.html" %}
+            {% endblock header %}
+        </header>
+        <section class="site-content">
+            {% block content %}
+            <!-- include your content here -->
+            {% endblock content %}
+        </section>
+        <footer class="site-footer">
+            <div class="wrapper">
+            <p><a class="brand" href="{{ url('/') }}">{% include "_brand_mark.html" %}<span>metta.systems</span></a><em>— decentralized internets</em></p>
+              <nav aria-label="Footer navigation"><a href="{{ url('/') }}">Products</a><a href="{{ url('/journal/index.md') }}">Journal</a><a href="{{ url('/misc/about.md') }}">About</a><a href="{{ url('/misc/license.md') }}">License</a></nav>
+            </div>
+        </footer>
+    </div>
+    {% if code_languages %}
+    <script src="{{ asset("/js/highlight.pack.js") }}"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    {% endif %}
+    {% if "mermaid" in code_languages %}
+    <script type="module">
+      import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+      mermaid.initialize({ startOnLoad: true });
+    </script>
+    {% endif %}
+    {% block scripts %}{% endblock scripts %}
+    <script src="{{ asset("/js/print.js") }}"></script>
+</body>
+
+</html>

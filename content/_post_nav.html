@@ -1,0 +1,11 @@
+<page-nav>
+    {% if previous %}
+        <a class="label" href="{{ previous.url }}"><i class="lni lni-chevron-left-circle"></i> {{ previous.title }}</a>
+    {% endif %}
+
+    <a class="label" href="{{ url("/") }}">home</a>
+
+    {% if next %}
+        <a class="label" href="{{ next.url }}">{{ next.title }} <i class="lni lni-chevron-right-circle"></i></a>
+    {% endif %}
+</page-nav>

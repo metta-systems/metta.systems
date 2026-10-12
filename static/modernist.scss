@@ -1,0 +1,433 @@
+/*
+ *                             888                           d8b          888
+ *                             888                           Y8P          888
+ *                             888                                        888
+ * 88888b.d88b.   .d88b.   .d88888  .d88b.  888d888 88888b.  888 .d8888b  888888
+ * 888 "888 "88b d88""88b d88" 888 d8P  Y8b 888P"   888 "88b 888 88K      888
+ * 888  888  888 888  888 888  888 88888888 888     888  888 888 "Y8888b. 888
+ * 888  888  888 Y88..88P Y88b 888 Y8b.     888     888  888 888      X88 Y88b.
+ * 888  888  888  "Y88P"   "Y88888  "Y8888  888     888  888 888  88888P'  "Y888
+ *
+ * Reverse created from the Modernist theme by orderedlist.
+ * https://github.com/orderedlist/modernist
+ * SCSS reconstruction based on https://github.com/pages-themes/modernist/blob/master/_sass/jekyll-theme-modernist.scss
+ * Logo with https://onlinetools.com/ascii/convert-text-to-ascii-art and colossal font.
+ */
+
+@import "giallo-enable.scss";
+@import url(//cdn.lineicons.com/5.0/lineicons.css);
+
+@font-face {
+    font-family: Changa;
+    src: url("/fonts/Changa-VariableFont_wght.ttf") format("truetype");
+}
+
+.wrap_comments {
+    padding: 8px;
+    margin: 8px;
+}
+
+header,
+section,
+footer,
+article {
+    display: block;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+p {
+    margin: 0 0 20px;
+    padding: 0;
+}
+
+strong {
+    color: var(--heading);
+    font-weight: 700;
+}
+
+p,
+ul,
+ol,
+table,
+pre,
+dl {
+    margin: 0 0 20px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--heading);
+    padding: 0;
+    margin: 0 0 20px;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 30px;
+}
+h2 {
+    font-size: 23px;
+}
+h3 {
+    font-size: 20px;
+}
+/* Not really useful */
+h4 {
+    font-size: 20px;
+}
+h5 {
+    font-size: 19px;
+}
+h6 {
+    font-size: 18px;
+}
+
+img {
+    max-width: 100%;
+}
+
+code,
+pre {
+    font-family:
+        "Fira Code",
+        Lucida Console,
+        Terminal,
+        monospace;
+    color: var(--code-ink);
+    font-size: 14pt;
+    overflow-x: auto;
+}
+
+code {
+    background: var(--code-paper);
+    padding: 2px;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -ms-border-radius: 4px;
+    -o-border-radius: 4px;
+    border-radius: 4px;
+}
+
+pre {
+    padding: 20px;
+    /* background: var(--code-paper); */
+    color: var(--code-ink);
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    border-radius: 8px;
+    -webkit-box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+    -moz-box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+    box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+
+    /* Syntax-highlighted code blocks */
+    code {
+        background-color: inherit;
+    }
+
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+li pre {
+    margin-left: -60px;
+    padding-left: 60px;
+}
+
+/* Tables - @todo test */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 5px 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+dt {
+    color: var(--heading);
+    font-weight: 700;
+}
+
+th {
+    color: var(--heading);
+}
+
+small {
+    font-size: 12px;
+}
+
+hr {
+    border: 0;
+    background: #aaa;
+    height: 1px;
+    margin: 0 0 20px;
+}
+
+/* Quote type post */
+
+blockquote {
+    padding: 20px;
+    margin: 0 0 20px;
+    font-style: italic;
+    background: var(--quote-paper);
+    color: var(--quote-ink);
+
+    -webkit-border-radius: 8px;
+    -moz-border-radius: 8px;
+    -ms-border-radius: 8px;
+    -o-border-radius: 8px;
+    border-radius: 8px;
+    -webkit-box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+    -moz-box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+    box-shadow:
+        rgba(0, 0, 0, 0.2) 0 0 0 1px,
+        rgba(0, 0, 0, 0.45) 0 3px 10px;
+
+    p {
+        color: var(--quote-ink);
+        padding: 0;
+        margin: 0;
+        font-family: var(--body);
+        text-align: right;
+    }
+}
+
+.post-quote {
+    p {
+        font-family: var(--body);
+        text-align: right;
+    }
+
+    p:first-child strong:first-child {
+        font-family: var(--display);
+    }
+}
+
+/* Link type post */
+
+.post-link {
+    p:first-child {
+        background-color: var(--quote-paper);
+
+        padding: 20px;
+        margin: 0 0 20px;
+        color: var(--quote-ink);
+
+        -webkit-border-radius: 8px;
+        -moz-border-radius: 8px;
+        -ms-border-radius: 8px;
+        -o-border-radius: 8px;
+        border-radius: 8px;
+        -webkit-box-shadow:
+            rgba(0, 0, 0, 0.2) 0 0 0 1px,
+            rgba(0, 0, 0, 0.45) 0 3px 10px;
+        -moz-box-shadow:
+            rgba(0, 0, 0, 0.2) 0 0 0 1px,
+            rgba(0, 0, 0, 0.45) 0 3px 10px;
+        box-shadow:
+            rgba(0, 0, 0, 0.2) 0 0 0 1px,
+            rgba(0, 0, 0, 0.45) 0 3px 10px;
+    }
+
+    p:first-child a {
+        color: var(--quote-ink);
+    }
+}
+
+/* Post previews in the main feed */
+
+article.post-preview {
+    margin-bottom: 4em;
+}
+
+/* TOC for a page */
+
+.post-toc {
+    float: right;
+    font-size: x-small;
+    border: 1px dotted var(--line);
+    background-color: var(--panel);
+    padding: 1rem;
+    margin: 0.5rem;
+
+    ul {
+        padding: 0;
+        margin: 0;
+
+        li {
+            list-style-type: none;
+        }
+    }
+}
+
+/* Posts feed pagination */
+
+.paginator {
+    text-align: right;
+}
+
+/* Tags */
+
+.label {
+    display: inline;
+    padding: 0.2em 0.6em 0.3em;
+    margin: 0 0.25em;
+    font-size: 75%;
+    font-weight: bold;
+    line-height: 1;
+    color: var(--tag-ink);
+    background-color: var(--tag-paper);
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 0.25em;
+}
+a.label:hover,
+a.label:focus {
+    color: var(--tag-ink);
+    text-decoration: none;
+    cursor: pointer;
+}
+.label:empty {
+    display: none;
+}
+
+.posts a.label,
+.post-date a.label {
+    color: var(--tag-ink);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+article {
+    .label,
+    a.label {
+        color: var(--tag-ink);
+        font-family: var(--display);
+        font-weight: 400;
+    }
+}
+
+/* Tag cloud page */
+
+#tagcloud {
+    display: grid;
+    place-items: center;
+}
+
+.tagcloud {
+    width: 100%;
+    height: 500px;
+    position: relative;
+}
+
+.tagcloud--item {
+    color: var(--tag-paper);
+}
+
+/* Post parts */
+
+post-header {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding-left: 0;
+    padding-bottom: 20px;
+}
+
+post-header > column:last-child {
+    text-align: right;
+}
+
+.post-title a {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--heading);
+}
+
+.post-date {
+    font-family: var(--display);
+    font-weight: 400;
+}
+
+.post-body {
+}
+.post-body a {
+    text-decoration: underline;
+}
+
+page-nav {
+    display: block;
+    text-align: center;
+}
+
+/* Search results */
+
+.search-results {
+    display: block;
+
+    font-size: 14pt;
+    border-top: 1px solid #fff;
+    position: relative;
+    background-color: var(--panel);
+}
+.search-results:has(li) {
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.search-results__items li {
+    list-style: none;
+}
+
+.search-results__item a {
+    font-weight: 900;
+    color: var(--link);
+}
+
+/* Printable version */
+
+@page {
+    size: A4;
+    margin: 12mm;
+}
+
+@media print {
+    header,
+    footer,
+    page-nav,
+    .post-toc,
+    .post-date,
+    div.wrap_comments {
+        display: none;
+    }
+    /* Details blocks are opened by JS, just hide the summary */
+    details > summary {
+        display: none !important;
+    }
+}

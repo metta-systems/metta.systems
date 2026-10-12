@@ -1,0 +1,79 @@
+/* Vesper: polar night, ice-blue line work, orange signal lights. */
+.vesper-page {
+    color-scheme: dark;
+    --body: "Alegreya", Georgia, serif;
+    --display: "Source Serif 4", Georgia, serif;
+    --subtitle: "Source Serif 4", Georgia, serif;
+    --paper: #0b152f; --panel: #101e42; --ink: #e2ebf8; --heading: #a9d6fb; --subtitle-ink: #8bc1f2;
+    --link: #ff8a3c; --line: #4470a8; --rule: #6ea6dd; --accent: #ff6410; --hover: #15264f; --tab-ink: #ff7a2a;
+    --header-paper: #0b152f; --header-ink: #f2f7ff;
+    --footer-paper: #0b152f; --footer-ink: #e2ebf8; --footer-rule: 2px solid #ff6410;
+    --mark-front: #f59f00; --mark-light: #ffe28a; --mark-side: #ffc531; --mark-line: none;
+    --entry-ink: #e2ebf8; --entry-weight: 400;
+    --code-ink: #cfe6ff; --code-paper: #172a55; --quote-paper: #14264f; --quote-ink: #cfe6ff;
+    --tag-ink: #0b152f; --tag-paper: #8bc1f2;
+    font-size: 19px;
+}
+.vesper-page .site-header { border-bottom: 1px solid var(--line); }
+.vesper-page .site-footer { --mark-front: #d94c00; --mark-light: #ffa066; --mark-side: #ff6410; }
+.vesper-page .hero {
+    min-height: 360px;
+    padding-top: max(124px, 10.5vw);
+    padding-bottom: 24px;
+    background: linear-gradient(transparent 80%, var(--paper)), url("/images/design/vesper-hero.webp") center top / cover no-repeat;
+}
+.vesper-page .hero-copy { display: flex; align-items: center; gap: 30px; }
+.vesper-page .hero-copy img { width: 155px; }
+.vesper-page .hero-copy > div { padding-left: 34px; border-left: 2px solid var(--rule); }
+.vesper-page .hero h1 { font-size: clamp(44px, 5vw, 64px); }
+.vesper-page .hero .subtitle { margin: 4px 0 8px; font-size: clamp(22px, 2.6vw, 31px); }
+.vesper-page .hero .lede { max-width: 19em; }
+
+.vesper-overview { grid-template-columns: 2.1fr 1fr; margin-top: 28px; }
+.vesper-intro { display: grid; grid-template-columns: 1.3fr 1fr; gap: 12px; align-items: center; }
+.vesper-intro h2 { margin: 0 0 12px; font-size: clamp(27px, 3vw, 36px); }
+.vesper-page .features svg { height: 48px; fill: none; stroke: #7fd0ec; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.vesper-page .features h3 { color: var(--ink); }
+
+/* Chamfered panel with a continuous outline, drawn as two clipped layers. */
+.chamfer { --cut: 16px; position: relative; isolation: isolate; padding: 22px 26px; }
+.chamfer::before, .chamfer::after { position: absolute; z-index: -1; inset: 0; background: var(--rule); content: ""; clip-path: polygon(var(--cut) 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% calc(100% - var(--cut)), calc(100% - var(--cut)) 100%, var(--cut) 100%, 0 calc(100% - var(--cut)), 0 var(--cut)); }
+.chamfer::after { inset: 1.5px; background: var(--panel); }
+.chamfer > h2 { margin: 0 0 12px; font-size: 28px; }
+.vesper-columns { grid-template-columns: 1fr 1fr; margin-top: 36px; }
+
+.architecture { display: grid; grid-template-columns: 110px repeat(3, 1fr); gap: 34px 14px; align-items: center; margin: 0; text-align: center; }
+.architecture b { text-align: left; font-weight: 400; }
+.architecture span { padding: 10px 4px; border: 1px solid var(--rule); border-radius: 4px; }
+.architecture .core { grid-column: 2 / -1; position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 14px; border: 2px solid var(--accent); border-radius: 10px; }
+.architecture .core span { background: #1d3763; }
+.architecture .core::before, .architecture .core::after { position: absolute; left: 0; right: 0; text-align: center; color: #7fd0ec; content: "↕"; }
+.architecture .core::before { top: -32px; }
+.architecture .core::after { bottom: -32px; padding: 0 17%; text-align-last: justify; content: "↕ ↕ ↕"; }
+.architecture .accent { color: #ff7a2a; font-weight: 700; }
+
+.vesper-notes { margin-top: 36px; }
+.vesper-notes summary { cursor: pointer; color: var(--heading); font: 700 24px/1.3 var(--display); }
+.vesper-notes[open] summary { margin-bottom: 16px; }
+.vesper-page .scenery { margin-top: 48px; aspect-ratio: 1180 / 190; background-image: linear-gradient(var(--paper), transparent 25%), url("/images/design/vesper-horizon.webp"); }
+
+/* The generated syntax theme is light; flip it for the night palette while keeping hues. */
+.vesper-page pre.giallo { --code-ink: #005a8c; }
+@media screen { .vesper-page pre.giallo { filter: invert(1) hue-rotate(180deg) brightness(1.65); } }
+
+@media (max-width: 900px) {
+    .vesper-page .hero { min-height: 0; padding-top: 24vw; background: linear-gradient(transparent 60%, var(--paper)) 0 0 / 100% 29.2vw no-repeat, url("/images/design/vesper-hero.webp") 0 0 / 100% auto no-repeat; }
+}
+@media (max-width: 640px) {
+    .vesper-page .hero { padding-top: 30vw; }
+    .vesper-page .hero-copy { gap: 14px; }
+    .vesper-page .hero-copy img { width: 84px; }
+    .vesper-page .hero-copy > div { padding-left: 16px; }
+    .vesper-intro { grid-template-columns: 1fr; }
+    .vesper-intro > img { justify-self: center; }
+    .chamfer { padding: 18px 16px; }
+    .architecture { grid-template-columns: repeat(3, 1fr); gap: 30px 8px; font-size: 16px; }
+    .architecture > b { grid-column: 1 / -1; margin-bottom: -22px; }
+    .architecture .core { grid-column: 1 / -1; padding: 8px; gap: 6px; }
+    .architecture .core::before { display: none; }
+}

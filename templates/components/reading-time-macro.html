@@ -1,9 +1,0 @@
-{% component reading_time(post) %}
-    {% if post.reading_time == 0 %}
-        less than a minute
-    {% elif post.reading_time == 1 %}
-        about a minute
-    {% else %}
-        {{ post.reading_time }} minutes
-    {% endif %}
-{% endcomponent reading_time %}
