@@ -1,3 +1,14 @@
++++
+title = "Vesper"
+template = "products/Vesper/landing.html"
+page_template = "products/Vesper/document.html"
+sort_by = "none"
+weight = 10
+[extra]
+logo = "images/vesper-logo.png"
+tagline = "Woo-hoo hyperspace!!"
++++
+
 Vesper is a capability-based nanokernel.
 
 It strives to remain small and secure. To achieve this, kernel functionality is extremely limited - it provides only address space isolation and PPC via capabilities, it does not allocate any memory itself nor has any active threads.
