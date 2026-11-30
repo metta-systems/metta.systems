@@ -9,14 +9,12 @@ logo = "images/metta-cubed.png"
 tagline = "Woo-hoo hyperspace!!"
 +++
 
-Hub:
-
-1 Vision
-2 User Environment
-3 Architecture
-4 Vesper
-5 System Services
-6 Mimisbrunnr
-7 Toolchain
-8 Hardware
-9 Prior Art
+* [Vision](./Vision)
+* [User Environment](./User-Environment)
+* [Architecture](./Architecture)
+* [Vesper](../Vesper)
+* [System Services](./System-Services)
+* [Mimisbrunnr](../Mimisbrunnr)
+* [Toolchain](./Toolchain)
+* [Hardware](./Hardware)
+* [Prior Art](./Prior-Art)
