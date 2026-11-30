@@ -30,3 +30,27 @@ Its distinctive trait is that it provides mechanisms but not policies. Vesper tr
 The rest of the OS functionality is based on capabilities implemented by various servers in the library OS. Capabilities could be selectively interposed on to allow servers to implement custom memory allocation, scheduling and security policies.
 
 A minimal virtual memory management primitive supported by kernel via Untypeds.
+
+
+Design Requirements.md
+Capabilities.md
+Kernel Objects.md
+System Call ABI.md
+Memory/
+  Memory Model.md
+  Translation Tables.md
+  MMU Bring-up.md
+Communication/
+  IPC.md
+  Event Counts and Notifications.md
+  Zero-copy Buffers.md
+  Upcalls and Activations.md
+  Rendezvous Endpoints.md
+Scheduling/
+  Scheduling.md
+  Event Kernel Model.md
+  Real Time.md
+Interrupts.md
+Boot.md
+Protection Domains.md
+Debugging and Testing.md
