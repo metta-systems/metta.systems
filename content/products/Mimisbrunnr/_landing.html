@@ -6,7 +6,7 @@
 {% block content %}
 <section class="hero band">
     <div class="hero-copy">
-        <img class="on-paper" src="/images/design/mimisbrunnr-book.webp" alt="" />
+        <img class="on-paper" src="{{ asset("/image/mimisbrunnr-book.webp") }}" alt="" />
         <div>
             <h1>{{ page.title }}</h1>
             <p class="subtitle">Filesystem</p>
@@ -24,21 +24,21 @@
         <div>
             <div class="mimisbrunnr-intro">
                 <div><h2>A knowledge filesystem for a distributed world.</h2>{{ content }}</div>
-                <img class="on-paper" src="/images/design/mimisbrunnr-creek.webp" alt="" />
+                <img class="on-paper" src="{{ asset("/image/mimisbrunnr-creek.webp") }}" alt="" />
             </div>
             <div class="features">
-                <article><img class="on-paper" src="/images/design/mimisbrunnr-durable.webp" alt="" /><h3>Durable</h3><p>Built for long-term preservation and integrity.</p></article>
-                <article><img class="on-paper" src="/images/design/mimisbrunnr-portable.webp" alt="" /><h3>Portable</h3><p>Self-contained and easy to move across systems.</p></article>
-                <article><img class="on-paper" src="/images/design/mimisbrunnr-distributed.webp" alt="" /><h3>Distributed</h3><p>Designed for replication and decentralized use.</p></article>
-                <article><img class="on-paper" src="/images/design/mimisbrunnr-knowledge.webp" alt="" /><h3>Knowledge-oriented</h3><p>Organize, version and share knowledge with rich metadata.</p></article>
+                <article><img class="on-paper" src="{{ asset("/image/mimisbrunnr-durable.webp") }}" alt="" /><h3>Durable</h3><p>Built for long-term preservation and integrity.</p></article>
+                <article><img class="on-paper" src="{{ asset("/image/mimisbrunnr-portable.webp") }}" alt="" /><h3>Portable</h3><p>Self-contained and easy to move across systems.</p></article>
+                <article><img class="on-paper" src="{{ asset("/image/mimisbrunnr-distributed.webp") }}" alt="" /><h3>Distributed</h3><p>Designed for replication and decentralized use.</p></article>
+                <article><img class="on-paper" src="{{ asset("/image/mimisbrunnr-knowledge.webp") }}" alt="" /><h3>Knowledge-oriented</h3><p>Organize, version and share knowledge with rich metadata.</p></article>
             </div>
         </div>
-        <aside class="frame" id="journal"><h2>From the Journal</h2>{% include "_journal_list.html" %}</aside>
+        <aside class="frame" id="journal"><h2>From the Journal</h2>{% include "_tpl/part/journal_list.html" %}</aside>
     </div>
     {% if children %}
-    <div id="documentation"><h2 class="ruled">Documentation</h2>{% include "_document_list.html" %}</div>
+    <div id="documentation"><h2 class="ruled">Documentation</h2>{% include "_tpl/part/document_list.html" %}</div>
     {% endif %}
-    <div class="parchment-quote"><img class="on-paper" src="/images/design/mimisbrunnr-tree.webp" alt="" /><p>“At Mímir’s well, knowledge is not hoarded, but kept in clear water, to be drawn again when needed.”</p></div>
+    <div class="parchment-quote"><img class="on-paper" src="{{ asset("/image/mimisbrunnr-tree.webp") }}" alt="" /><p>“At Mímir’s well, knowledge is not hoarded, but kept in clear water, to be drawn again when needed.”</p></div>
 </section>
 <div class="scenery" aria-hidden="true"></div>
 {% endblock content %}

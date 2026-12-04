@@ -19,18 +19,18 @@
     </title>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="{{ asset("modernist.css") }}" />
-    <link rel="stylesheet" href="{{ asset("giallo.css") }}" />
-    <link rel="stylesheet" href="{{ asset("product-design.css") }}" />
+    <link rel="stylesheet" href="{{ asset("/css/modernist.css") }}" />
+    <link rel="stylesheet" href="{{ asset("/css/giallo.css") }}" />
+    <link rel="stylesheet" href="{{ asset("/css/product-design.css") }}" />
 
     <!-- Icons -->
-    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ asset("touch-icon-144-precomposed.png")
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ asset("/touch-icon-144-precomposed.png")
         }}" />
-    <link rel="icon" href="{{ asset("favicon.png") }}" />
+    <link rel="icon" href="{{ asset("/favicon.png") }}" />
 
     {% block rss %}
-    <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ asset("rss.xml") }}">
-    <link rel="alternate" type="application/atom+xml" title="Atom" href="{{ asset("atom.xml") }}">
+    <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ asset("/rss.xml") }}">
+    <link rel="alternate" type="application/atom+xml" title="Atom" href="{{ asset("/atom.xml") }}">
     {% endblock %}
 </head>
 
@@ -38,7 +38,7 @@
     <div class="container">
         <header class="site-header">
             {% block header %}
-            {% include "_header.html" %}
+            {% include "_tpl/part/header.html" %}
             {% endblock header %}
         </header>
         <section class="site-content">
@@ -47,10 +47,7 @@
             {% endblock content %}
         </section>
         <footer class="site-footer">
-            <div class="wrapper">
-            <p><a class="brand" href="{{ url('/') }}">{% include "_brand_mark.html" %}<span>metta.systems</span></a><em>— decentralized internets</em></p>
-              <nav aria-label="Footer navigation"><a href="{{ url('/') }}">Products</a><a href="{{ url('/journal/index.md') }}">Journal</a><a href="{{ url('/misc/about.md') }}">About</a><a href="{{ url('/misc/license.md') }}">License</a></nav>
-            </div>
+            <div class="wrapper">{% include "_tpl/part/footer.html" %}</div>
         </footer>
     </div>
     {% if code_languages %}

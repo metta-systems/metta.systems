@@ -9,4 +9,4 @@ title "Mobile distributed computing"
 "Parallel Computing On Qualcomm Platforms Using OpenCL"
 (registered and downloaded):
 
-![Parallel Computing On Qualcomm Platforms Using OpenCL - Uplinq](../image/Parallel-Computing-On-Qualcomm-Platforms-Using-OpenCL-Uplinq.pdf)
+![Parallel Computing On Qualcomm Platforms Using OpenCL - Uplinq](../doc/Parallel-Computing-On-Qualcomm-Platforms-Using-OpenCL-Uplinq.pdf)

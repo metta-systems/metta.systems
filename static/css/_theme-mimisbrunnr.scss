@@ -16,7 +16,7 @@
     font-size: 19px;
 }
 .mimisbrunnr-page .site-header { border-bottom: 3px solid #a67c49; }
-.mimisbrunnr-page .hero { min-height: 400px; display: flex; align-items: center; background: linear-gradient(transparent 88%, var(--paper)), linear-gradient(90deg, var(--paper), transparent 12%), url("/images/design/mimisbrunnr-hero.webp") right center / auto 100% no-repeat; }
+.mimisbrunnr-page .hero { min-height: 400px; display: flex; align-items: center; background: linear-gradient(transparent 88%, var(--paper)), linear-gradient(90deg, var(--paper), transparent 12%), url("/image/mimisbrunnr-hero.webp") right center / auto 100% no-repeat; }
 .mimisbrunnr-page .hero-copy { display: flex; align-items: center; gap: 30px; }
 .mimisbrunnr-page .hero-copy img { width: 220px; }
 .mimisbrunnr-page .hero-copy > div { padding-left: 28px; border-left: 1px solid var(--rule); }
@@ -35,14 +35,14 @@
 
 /* Double rule with knotwork in each corner. */
 .frame { position: relative; padding: 28px 30px; border: 1px solid var(--rule); outline: 1px solid var(--line); outline-offset: -6px; }
-.frame::before, .frame::after { position: absolute; left: -1px; right: -1px; height: 24px; background: url("/images/design/mimisbrunnr-corner.webp") left top no-repeat, url("/images/design/mimisbrunnr-corner-right.webp") right top no-repeat; mix-blend-mode: multiply; pointer-events: none; content: ""; }
+.frame::before, .frame::after { position: absolute; left: -1px; right: -1px; height: 24px; background: url("/images/design/mimisbrunnr-corner.webp") left top no-repeat, url("/image/mimisbrunnr-corner-right.webp") right top no-repeat; mix-blend-mode: multiply; pointer-events: none; content: ""; }
 .frame::before { top: -1px; }
 .frame::after { bottom: -1px; transform: rotate(180deg); }
 .frame > h2 { margin: 0 0 12px; font-size: 30px; }
 
 .parchment-quote { display: grid; grid-template-columns: 240px 1fr; align-items: center; gap: 34px; max-width: 800px; margin: 36px 0 0; padding: 14px 30px; color: var(--quote-ink); background: var(--quote-paper); border-radius: 2px; box-shadow: 0 0 0 1px var(--line), inset 0 0 40px rgba(166, 124, 73, 0.25); font-style: italic; }
 .parchment-quote p { margin: 0; text-align: left; font-size: 25px; line-height: 1.35; }
-.mimisbrunnr-page .scenery { margin-top: 12px; aspect-ratio: 1190 / 146; background-image: linear-gradient(var(--paper), transparent 35%), url("/images/design/mimisbrunnr-forest.webp"); }
+.mimisbrunnr-page .scenery { margin-top: 12px; aspect-ratio: 1190 / 146; background-image: linear-gradient(var(--paper), transparent 35%), url("/image/mimisbrunnr-forest.webp"); }
 
 @media (max-width: 1000px) {
     .mimisbrunnr-page .hero { display: block; padding-top: 34px; padding-bottom: 60vw; background-position: 0 0, 0 0, right bottom; background-size: 100% 100%, 0 0, auto 58vw; }

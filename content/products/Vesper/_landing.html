@@ -1,4 +1,4 @@
-{% extends "products/Vesper/_base.html" %}
+{% extends "/products/Vesper/_base.html" %}
 
 {% block title %}{{ page.title }}{% endblock title %}
 {% block body_class %}product-page vesper-page has-scenery{% endblock body_class %}
@@ -6,7 +6,7 @@
 {% block content %}
 <section class="hero band">
     <div class="hero-copy">
-        <img class="on-dark" src="/images/design/vesper-cubes.webp" alt="" />
+        <img class="on-dark" src="{{ asset("/image/vesper-cubes.webp") }}" alt="" />
         <div>
             <h1>{{ page.title }}</h1>
             <p class="subtitle">{{ page.extra.subtitle }}</p>
@@ -27,7 +27,7 @@
                     <p>Vesper provides the essential backend building blocks for Mettā and related systems: services, data, coordination, and integration for distributed deployments.</p>
                     <p>It is designed to be modular, auditable, and straightforward to operate, with a focus on clear boundaries and composable components.</p>
                 </div>
-                <img class="on-dark" src="/images/design/vesper-servers.webp" alt="" />
+                <img class="on-dark" src="{{ asset("/image/vesper-servers.webp") }}" alt="" />
             </div>
             <div class="features">
                 <article><svg viewBox="0 0 48 48"><path d="M24 4 44 14 24 24 4 14ZM4 24l20 10 20-10M4 33l20 10 20-10"/></svg><h3>Modular</h3><p>A set of focused, well-defined services.</p></article>
@@ -50,9 +50,9 @@
                 <b>Storage</b><span>Node</span><span>Node</span><span>Node</span>
             </div>
         </div>
-        <div class="chamfer" id="documentation"><h2 class="ruled">Documentation</h2>{% include "_document_list.html" %}</div>
+        <div class="chamfer" id="documentation"><h2 class="ruled">Documentation</h2>{% include "_tpl/part/document_list.html" %}</div>
     </div>
-    <!--aside class="chamfer"><h2>From the Journal</h2>{% include "_journal_list.html" %}</aside-->
+    <!--aside class="chamfer"><h2>From the Journal</h2>{% include "_tpl/part/journal_list.html" %}</aside-->
 </section>
 <div class="scenery" aria-hidden="true"></div>
 {% endblock content %}

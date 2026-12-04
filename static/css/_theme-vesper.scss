@@ -20,7 +20,7 @@
     min-height: 360px;
     padding-top: max(124px, 10.5vw);
     padding-bottom: 24px;
-    background: linear-gradient(transparent 80%, var(--paper)), url("/images/design/vesper-hero.webp") center top / cover no-repeat;
+    background: linear-gradient(transparent 80%, var(--paper)), url("/image/vesper-hero.webp") center top / cover no-repeat;
 }
 .vesper-page .hero-copy { display: flex; align-items: center; gap: 30px; }
 .vesper-page .hero-copy img { width: 155px; }
@@ -55,14 +55,14 @@
 .vesper-notes { margin-top: 36px; }
 .vesper-notes summary { cursor: pointer; color: var(--heading); font: 700 24px/1.3 var(--display); }
 .vesper-notes[open] summary { margin-bottom: 16px; }
-.vesper-page .scenery { margin-top: 48px; aspect-ratio: 1180 / 190; background-image: linear-gradient(var(--paper), transparent 25%), url("/images/design/vesper-horizon.webp"); }
+.vesper-page .scenery { margin-top: 48px; aspect-ratio: 1180 / 190; background-image: linear-gradient(var(--paper), transparent 25%), url("/image/vesper-horizon.webp"); }
 
 /* The generated syntax theme is light; flip it for the night palette while keeping hues. */
 .vesper-page pre.giallo { --code-ink: #005a8c; }
 @media screen { .vesper-page pre.giallo { filter: invert(1) hue-rotate(180deg) brightness(1.65); } }
 
 @media (max-width: 900px) {
-    .vesper-page .hero { min-height: 0; padding-top: 24vw; background: linear-gradient(transparent 60%, var(--paper)) 0 0 / 100% 29.2vw no-repeat, url("/images/design/vesper-hero.webp") 0 0 / 100% auto no-repeat; }
+    .vesper-page .hero { min-height: 0; padding-top: 24vw; background: linear-gradient(transparent 60%, var(--paper)) 0 0 / 100% 29.2vw no-repeat, url("/image/vesper-hero.webp") 0 0 / 100% auto no-repeat; }
 }
 @media (max-width: 640px) {
     .vesper-page .hero { padding-top: 30vw; }

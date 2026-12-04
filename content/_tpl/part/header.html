@@ -1,0 +1,8 @@
+{% set here = page.url if page else "" %}
+<a class="brand" href="{{ url('/') }}">{% include "_tpl/part/brand_mark.html" %}<span>metta.systems</span></a>
+<nav class="site-nav" aria-label="Main navigation">
+    <a href="{{ url('/') }}"{% if here == url('/') or here is startingwith(url('/products/index.md')) %} aria-current="true"{% endif %}>Products</a>
+    <a href="{{ url('/journal/index.md') }}"{% if here is startingwith(url('/journal/index.md')) %} aria-current="true"{% endif %}>Journal</a>
+    <a href="{{ url('/misc/about.md') }}"{% if here == url('/misc/about.md') %} aria-current="true"{% endif %}>About</a>
+    <a class="search-link" href="{{ url('/search.md') }}"{% if here == url('/search.md') %} aria-current="true"{% endif %} aria-label="Search" title="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></a>
+</nav>

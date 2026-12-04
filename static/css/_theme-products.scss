@@ -21,7 +21,7 @@
     min-height: 330px;
     display: flex;
     align-items: center;
-    background: linear-gradient(90deg, var(--paper) 41%, transparent 64%), url("/images/design/products-hero.webp") right center / auto 100% no-repeat;
+    background: linear-gradient(90deg, var(--paper) 41%, transparent 64%), url("/image/products-hero.webp") right center / auto 100% no-repeat;
     background-size: auto, max(60%, 620px) 112%;
 }
 .catalog-page .hero h1 { font-family: var(--ui); font-size: clamp(42px, 5.4vw, 66px); }
@@ -45,7 +45,7 @@
 .catalog-journal { grid-template-columns: 1fr 1fr; }
 .catalog-journal > img { width: 100%; border-radius: 6px; }
 
-.catalog-page .scenery, .journal-page .scenery { aspect-ratio: 1020 / 44; background-image: url("/images/design/products-mountains.webp"); mix-blend-mode: multiply; }
+.catalog-page .scenery, .journal-page .scenery { aspect-ratio: 1020 / 44; background-image: url("/image/products-mountains.webp"); mix-blend-mode: multiply; }
 .journal-index { max-width: 900px; margin: 0 auto; }
 
 @media (max-width: 900px) {
@@ -55,7 +55,7 @@
     .catalog-card > div { padding-left: 18px; }
 }
 @media (max-width: 640px) {
-    .catalog-page .hero { display: block; padding-top: 16px; padding-bottom: 54vw; background: linear-gradient(var(--paper), transparent 12%) 0 100% / 100% 51vw no-repeat, url("/images/design/products-hero.webp") right bottom / 100% auto no-repeat; }
+    .catalog-page .hero { display: block; padding-top: 16px; padding-bottom: 54vw; background: linear-gradient(var(--paper), transparent 12%) 0 100% / 100% 51vw no-repeat, url("/image/products-hero.webp") right bottom / 100% auto no-repeat; }
     .catalog-card { grid-template-columns: 84px minmax(0, 1fr) 20px; gap: 10px; }
     .catalog-card h3 { font-size: 25px; }
     .catalog-card em { font-size: 18px; }

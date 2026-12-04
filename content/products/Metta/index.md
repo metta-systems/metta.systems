@@ -3,7 +3,7 @@ title "Mettā"
 description "A modern operating system for personal and distributed computing."
 weight 10
 layout "/products/Metta/_landing.html"
-extra subtitle="Operating system" mark_image="/images/design/mark-metta.webp" art_image="/images/design/art-computer.webp"
+extra subtitle="Operating system" mark_image="/products/Metta/image/mark-metta.webp" art_image="/image/art-computer.webp"
 +++
 
 * [Vision](Vision/index.md)

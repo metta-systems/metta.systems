@@ -3,7 +3,7 @@ title "Vesper"
 description "TODO Add proper description."
 weight 20
 layout "/products/Vesper/_landing.html"
-extra subtitle="Capability-based nanokernel" mark_image="/images/design/mark-vesper.webp" art_image="/images/design/art-server.webp"
+extra subtitle="Capability-based nanokernel" mark_image="/products/Vesper/image/mark-vesper.webp" art_image="/image/art-server.webp"
 +++
 
 Vesper is a capability-based nanokernel.

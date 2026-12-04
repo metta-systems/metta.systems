@@ -1,4 +1,4 @@
-{% extends "_base.html" %}
+{% extends "_tpl/base.html" %}
 
 {% block title %}Mettā Systems &middot; Products{% endblock title %}
 {% block body_class %}catalog-page has-scenery{% endblock body_class %}
@@ -19,9 +19,9 @@
     {% block catalog_note %}{% endblock catalog_note %}
     {% for product in children_of("/products/") if product.source is endingwith("/index.md") %}
     <a class="catalog-card" href="{{ product.url }}">
-        <img class="on-paper" src="{{product.extra.mark_image}}" alt="" />
+        <img class="on-paper" src="{{ asset(product.extra.mark_image) }}" alt="" />
         <div><h3>{{product.title}}</h3><em>{{product.extra.subtitle}}</em><p>{{product.description}}</p></div>
-        <img class="on-paper card-scene" src="{{product.extra.art_image}}" alt="" />
+        <img class="on-paper card-scene" src="{{ asset(product.extra.art_image) }}" alt="" />
         <span class="card-arrow" aria-hidden="true">→</span>
     </a>
     {% endfor %}
@@ -32,10 +32,10 @@
     <div class="columns foundation">
         <p>A family of systems designed to work together — from the device to the distributed backend, with a shared focus on capability security, composability, and long-term reliability.</p>
         <div class="features">
-            <article><img class="on-paper" src="/images/design/icon-capabilities.webp" alt="" /><h3>Capabilities</h3><p>Explicit authority and fine-grained control.</p></article>
-            <article><img class="on-paper" src="/images/design/icon-composability.webp" alt="" /><h3>Composability</h3><p>Clear, minimal interfaces across systems.</p></article>
-            <article><img class="on-paper" src="/images/design/icon-distributed.webp" alt="" /><h3>Distributed</h3><p>Built to span devices and network boundaries.</p></article>
-            <article><img class="on-paper" src="/images/design/icon-usable.webp" alt="" /><h3>Usable</h3><p>A focused, efficient experience for everyday use.</p></article>
+            <article><img class="on-paper" src="{{ asset("/image/icon-capabilities.webp") }}" alt="" /><h3>Capabilities</h3><p>Explicit authority and fine-grained control.</p></article>
+            <article><img class="on-paper" src="{{ asset("/image/icon-composability.webp") }}" alt="" /><h3>Composability</h3><p>Clear, minimal interfaces across systems.</p></article>
+            <article><img class="on-paper" src="{{ asset("/image/icon-distributed.webp") }}" alt="" /><h3>Distributed</h3><p>Built to span devices and network boundaries.</p></article>
+            <article><img class="on-paper" src="{{ asset("/image/icon-usable.webp") }}" alt="" /><h3>Usable</h3><p>A focused, efficient experience for everyday use.</p></article>
         </div>
     </div>
 </section>
@@ -43,8 +43,8 @@
 <section class="band">
     <h2 class="ruled">From the Journal</h2>
     <div class="columns catalog-journal">
-        <div>{% include "_journal_list.html" %}</div>
-        <img src="/images/design/products-lake.webp" alt="" />
+        <div>{% include "_tpl/part/journal_list.html" %}</div>
+        <img src="{{ asset("/image/products-lake.webp") }}" alt="" />
     </div>
 </section>
 <div class="scenery" aria-hidden="true"></div>

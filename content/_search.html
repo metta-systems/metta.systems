@@ -1,4 +1,4 @@
-{% extends "_base.html" %}
+{% extends "_tpl/base.html" %}
 
 {% block body_class %}site-shell search-page{% endblock body_class %}
 
@@ -10,14 +10,16 @@
     <article class="window">
         <h2 class="window-tab">Results</h2>
         <div class="window-body">
-        {% include "_search_results.html" %}
+            <div class="search-results">
+                <div class="search-results__items"></div>
+            </div>
         </div>
     </article>
 </div>
 {% endblock content %}
 
 {% block scripts %}
-    <script type="text/javascript" src="{{ asset("/elasticlunr.min.js") }}"></script>
-    <script type="text/javascript" src="{{ asset("/search_index.en.js") }}"></script>
+    <script type="text/javascript" src="{{ asset("/js/elasticlunr.min.js") }}"></script>
+    <script type="text/javascript" src="{{ asset("/js/search_index.en.js") }}"></script>
     <script type="text/javascript" src="{{ asset("/js/search.js") }}"></script>
 {% endblock scripts %}

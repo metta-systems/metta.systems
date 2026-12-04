@@ -18,11 +18,11 @@ taxonomy "tags"
 highlight {
     theme "Woopwoop"
     theme-file "themes/modernist_theme.json"
-    stylesheet "giallo.css"
+    stylesheet "css/giallo.css"
 }
 
 search {
-    output "search_index.en.js"
+    output "js/search_index.en.js"
     exclude "search.md" "misc"
 }
 

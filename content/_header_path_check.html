@@ -1,3 +1,0 @@
-    <a href="{{ url('/') }}"{% if here == "/" or here is starting_with(pat="/products") %} aria-current="true"{% endif %}>Products</a>
-    <a href="{{ url('/journal/index.md') }}"{% if here is starting_with(pat="/journal") %} aria-current="true"{% endif %}>Journal</a>
-    <a href="{{ url('/misc/about.md') }}"{% if here == manifesto_page.path %} aria-current="true"{% endif %}>About</a>

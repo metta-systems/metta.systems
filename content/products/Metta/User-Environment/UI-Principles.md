@@ -124,7 +124,7 @@ So, desktop is a concept of horizontal windows stack: any count of minimized (sh
 
 Таким образом, рабочий стол представляет из себя горизонтальную стопку активных окон: любое количество свёрнутых (показанных в виде корешков книг) окон - правая полка, затем текущее открытое окно (или несколько) (чистый лист или лист с текстом - "открытая" книга), а затем снова любое количество свёрнутых окон - левая полка. Во время работы с одиним приложением, полки скрыты. Когда пользователю нужно открыть одно из фоновых приложений, он открывает полку кликом мыши (вытягивает мизинцем или безымянным пальцем в случае мультитача), затем выбирает нужное окно из представленных "корешков", кликает по нему (или выбирает пальцем), окно автоматически перемещается к краю полки и разворачивается на весь рабочий стол (или становится рядом с существующим окном в режиме с несколькими окнами). 
 
-![the shelf](image/metta-ui-02-shelf-small.jpg)
+![the shelf](../image/metta-ui-02-shelf-small.jpg)
 
 Drawbacks:
 
@@ -136,7 +136,7 @@ Drawbacks:
 
 Events are stacked vertically, as an opposite to horizontal shelves. There is a concept of endless events queue, which is divided in two parts: read events and unread events. When event appears, it is attached to the top side of window (from this moment, the most recent event is nearest to the top of the window, the events that appeared previously are moved up and then are hidden from desktop). When event is matched as read (touched with mouse or finger), it moves to the bottom of the window and previous event becomes most recent at the top, so user can see the full history. To see the full list of events (read or new), user moves current window down or up (with palm, for example) according to what he wants to see - so window is not fully visible, but the required part of events queue is seen.
 
-![events](image/metta-ui-03-events-small.jpg)
+![events](../image/metta-ui-03-events-small.jpg)
 
 ----
 

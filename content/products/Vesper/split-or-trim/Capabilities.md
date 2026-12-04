@@ -35,13 +35,13 @@ Capability allows execution of a particular call context. Some of the contexts a
 Original capabilities paper:
 - [Dennis And Van Horn](https://wiki.c2.com/?DennisAndVanHorn)
 
-![Programming semantics for multiprogrammed computations, J.Dennis and E.C. Van Horn.pdf](../image/Programming-semantics-for-multiprogrammed-computations,-J.Dennis-and-E.C.-Van-Horn.pdf)
+![Programming semantics for multiprogrammed computations, J.Dennis and E.C. Van Horn.pdf](../doc/Programming-semantics-for-multiprogrammed-computations,-J.Dennis-and-E.C.-Van-Horn.pdf)
 
 - [KeyKOS Architecture-Major microkernel features](http://www.cap-lore.com/CapTheory/KK/Arch/Major.Micro.html)
 - [Differences Between Coyotos and EROS — A Quick Summary](https://web.archive.org/web/20160427231521/http://www.coyotos.org/docs/misc/eros-comparison.html)
 
 Additional fast capability system papers about EROS (successor of KeyKOS):
 [EROS A Capability System]
-![EROS A Capability System](../image/EROS-A-Capability-System.pdf)
+![EROS A Capability System](../doc/EROS-A-Capability-System.pdf)
 
-![EROS A fast Capability System](../image/EROS-A-fast-Capability-System.pdf)
+![EROS A fast Capability System](../doc/EROS-A-fast-Capability-System.pdf)

@@ -1,4 +1,4 @@
-{% from "_post_meta.html" import post_meta %}
+{% from "_tpl/macro/post_meta.html" import post_meta %}
 {# `content`, `previous` and `next` are the page's own variables: a macro does not see the caller's. #}
 {% macro post_body(post, content, previous=none, next=none, link=false, read_more=false, toc_depth=0) %}
 
@@ -55,11 +55,11 @@
         {% endif %}
     </div>
     {% if not read_more %}
-    {% include "_post_nav.html" %}
+    {% include "_tpl/part/post_nav.html" %}
     {% endif %}
 </article>
 {% if not read_more %}
-{% include "_comments.html" %}
+{% include "_tpl/part/comments.html" %}
 {% endif %}
 
 {% endmacro %}

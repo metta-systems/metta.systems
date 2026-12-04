@@ -2,6 +2,7 @@
 title "Free data"
 date "2099-01-01"
 draft #true
+aliases "/notes/free_data/"
 +++
 I want data to be free.
 

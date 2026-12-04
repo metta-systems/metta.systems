@@ -22,7 +22,7 @@
     right: max(0px, calc((100% - 1500px) / 2));
     bottom: 0;
     width: min(64%, 940px);
-    background: url("/images/design/metta-hero.webp") center / cover;
+    background: url("/image/metta-hero.webp") center / cover;
     mask: linear-gradient(90deg, transparent, #000 5%, #000 97%, transparent);
     content: "";
 }
@@ -54,7 +54,7 @@
 .system-design div:not(.layer)::before { position: absolute; top: -30px; left: 0; right: 0; content: "↓"; font-size: 20px; }
 .system-design div.kernel::before { padding: 0 23%; text-align-last: justify; content: "↓ ↓"; }
 .system-design small { display: block; font-size: 14px; }
-.metta-page .scenery { aspect-ratio: 1196 / 96; background-image: url("/images/design/metta-mountains.webp"); mix-blend-mode: multiply; }
+.metta-page .scenery { aspect-ratio: 1196 / 96; background-image: url("/image/metta-mountains.webp"); mix-blend-mode: multiply; }
 
 @media (max-width: 1000px) {
     .metta-page .hero { display: block; padding-top: 34px; padding-bottom: 28px; }

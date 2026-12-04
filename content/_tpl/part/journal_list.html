@@ -1,0 +1,6 @@
+<ul class="entry-list">
+{% for post in collection("journal")[:5] %}
+    <li><a href="{{ post.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ post.title }}</span><time datetime="{{ post.date }}">{{ post.date | date("%b %d, %Y") }}</time></a></li>
+{% endfor %}
+</ul>
+<a class="more-link" href="{{ url("/journal/") }}">All journal entries</a>

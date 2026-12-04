@@ -16,14 +16,14 @@
 <section class="band">
     <div class="columns metta-intro">
         <div><h2>A capability-oriented OS for a decentralized world.</h2><p>{{ page.description }}</p></div>
-        <img class="on-paper" src="/images/design/metta-workstation.webp" alt="" />
+        <img class="on-paper" src="{{ asset("/image/metta-workstation.webp") }}" alt="" />
         <ul class="check-list"><li>Small and composable core</li><li>Explicit authority and isolation</li><li>Designed for distributed systems</li></ul>
     </div>
     <div class="features">
-        <article><img class="on-paper" src="/images/design/metta-capabilities.webp" alt="" /><h3>Capabilities</h3><p>Explicit authority and fine-grained control over resources.</p></article>
-        <article><img class="on-paper" src="/images/design/metta-composability.webp" alt="" /><h3>Composability</h3><p>A flexible foundation with clear, minimal interfaces.</p></article>
-        <article><img class="on-paper" src="/images/design/metta-distributed.webp" alt="" /><h3>Distributed</h3><p>Built to span devices and network boundaries from the start.</p></article>
-        <article><img class="on-paper" src="/images/design/metta-usable.webp" alt="" /><h3>Usable</h3><p>A focused, efficient desktop experience for everyday use.</p></article>
+        <article><img class="on-paper" src="{{ asset("/image/metta-capabilities.webp") }}" alt="" /><h3>Capabilities</h3><p>Explicit authority and fine-grained control over resources.</p></article>
+        <article><img class="on-paper" src="{{ asset("/image/metta-composability.webp") }}" alt="" /><h3>Composability</h3><p>A flexible foundation with clear, minimal interfaces.</p></article>
+        <article><img class="on-paper" src="{{ asset("/image/metta-distributed.webp") }}" alt="" /><h3>Distributed</h3><p>Built to span devices and network boundaries from the start.</p></article>
+        <article><img class="on-paper" src="{{ asset("/image/metta-usable.webp") }}" alt="" /><h3>Usable</h3><p>A focused, efficient desktop experience for everyday use.</p></article>
     </div>
 </section>
 
@@ -45,9 +45,9 @@
     <div class="columns metta-columns">
         <div class="window" id="documentation">
             <h2 class="window-tab">Documentation</h2>
-            <div class="window-body">{% include "_document_list.html" %}</div>
+            <div class="window-body">{% include "_tpl/part/document_list.html" %}</div>
         </div>
-        <div><h2 class="ruled">From the Journal</h2>{% include "_journal_list.html" %}</div>
+        <div><h2 class="ruled">From the Journal</h2>{% include "_tpl/part/journal_list.html" %}</div>
     </div>
 </section>
 <div class="scenery" aria-hidden="true"></div>
