@@ -1,17 +1,13 @@
 +++
 title "Publications"
+date "2025-06-17"
+extra {
+  source "https://faculty.cs.gwu.edu/gparmer/pubs.html"
+  author "Gabriel Parmer"
+}
+tags "clippings"
 +++
----
-title: "Publications newer"
-source: "https://faculty.cs.gwu.edu/gparmer/pubs.html"
-author:
-  - "[Gabriel Parmer]"
-published:
-created: 2025-06-17
-description:
-tags:
-  - "clippings"
----
+
 ## Publications
 
 Many of these publications are products of our work on [Composite](http://composite.seas.gwu.edu/).

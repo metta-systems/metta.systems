@@ -1,5 +1,5 @@
 +++
-title "Frame"
+title "seL4 Capabilities"
 +++
 [COMP9424 2020 Gernot's video](https://www.youtube.com/watch?v=8AKmtLTAJpI)
 

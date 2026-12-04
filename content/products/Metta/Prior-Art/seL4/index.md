@@ -1,3 +1,3 @@
 +++
-title "seL4"
+title "seL4 index"
 +++

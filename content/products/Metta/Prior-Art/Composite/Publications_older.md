@@ -1,23 +1,6 @@
 +++
-title "previous clone of publications"
+title Delete
 +++
-
----
-title: "Publications"
-source: "https://www2.seas.gwu.edu/~gparmer/pubs.html"
-author:
-  - "[[Gabriel Parmer]]"
-published:
-created: 2025-06-17
-description:
-tags:
-  - "clippings"
----
-## Publications
-
-Many of these publications are products of our work on [Composite](http://composite.seas.gwu.edu/).
-
-Most of the code underlying these publications can be found on [github](https://github.com/gparmer/Composite/).
 
 ## Peer-Reviewed and Published Papers
 

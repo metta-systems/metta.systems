@@ -1,17 +1,11 @@
 +++
 title "The Mungi Manifesto"
+date "2025-06-15"
+extra { source "https://web.archive.org/web/20050713095839/https://www.disy.cse.unsw.edu.au/Software/Mungi/manifesto.pml" }
+tags "clippings"
 +++
----
-title: "Mungi : manifesto"
-source: "https://web.archive.org/web/20050713095839/https://www.disy.cse.unsw.edu.au/Software/Mungi/manifesto.pml"
-author:
-published:
-created: 2025-06-15
-description:
-tags:
-  - "clippings"
----
-The Wayback Machine - https://web.archive.org/web/20050713095839/https://www.disy.cse.unsw.edu.au/Software/Mungi/manifesto.pml
+
+from [The Wayback Machine](https://web.archive.org/web/20050713095839/https://www.disy.cse.unsw.edu.au/Software/Mungi/manifesto.pml)
 
 ## The Mungi Manifesto
 
@@ -46,3 +40,7 @@ This is the basic philosophy. A few practical points:
 - u: as in "put" (never like the "u" sound of "but")
 - ng: similar to the "ng" of "sing", but not like the "ng" of "finger"
 - i: as in "bit" (never like the "i" sound in "bight").
+
+
+
+[Sombrero Project](../Sombrero.md)
