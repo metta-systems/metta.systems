@@ -36,7 +36,7 @@ body.has-scenery .site-content { padding-bottom: 0; }
 .site-nav { display: flex; gap: 36px; }
 .site-nav a { padding: 8px 6px; border-bottom: 4px solid transparent; color: inherit; font: 400 17px/1.4 var(--ui); }
 .site-nav a:hover, .site-nav a[aria-current] { border-color: var(--accent); }
-.search-link svg { width: 1.1em; height: 1.1em; vertical-align: -0.2em; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.search-link svg, .tags-link svg { stroke-linejoin: round; width: 1.1em; height: 1.1em; vertical-align: -0.2em; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
 .search-input { box-sizing: border-box; width: 100%; padding: 10px 14px; border: 2px solid var(--line); background: #fff; font: 400 18px/1.4 var(--ui); }
 
 .site-footer { color: var(--footer-ink); background: var(--footer-paper); border-top: var(--footer-rule); }
