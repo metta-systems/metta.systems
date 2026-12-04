@@ -2,16 +2,7 @@
 title "Kernel monitor"
 +++
 
-- [ ] Kernel Monitor/debugger shell
+A kernel monitor application, invoked by a key binding (such as Ctrl+Esc) will present a graphical view into system memory, threads, cores, etc, and will allow monitoring and manipulating it in real time.
 
-- [ ] Activates upon some keypress (like Ctrl+Esc)
-- [ ] Uses kernel debugger server
-- [ ] Memory inspector
-    - [ ] To see what is allocated where, associate stretches and domains with allocated frames.
-    - [ ] Display it at runtime at the bottom of the screen ...
-- [ ] Implement kernel shell, similar to SBenitez courses
-
-
-> What happens is that seL4 gets a “virtual memory fault” and delivers this to something called the monitor which then prints out the errors you are seeing with `MON|ERROR`. The monitor acts as the initial task and default fault-handler for Microkit.
-
-From [Microkit](https://docs.sel4.systems/projects/microkit/tutorial/part1.html)
+- [core](https://citrons.xyz/journal/2026-04-13) / [src](https://git.citrons.xyz/core/about/)
+- [binvis.io](https://binvis.io)

@@ -6,10 +6,9 @@ title "Unstructured UI design notes"
 
 [Various UI style guides](https://aresluna.org/ui-style-guides/)
 
-
 Right clicking an item brings up (fades in, curtains in) an (almost) fully-fledged window with clicked object positioned in window's top left corner.
 
----
+# Persistent system snapshots
 
 Persistence snapshot indication light in the top right corner:
 
@@ -132,8 +131,8 @@ design sketches made for 3 main resolutions:
 
  * [enso](http://www.humanized.com/enso) + [quicksilver](http://www.youtube.com/watch?v=EBvFUhTqKK4)
 
- * [[Tangible Interfaces]]
- * [[Zooming UI]]
+ * [Tangible Interfaces](Tangible-Interfaces.md)
+ * [Zooming UI](Zooming-UI.md)
  * [Locus OS Concept](http://www.youtube.com/watch?v=1IxG6Su__n4)
  * [Slicker](http://slicker.org/index.php?page_id=107&language=en) ([Usability PDF](http://slicker.org/setup/files/usability.pdf)) -- note: use wayback archive or find the pdf in local saves.
  * [10/GUI](http://www.techcrunch.com/2009/10/13/10gui-one-very-slick-desktop-multi-touch-concept-video/)
