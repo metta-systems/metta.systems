@@ -1,17 +1,13 @@
 +++
 title "Publications"
+date "2025-06-17"
+extra {
+  source "https://faculty.cs.gwu.edu/gparmer/pubs.html"
+  author "Gabriel Parmer"
+}
+tags "clippings"
 +++
----
-title: "Publications newer"
-source: "https://faculty.cs.gwu.edu/gparmer/pubs.html"
-author:
-  - "[Gabriel Parmer]"
-published:
-created: 2025-06-17
-description:
-tags:
-  - "clippings"
----
+
 ## Publications
 
 Many of these publications are products of our work on [Composite](http://composite.seas.gwu.edu/).
@@ -37,7 +33,7 @@ Most of the code underlying these publications can be found on [github](https://
 - Yuxin Ren, Gabriel Parmer, Dejan Milojicic Ch’i: Scaling Microkernel Capabilities in Cache-Incoherent Systems, in the International Workshop on Runtime and Operating Systems for Supercomputers (ROSS) 2020, ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/chi20ross.pdf), [video](https://faculty.cs.gwu.edu/gparmer/TBD))
 - Gregor Peach, Runyu Pan, Zhuoyi Wu, Gabriel Parmer, Christopher Haster, Ludmila Cherkasova eWASM: Practical Software Fault Isolation for Reliable Embedded Devices, in Proceedings of the International Conference on Embedded Software (EMSOFT), 2020 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/emsoft20wasm.pdf), [video](https://www.youtube.com/watch?v=x5j4AuwZbYE))
 - Yuxin Ren, Guyue Liu, Vlad Nitu, Wenyuan Shao, Riley Kennedy, Gabriel Parmer, Timothy Wood, Alain Tchana Fine-Grained Isolation for Scalable, Dynamic, Multi-tenant Edge Clouds, in Proceedings of the USENIX Annual Technical Conference (USENIX ATC), 2020 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/atc20edgeos.pdf), [video](https://www.usenix.org/conference/atc20/presentation/ren))
-- Phani Kishore Gadepalli, Runyu Pan, Gabriel Parmer, Slite: OS Support for Near Zero-Cost, Configurable Scheduling, in Proceedings of the 26th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2020 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas20slite.pdf), [video](https://www.youtube.com/watch?v=4Y4mS7j-wL4))
+- Phani Kishore Gadepalli, Runyu Pan, Gabriel Parmer, Slite: OS Support for Near Zero-Cost, Configurable Scheduling, in Proceedings of the 26th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2020 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas20slite.pdf), [video](https://www.youtube.com/watch?v=4Y4mS7j-wL4)) #toread
 	*- **Distinguished paper award***
 - Yuxin Ren, Gabriel Parmer, Dejan Milojicic Bounded Incoherence: A Programming Model for Non-Cache-Coherent Shared Memory Architectures, in Proceedings of the Eleventh International Workshop on Programming Models and Applications for Multicores and Manycores (PMAM), 2020 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/pmam20bi.pdf))
 - Yuxin Ren, Gabriel Parmer, Scalable Data-structures with Hierarchical, Distributed Delegation, in Proceedings of the ACM/IFIP International Middeware Conference (Middlware), 2019 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/middleware19dps.pdf))
@@ -48,11 +44,11 @@ Most of the code underlying these publications can be found on [github](https://
 - Y. Ren, G. Liu, G. Parmer, B. Brandenburg, Scalable Memory Reclamation for Multi-Core, Real-Time Systems, in Proceedings of the 24th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2018 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas18smr.pdf))
 	*- **Best student-paper award, and Outstanding Paper***
 - R. Pan, G. Peach, Y. Ren, G. Parmer, Predictable Virtualization on Memory Protection Unit-based Microcontrollers, in Proceedings of the 24th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2018 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas18mpu.pdf))
-- Phani Kishore Gadepalli, Robert Gifford, Lucas Baier, Michael Kelly, Gabriel Parmer Temporal Capabilities: Access Control for Time, in the Proceedings of the 38th IEEE Real-Time Systems Symposium (RTSS), 2017 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtss17tcaps.pdf))
+- Phani Kishore Gadepalli, Robert Gifford, Lucas Baier, Michael Kelly, Gabriel Parmer Temporal Capabilities: Access Control for Time, in the Proceedings of the 38th IEEE Real-Time Systems Symposium (RTSS), 2017 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtss17tcaps.pdf)) #toread
 - J. Song, G. Fry, C. Wu and G. Parmer CAML: Machine Learning-based Predictable, System-Level Anomaly Detection, in the 1st Workshop on Security and Dependability of Critical Embedded Real-Time Systems, 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/certs16caml.pdf))
 - J. Marshall, G. Bloom, G. Parmer and R. Simha n-Modular Redundant Real-Time Middleware: Design and Implementation, in the 6th ACM Embedded Operating System Workshop (EWiLi), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/ewili16nmod.pdf))
 - G. Parmer, R. Simha, C. Toombs, P. Vora & T. Wood, Teaching Design Thinking, Writing, and Oral Presentation: Lessons Learned from the Computer Science Senior Design Course at GW, in the Spring Mid-Atlantic ASEE Conference, 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/asee16sd.pdf))
-- Y. Ren, G. Parmer, T. Georgiev, and G. Bloom, CBufs: Efficient, System-Wide Memory Management and Sharing, in the Proceedings of the ACM SIGPLAN International Symposium on Memory Management (ISMM), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/ismm16cbuf.pdf))
+- Y. Ren, G. Parmer, T. Georgiev, and G. Bloom, CBufs: Efficient, System-Wide Memory Management and Sharing, in the Proceedings of the ACM SIGPLAN International Symposium on Memory Management (ISMM), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/ismm16cbuf.pdf)) #toread
 - J. Song, G. Parmer, and G. Bloom, SuperGlue: IDL-Based, System-Level Fault Tolerance for Embedded Systems, in the Proceedings of the 46th IEEE/IFIP International Conference on Dependable Systems and Networks (DSN), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/dsn16sg.pdf))
 - Q. Wang, T. Stamler, and G. Parmer, Parallel Sections: Scaling System-Level Data-Structures, in Proceedings of European Conference on Computer Systems (EuroSys), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/eurosys16ps.pdf)) A version of Parsec code can be found [here](https://github.com/gparmer/Composite/tree/ppos/src/components/lib/ps).
 - G. Bloom, G. Parmer, and R. Simha, LockDown: An Operating System for Achieving Service Continuity by Quarantining Principals, in Proceedings 9th European Workshop on Systems Security (EuroSec), 2016 ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/eurosec16ld.pdf))
@@ -76,17 +72,17 @@ Most of the code underlying these publications can be found on [github](https://
 - Gabriel Parmer and Richard West, Mutable Protection Domains: Adapting System Fault Isolation for Reliability and Efficiency, ACM Transactions on Software Engineering (TSE), July/August 2012. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/tse12.pdf))
 - Qi Wang, Jiguo Song, and Gabriel Parmer. Execution Stack Management for Hard Real-Time Computation in a Component-Based OS. IEEE Real-Time Systems Symposium (RTSS). December 2011. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/hr_stk_final.pdf))
 - Gabriel Parmer and Richard West, Predictable and Configurable Component-based Scheduling in the Composite OS, ACM Transactions on Embedded Computing Systems (TECS), November 2013. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/final_tecs_13.pdf))
-- M. Harlan and G. Parmer. JoinFS: the Design and Implementation of a Semantic File System In Proceedings of the International Conference on Embedded Systems and Applications (ESA), 2011. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/esa11.pdf))
-- Gabriel Parmer and Richard West, HiRes: a System for Predictable Hierarchical Resource Management, to appear in Proceedings of the 17th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS 2011), Chicago, IL, April 2011 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas11_hires.pdf))
+- M. Harlan and G. Parmer. JoinFS: the Design and Implementation of a Semantic File System In Proceedings of the International Conference on Embedded Systems and Applications (ESA), 2011. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/esa11.pdf)) #toread
+- Gabriel Parmer and Richard West, HiRes: a System for Predictable Hierarchical Resource Management, to appear in Proceedings of the 17th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS 2011), Chicago, IL, April 2011 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas11_hires.pdf)) #toread
 	*- **Nominated for best-paper***
 - Richard West and Gabriel Parmer, Application-Specific Service Technologies for Commodity Operating Systems in Real-Time Environments, ACM Transactions on Embedded Computing Systems (TECS), Volume 10, Number 3, 2011 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/acm-tecs-apr-2011.pdf))
 - G. Bloom, G. Parmer, B. Narahari, and R. Simha. Real-Time Scheduling with Hardware Data Structures, Work-in-Progress Session, IEEE Real-Time Systems Symposium, 2010. RTSS 2010. December 2010. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtss10_wip.pdf))
-- G. Parmer and J. Song. Customizable and predictable synchronization in a component-based OS. In Proceedings of the International Conference on Embedded Systems and Applications (ESA), 2010. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/esa10.pdf))
-- G. Parmer. The case for thread migration: Predictable IPC in a customizable and reliable OS. In Proceedings of the Workshop on Operating Systems Platforms for Embedded Real-Time applications (OSPERT '10), 2010. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/ospert10.pdf))
+- G. Parmer and J. Song. Customizable and predictable synchronization in a component-based OS. In Proceedings of the International Conference on Embedded Systems and Applications (ESA), 2010. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/esa10.pdf)) #toread
+- G. Parmer. The case for thread migration: Predictable IPC in a customizable and reliable OS. In Proceedings of the Workshop on Operating Systems Platforms for Embedded Real-Time applications (OSPERT '10), 2010. ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/ospert10.pdf)) #toread
 - Gabriel Parmer and Richard West, "Predictable Interrupt Management and Scheduling in the Composite Component-based System", in Proceedings of the 29th IEEE Real-Time Systems Symposium (RTSS), Barcelona, Spain, 1-3 December 2008 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/parmer_west_rtss08.pdf))
 - Gabriel Parmer and Richard West, "Mutable Protection Domains: Towards a Component-based System for Dependable and Predictable Computing", in Proceedings of the 28th IEEE Real-Time Systems Symposium (RTSS), Tucson, Az, 3-6 December 2007 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/mpd_rtss07.pdf))
 - Richard West and Gabriel Parmer, "Revisiting the Design of Systems for High-Confidence Embedded and Cyber-Physical Computing Environment", position paper at the NSF High Confidence Cyber-Physical Systems Workshop, Arlington, VA, July 2007 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/west_hccps.pdf))
-- Gabriel Parmer, Richard West, and Gerald Fry, "Scalable Overlay Multicast Tree Construction for Media Streaming", in Proceedings of the International Conference on Parallel and Distributed Processing Techniques and Applications (PDPTA '07), June 2007 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/mcast_pdpta.pdf))
+- Gabriel Parmer, Richard West, and Gerald Fry, "Scalable Overlay Multicast Tree Construction for Media Streaming", in Proceedings of the International Conference on Parallel and Distributed Processing Techniques and Applications (PDPTA '07), June 2007 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/mcast_pdpta.pdf)) #toread
 - Gabriel Parmer and Richard West, "Hijack: Taking Control of COTS Systems for Real-Time User-Level Services", in Proceedings of the 13th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS 2007), Bellevue, WA, April 2007 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas07.pdf))
 - Richard West and Gabriel Parmer, "A Software Architecture for Next-Generation Cyber-Physical Systems", position paper at the NSF Cyber-Physical Systems Workshop, Austin Texas, October 2006 ( [pdf](https://faculty.cs.gwu.edu/gparmer/publications/west_cps.pdf))
 - Richard West and Gabriel Parmer, "Application-Specific Service Technologies for Commodity Operating Systems in Real-Time Environments", in Proceedings of the 12th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS '06), San Jose, CA, April 2006

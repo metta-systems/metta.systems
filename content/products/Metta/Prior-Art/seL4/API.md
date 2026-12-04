@@ -1,5 +1,5 @@
 +++
-title "Core Syscalls"
+title "seL4 API"
 +++
 ## Core Syscalls
 

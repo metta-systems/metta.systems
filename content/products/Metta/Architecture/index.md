@@ -96,60 +96,11 @@ UI policy parts:
 
 Metta is implemented as a Single Address Space OS, for QoS management it uses technologies found in Nemesis OS, part of Pegasus project from the University of Cambridge.
 
-Implementation consists of kickstart, glue code, trusted computing base components, library components and applications. Applications are vertically integrated - they perform most of the management themselves with high adaptivity and maintain QoS guarantees by removing contention in services usually done by the OS, which often become bottlenecks.
+Implementation consists of kickstart, nucleus, trusted computing base components, library components and applications. Applications are vertically integrated - they perform most of the management themselves with high adaptivity and maintain QoS guarantees by removing contention in services usually done by the OS, which often become bottlenecks.
 
 Common functionality is implemented as library components, which give standard tested implementations of many functions needed by applications in Metta environment, and also save memory by sharing code and static data between applications.
 
-#### Single Address Space
-
-Virtual address space in Metta is single, shared between all processes. This means that virtual to physical
-mapping is equivalent in all domains.
-
-One or more domains may be part of the same protection domain. This means they have the same access rights to the same set of virtual address ranges.
-
-Domain may be part of more than one protection domains. This allows easy sharing by specifying protection domains at the stretch level and by adding domains using the same stretch into the same protection domain.
-
-Implementation detail: on x86, for efficiency there is only one page directory and access rights for the memory frame correspond to global stretch access rights. Once the domain is activated and tries to perform operation not allowed by the global rights, it will fault and the fault handler will then check, if protection domain has more rights actually, in this case the page directory will be updated with new rights and the stretch these frames belong to will be added to a "altered stretches" list for the domain.
-
-##### Stretches
-
-Any domain may request a stretch from a stretch allocator, specifying the desired size and (optionally) a starting address and attributes. Should the request be successful, a new stretch will be created and returned to the caller. The caller is now the owner of the stretch. The starting address and length of the returned stretch may then be queried; these will always be a multiple of the machine's page size. The stretch is a part of protection domain.
-
-Memory protection operations are carried out by the application through the stretch interface. This talks directly to the low-level translation system via simple system calls; it is not necessary to communicate with the system domain. Protection can be carried out in this way due to the protection model chosen which includes explicit rights for "change permissions" operations. A light-weight validation process checks if the caller is authorised to perform an operation.
-
-It is also necessary that the frame which is being used for mapping (or which is being unmapped) is validated.
-This involves ensuring that the calling domain owns the frame, and that the frame is not currently mapped or nailed. These conditions are checked by using the RamTab, which is a simple enough structure to be used by low-level code.
-
-Protection is carried out at stretch granularity -- every protection domain provides a mapping from the set of valid stretches to a subset of read, write, execute, meta. A domain which holds the meta right is authorised to modify protections and mappings on the relevant stretch. Domain may grant read/write/execute to another domain, if needed. Meta is only available to the owner and can be passed to one domain at a time only.
-
-The accessibility of a stretch is determined by a combination of two things: the permissions for the stretch in the current protection domain and the global permissions of the stretch. The global permissions specify a minimum level of access that all domains share.
-
-##### Translation system
-
-The translation system deals with inserting, retrieving or deleting mappings between virtual and physical addresses. As such it may be considered an interface to a table of information held about these mappings; the actual mapping will typically be performed as necessary by whatever memory management hardware or software is present.
-
-The translation system is divided into two parts: a high-level management module, and the low-level trap handlers and system calls. The high-level part is private to the system domain, and handles the following:
-
- * Bootstrapping the MMU (in hardware or software), and setting up initial mappings,
- * Adding, modifying or deleting ranges of virtual addresses, and performing the associated page table management,
- * Creating and deleting protection domains,
- * Initialising and partly maintaining the RamTab; this is a simple data structure that maintains information about the current use of frames of main memory.
-
-The high-level translation system is used by both the stretch allocator and the frames allocator.
-The stretch allocator uses it to setup initial entries in the page table for stretches it has created,
-or to remove such entries when a stretch is destroyed. These entries contain protection information but are
-by default invalid: i.e. addresses within the range will cause a page fault if accessed.
-
-Placing this functionality within the system domain means that the low-level translation system
-does not need to be concerned with the allocation of page-table memory. It also allows protection faults,
-page faults and "unallocated address" faults to be distinguished and dispatched to the faulting application.
-The frames allocator, on the other hand, uses the RamTab to record the owner and logical frame width
-of allocated frames of main memory.
-
-Stretch driver is located inside application space, provided by the shared library code or implemented by the
-application itself. It interfaces with frame allocator to provide backing RAM storage for stretches it manages.
-
-User domain calls map/unmap from the stretch driver. Either mapping or unmapping a virtual address "va" requires that the calling domain is executing in a protection domain which holds a meta right for the stretch containing "va". A consequence of this is that it is not possible to map a virtual address which is not part of some stretch.
+#### [SAS](SASOS.md)
 
 #### Kickstart
 
@@ -257,20 +208,7 @@ There are several types of recommendations: direct address (somebody recommends 
 People can rate the recommendation itself, by approving it, ignoring or rejecting it. Result of this action affects how the same type of recommendations from the same user will be treated in the future.
 So builds the recommendation network.
 
-##### Contexts
-
-http://www.remem.org/ The Remembrance Agent - Context data miner.
-
-http://en.wikipedia.org/wiki/Memex - Associative trails
-
-
-Contexts - the kind of activity you have at your computer. For example, a Chat context would definitely enable all popups and sounds and open multiple chat windows and have a browser preloaded in case
-your peers share some links.
-On the other hand a Presentation context will suppress all popups (your colleagues love to see these "Oh, honey, it was great last night" bubbles during presentations or even worse, don't they?), set your status as DND everywhere, suppress sounds and other programs like wifi password dialogs - all you don't need to get in the way when giving presentation.
-A Screensaver context would kick in when screensaver activates or you lock the screen manually. It will set you to Away everywhere (or even Not Available - depending on options available in particular IM protocol), it will reserve whole screen space for running the screensaver app - no more popups _getting through the screensaver_ like it sometimes happens on X11 with badly written apps, and run it with specified process priority.
-You can have a Browsing context for example, too. It will fire up your favourite browser(s), have it open the sites you read regularly without need to reopen tabs or load a saved web profile manually.
-
-Hope you can see the power of contexts already.
+#### [Contexts](../Vision/Contexts-and-Modalities.md)
 
 ##### Data
 
@@ -284,26 +222,33 @@ Address Book gathers all contact information about your peers, so it's just as e
 
 ##### Data exchange
 
-@sa devices interchanging data when in proximity. find url.
+Cory Doctorow's 2004 novel `Eastern Standard Tribe`.
 
+One of the central ideas in the novel is a "traffic Napster" — a system for car-to-car file sharing, using the physical proximity of motorists to exchange digital content.
 
-#todo organize
+> Drivers on the MassPike who used traffic jams to download music from nearby cars
 
-Xanadu 17 rules:
-* Every Xanadu server is uniquely and securely identified.
-* Every Xanadu server can be operated independently or in a network.
-* Every user is uniquely and securely identified.
-* Every user can search, retrieve, create and store documents.
-* Every document can consist of any number of parts each of which may be of any data type.
-* Every document can contain links of any type including virtual copies ("transclusions") to any other document in the system accessible to its owner.
-* Links are visible and can be followed from all endpoints.
-* Permission to link to a document is explicitly granted by the act of publication.
-* Every document can contain a royalty mechanism at any desired degree of granularity to ensure payment on any portion accessed, including virtual copies ("transclusions") of all or part of the document.
-* Every document is uniquely and securely identified.
-* Every document can have secure access controls.
-* Every document can be rapidly searched, stored and retrieved without user knowledge of where it is physically stored.
-* Every document is automatically moved to physical storage appropriate to its frequency of access from any given location.
-* Every document is automatically stored redundantly to maintain availability even in case of a disaster.
-* Every Xanadu service provider can charge their users at any rate they choose for the storage, retrieval and publishing of documents.
-* Every transaction is secure and auditable only by the parties to that transaction.
-* The Xanadu client-server communication protocol is an openly published standard. Third-party software development and integration is encouraged.
+Some motorists operate in promiscuous mode, accumulating enormous music collections and redistributing them to other passing vehicles. Doctorow describes these motorists as a collective memory for the network.
+
+The system effectively implements:
+- Opportunistic peer discovery.
+- Proximity-based content exchange.
+- Mobile distributed caches.
+- Incentives for maintaining large content repositories.
+- Decentralized content distribution without continuous connectivity.
+
+[Roadcasting (2005)](https://craphound.com/est/2005/06/02/roadcasting-tech-gimmick-from-est-coming-true-2/)
+
+The broader research area is `opportunistic networking` (OppNet), closely related to:
+- Delay-tolerant networking (DTN) — communication without a continuous end-to-end path.
+- Store-carry-forward networking — devices physically transport data between encounters.
+- Content-centric networking (CCN) — requesting named content rather than communicating with a specific host.
+- Epidemic routing — information spreads through successive peer encounters.
+- Opportunistic content dissemination — exchanging relevant content whenever connectivity becomes available.
+
+| Year | Project / paper | Concept |
+|------|-----------------|---------|
+| 2004 | An Economic Model for Resource Exchange in Mobile Peer-to-Peer Networks | Passing vehicles barter information resources. |
+| 2009 | Broadside| Devices discover and synchronize files during brief encounters, tested at relative speeds of 140 mph. |
+| 2010 | FleaNet: A Virtual Market Place on Vehicular Networks | Devices propagate offers and requests until matching peers are found. |
+| 2012 | DTN Content Sharing Among Commuters | Mobile devices delegate outstanding download requests to encountered peers. |

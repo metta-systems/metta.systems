@@ -1,5 +1,5 @@
 +++
-title "Bump frame allocation for:"
+title "seL4 Boot Sequence"
 +++
 NOTE: This section focuses on the ARM architecture.
 

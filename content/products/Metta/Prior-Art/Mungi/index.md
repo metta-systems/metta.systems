@@ -1,23 +1,17 @@
 +++
 title "Mungi"
+extra { source "https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au/Software/Mungi/" }
+date "2025-06-15"
+tags "clippings"
 +++
----
-title: "Software : Mungi"
-source: "https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au/Software/Mungi/"
-author:
-published:
-created: 2025-06-15
-description:
-tags:
-  - "clippings"
----
-The Wayback Machine - https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au:80/Software/Mungi/
 
-## Mungi
+from [The Wayback Machine](https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au:80/Software/Mungi/)
+
+## Mungi (1992-2004)
 
 ## Overview
 
-Mungi is an operating system based on the idea of a *single address space*, shared by all processes and processors in the system. The aim of the project is to show that such a single-address-space operating system (SASOS):
+Mungi is an operating system based on the idea of a *single address space*, shared by all processes and processors in the system. The aim of the project is to show that such a single-address-space operating system ([SASOS](../SASOS-Project.md)):
 
 - can work on standard hardware
 - can be made as secure as traditional systems
@@ -28,8 +22,8 @@ In addition, we are trying to build Mungi as a very pure SASOS, that is *all dat
 
 Check these links for further information:
 
-- [Mungi philosophy and etymology](https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au/Software/Mungi/manifesto.pml)
-- [Frequently asked questions](https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au/Software/Mungi/faq.pml) on Mungi and single-address-space operating systems
+- [Mungi philosophy and etymology](Manifesto.md)
+- [Frequently asked questions](FAQ.md) on Mungi and single-address-space operating systems
 - [Mungi source code](https://web.archive.org/web/20050404012531/http://www.disy.cse.unsw.edu.au/Software/Mungi/src/)
 
 ## Publications
@@ -67,13 +61,7 @@ Check these links for further information:
 - Angel at City University, London
 - [Texas](https://web.archive.org/web/20050404012531/ftp://ftp.cs.dartmouth.edu/pub/sasos/projects/Texas)
 - [Sombrero](https://web.archive.org/web/20050404012531/http://www.eas.asu.edu/%7Esasos)
-- Nemesis
+- **Nemesis**
 - IBM AS/400
 - Arias at INRIA, France
 - [Eros](https://web.archive.org/web/20050404012531/http://www.eros-os.org/)
-
----
-
-## Unrelated Projects
-
-- [King Mungi](https://web.archive.org/web/20050404012531/http://www.kingmungi.com.au/) is a band from Brisbane. Mungi means *little man* in Pidgeon..

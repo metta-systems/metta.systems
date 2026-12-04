@@ -1,5 +1,5 @@
 +++
-title "Philosophy and Architecture"
+title "Pebble Philosophy and Architecture"
 +++
 **This is a summary/overview page.**
 
@@ -37,8 +37,6 @@ The Pebble philosophy consists of the following four key ideas.
 
 
 > ... and direct transfer of control from clients to their servers without scheduler intervention. <- a benefit for thread-migration
-
-(see-also:: [[🤘🏼 Metta/Concepts/Scheduling]])
 
 # Glue code
 
