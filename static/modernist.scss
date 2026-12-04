@@ -218,6 +218,51 @@ blockquote {
     }
 }
 
+/* Nested quotes (> / >> / >>>) render as a chat: each nesting level is a speaker
+   with its own side and colour. Plain single-level quotes keep the box above. */
+blockquote:has(> blockquote) {
+    --level-paper: var(--quote-paper);
+    --tail: 16px 16px 16px 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 0;
+    background: none;
+    box-shadow: none;
+
+    blockquote {
+        --level-paper: color-mix(in oklab, var(--quote-paper) 72%, var(--accent));
+        --tail: 16px 16px 4px 16px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 10px;
+        align-self: stretch;
+        margin: 0;
+        padding: 0;
+        background: none;
+        box-shadow: none;
+    }
+
+    blockquote blockquote {
+        --level-paper: color-mix(in oklab, var(--quote-paper) 72%, var(--link));
+        --tail: 16px 16px 16px 4px;
+        align-items: flex-start;
+    }
+
+    > :not(blockquote),
+    blockquote > :not(blockquote) {
+        max-width: 80%;
+        margin: 0;
+        padding: 10px 16px;
+        text-align: left;
+        background: var(--level-paper);
+        border-radius: var(--tail);
+        box-shadow: rgba(0, 0, 0, 0.25) 0 1px 4px;
+    }
+}
+
 .post-quote {
     p {
         font-family: var(--body);
