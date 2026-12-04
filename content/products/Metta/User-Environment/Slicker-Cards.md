@@ -1,7 +1,7 @@
 +++
-title "Cards (since 27.05.2013)"
+title "Slicker Cards"
+tags "slicker" "ui"
 +++
-#slicker #ui 
 
 ![slicker-large](../image/slicker-large.png)
 
@@ -11,13 +11,9 @@ title "Cards (since 27.05.2013)"
 
 ![slicker-comparison](../image/slicker-comparison.png)
 
-From http://slicker.org/setup/files/slicker_redesign_paper.pdf:
+From [http://slicker.org/setup/files/slicker_redesign_paper.pdf](../image/slicker_redesign_paper.pdf)
 
-![slicker_redesign_paper](../image/slicker_redesign_paper.pdf)
-
-From http://slicker.org/setup/files/usability.pdf (december 2009)
-
-![slicker-usability](../image/slicker-usability.pdf)
+From [http://slicker.org/setup/files/usability.pdf (december 2009)](../image/slicker-usability.pdf)
 
 ## Cards (since 27.05.2013)
 

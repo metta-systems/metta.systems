@@ -1,6 +1,6 @@
 +++
 draft #true
-title "Merge me"
+title "Chat idea - merge it or back to vault?"
 +++
 
 Chat idea based on social circles and Matt Dinnimans 7th crawler Carl book: bands
