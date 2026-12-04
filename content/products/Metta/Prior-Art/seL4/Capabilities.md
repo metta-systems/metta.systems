@@ -7,7 +7,7 @@ title "Frame"
 
 - Badging cannot be applied again (one-time operation)
 
-![[seL4 capability structure.png]]
+![seL4 capability structure](../../image/seL4-capability-structure.png)
 
 # Frame
 

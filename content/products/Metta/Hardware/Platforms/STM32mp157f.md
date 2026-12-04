@@ -14,4 +14,4 @@ This board has open specs for _everything_, _except_ the 3D core.
 
 https://www.phoronix.com/search/Etnaviv
 
-![[stm32mp157ad_block_diagram.jpg]]
+![stm32mp157ad_block_diagram](../../image/stm32mp157ad_block_diagram.jpg)

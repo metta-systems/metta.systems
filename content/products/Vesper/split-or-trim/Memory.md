@@ -24,7 +24,7 @@ A stack-based allocator sounds like a memory-effective solution. See http://www.
 
 #### L4
 
-Also see L4's funky TLB-flush-cost-small-spaces address-space switcher. [Liedtke 1995]
+Also see L4's funky TLB-flush-cost-small-spaces address-space switcher. \[Liedtke 1995]
 
 *On microkernel construction - Appendix A:* An Abstract Model of Address Spaces
 

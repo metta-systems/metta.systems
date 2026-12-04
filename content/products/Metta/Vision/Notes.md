@@ -1,3 +1,7 @@
++++
+title "Assorted notes"
++++
+
 Kuso new internet:
     "Kami" (paper) origami.
     Origami - аллегория восприятия. Что мы увидели и почувствовали, без навешивания ярлыков.

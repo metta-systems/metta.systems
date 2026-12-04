@@ -670,7 +670,7 @@ Fortunately, you never see this instruction in the wild. The two cases are split
 
 The `UBFX` instruction handles the case of `UBFM` where immr ≤ imms and reinterprets it as a bitfield extraction:
 
-![[raymond_chen_part7_ubfx.png]]
+![raymond_chen_part7_ubfx](raymond_chen_part7_ubfx.png)
 
 Since immr ≤ imms, the right-rotation by immr is the same as a right-shift by immr.
 
@@ -683,7 +683,7 @@ And then we have the other case, where immr > imms:
 
 The `UBFIZ` instruction reinterprets the `UBFM` as a bitfield insertion, and reinterprets the right-rotation as a left-shift. This reinterpretation is valid because immr > imms, so we are always rotating more bits than we extracted.
 
-![[raymond_chen_part7_ubfiz.png]]
+![raymond_chen_part7_ubfiz](raymond_chen_part7_ubfiz.png)
 
 
 There is also a signed version of this instruction:
@@ -716,12 +716,12 @@ This behaves the same as the unsigned version, except that the upper bits are fi
 
 Here is the operation of `SBFX` in pictures:
 
-![[raymond_chen_part7_sbfx.png]]
+![raymond_chen_part7_sbfx](raymond_chen_part7_sbfx.png)
 
 
 And here is `SBFIZ`:
 
-![[raymond_chen_part7_sbfiz.png]]
+![raymond_chen_part7_sbfiz](raymond_chen_part7_sbfiz.png)
 
 Note that in the case of `SBFIZ`, the lower bits are still zero-filled.
 
@@ -752,7 +752,7 @@ Again, you will never see this instruction in the wild because it always disasse
 
 The `BFXIL` instruction is like the `UBFX` and `SBFX` instructions, but instead of filling the unused bits with zero or sign bits, the original bits of the destination are preserved.
 
-![[raymond_chen_part7_bfxil.png]]
+![raymond_chen_part7_bfxil](raymond_chen_part7_bfxil.png)
 
     ; bitfield insert
     ; (used when immr > imms)
@@ -765,7 +765,7 @@ The `BFXIL` instruction is like the `UBFX` and `SBFX` instructions, but in
 
 The `BFI` instruction is like the `UBFIZ` and `SBFIZ` instructions, but instead of filling the unused bits with zero or sign bits, the original bits of the destination are preserved.
 
-![[raymond_chen_part7_bfi.png]]
+![raymond_chen_part7_bfi](raymond_chen_part7_bfi.png)
 
     ; bitfield clear
     ; replace w bits in destination starting at lsb
@@ -777,7 +777,7 @@ The `BFI` instruction is like the `UBFIZ` and `SBFIZ` instructions, but in
 
 The `BFC` instruction just inserts zeroes.
 
-![[raymond_chen_part7_bfc.png]]
+![raymond_chen_part7_bfc](raymond_chen_part7_bfc.png)
 
 The last instruction in the bitfield manipulation category is word/doubleword extraction.
 
@@ -790,7 +790,7 @@ The last instruction in the bitfield manipulation category is word/doubleword ex
 
 The _extract register_ instruction treats its inputs as a register pair and extracts a register-sized stretch of bits from them. This can be used to synthesize multiword shifts.
 
-![[raymond_chen_part7_extr.png]]
+![raymond_chen_part7_extr](raymond_chen_part7_extr.png)
 
 Note that the two input registers are concatenated in big-endian order.
 
@@ -820,15 +820,15 @@ The hard-coded shifts are done by repurposing the versatile [bitfield manipulat
 
 Left shifting is done by doing a bit insertion of the surviving bits into the upper bits of the destination. It’s the special case where the number of bits is exactly equal to the register size minus the shift amount.
 
-![[raymond_chen_part8_lsl.png]]
+![raymond_chen_part8_lsl](raymond_chen_part8_lsl.png)
 
 Right shifting is the same thing, but using the unsigned bitfield extract instruction to go in the opposite direction:
 
-![[raymond_chen_part8_lsr.png]]
+![raymond_chen_part8_lsr](raymond_chen_part8_lsr.png)
 
 And arithmetic right shifting uses the signed bitfield extract in order to get sign-extension behavior.
 
-![[raymond_chen_part8_asr.png]]
+![raymond_chen_part8_asr](raymond_chen_part8_asr.png)
 
 Rotation can be synthesized from double-register extraction by using the rotation source as both of the source registers for extraction.
 
@@ -836,7 +836,7 @@ Rotation can be synthesized from double-register extraction by using the rotatio
     ; extr  Rd, Rs, Rs, #shift
     ror     Rd/zr, Rs/zr, #shift
 
-![[raymond_chen_part8_ror.png]]
+![raymond_chen_part8_ror](raymond_chen_part8_ror.png)
 
 Note that there is no “rotate with carry” instruction. The AArch32 `rrx` instruction does not exist in AArch64.¹ It would have been handy for [finding the average of two unsigned integers without overflow](https://devblogs.microsoft.com/oldnewthing/20220207-00/?p=106223).
 
@@ -1146,7 +1146,7 @@ There are some ambiguous encodings, because a constant offset in the range 0 …
 
 Windows enables automatic unaligned access fixups. Simple unaligned memory accesses are fixed up automatically by the processor, but you lose atomicity: It is possible for an unaligned memory access to read a torn value. Any such tearing is at the byte level.
 
-![[raymond_chen_part12_misread.png]]
+![raymond_chen_part12_misread](raymond_chen_part12_misread.png)
 
 The misaligned halfword read from processor 1 could produce `34|56`, `34|EF`, `CD|56`, or `CD|EF`. But it won’t produce `3D|EF`.
 
@@ -2104,7 +2104,7 @@ The prologue breaks up into five sections, as marked off by comments above.
 
 On entry to the function, we have this:
 
-![[raymond_chen_part21_entry_stack.png]]
+![raymond_chen_part21_entry_stack](raymond_chen_part21_entry_stack.png)
 
 The first order of business is to apply return address protection.
 
@@ -2116,19 +2116,19 @@ Let’s walk through that “push” again:
 
 The effective address is sp − `0x30`, which is `0x30` bytes below the current stack pointer. At that location, we store the fp and lr registers, and then the effective address is written back to the base register sp.
 
-![[raymond_chen_part2_stack_frame1.png]]
+![raymond_chen_part2_stack_frame1](raymond_chen_part2_stack_frame1.png)
 
 The next instruction stores the x19 and x20 registers into the register save area we just created.
 
     stp     x19, x20, [sp, #0x10]
 
-![[raymond_chen_part2_stack_frame2.png]]
+![raymond_chen_part2_stack_frame2](raymond_chen_part2_stack_frame2.png)
 
 And the last instruction in the set saves the lone x21 register.
 
     str     x21, [sp, #0x20]
 
-![[raymond_chen_part2_stack_frame3.png]]
+![raymond_chen_part2_stack_frame3](raymond_chen_part2_stack_frame3.png)
 
 - ! The stack must remain 16-byte aligned, which means that space must be reserved in multiples of 2 registers. We have an odd number of registers to save, so one of the spaces we reserved for the register save area goes to waste. (In theory, the compiler could decide to use it to record a local variable, but in practice it doesn’t.)
 
@@ -2137,7 +2137,7 @@ The second part of the prologue re-establishes the frame chain.
     ; link this frame onto the frame chain
     mov     fp, sp
 
-![[raymond_chen_part2_stack_frame4.png]]
+![raymond_chen_part2_stack_frame4](raymond_chen_part2_stack_frame4.png)
 
 If the function contains a stack-based array, then the prologue inserts the [GS cookie](https://docs.microsoft.com/en-us/cpp/build/reference/gs-buffer-security-check) onto the stack so that a buffer overflow from the stack-based array is likely to corrupt the cookie before it gets to the saved return address.
 
@@ -2153,7 +2153,7 @@ Finally, the prologue allocates space for stack-based local variables and outbou
 
 We then reach the function body with this stack layout:
 
-![[raymond_chen_part2_stack_frame5.png]]
+![raymond_chen_part2_stack_frame5](raymond_chen_part2_stack_frame5.png)
 
 When the function returns, the above steps are reversed.
 
@@ -2214,7 +2214,7 @@ could have a prologue that goes something like
 
 for a combined stack layout of
 
-![[raymond_chen_part22_variadic_stack.png]]
+![raymond_chen_part22_variadic_stack](raymond_chen_part22_variadic_stack.png)
 
 There is no change to the epilogue because variadic inbound register parameters don’t need to be preserved across the call.
 

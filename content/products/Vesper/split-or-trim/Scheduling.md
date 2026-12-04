@@ -20,6 +20,6 @@ The desire to move such decisions out of the kernel make interesting variants wh
 (see-also:: [[Nemesis bits]])
 
 RT-friendly scheduling in seL4:
-![[seL4 Benno scheduling.png]]
+![seL4 Benno scheduling](../image/seL4-Benno-scheduling.png)
 
 (see-also:: [[Composite]]) does user-level scheduling.

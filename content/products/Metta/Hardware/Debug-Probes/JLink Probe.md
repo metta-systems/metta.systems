@@ -64,7 +64,7 @@ green - RXD
 red - TXD
 ```
 
-![[JTAg RasPi4 pinout.png]]
+![JTAg RasPi4 pinout](../../image/JTAG-RasPi4-pinout.png)
 
 # SWD connection
 

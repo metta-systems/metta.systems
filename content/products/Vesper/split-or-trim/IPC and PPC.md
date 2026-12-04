@@ -8,14 +8,14 @@ From [Gernot's blog](https://microkerneldude.wordpress.com/2019/03/07/how-to-and
 > IPC is a user-controlled context switch with benefits.
 > - Chuck Gray
 
-![seL4-ChuckGray-IPC.png]
+![seL4 Chuck Gray IPC](../image/seL4-ChuckGray-IPC.png)
 (**migrating threads**)
 
 You switch to a different thread (usually in a different address space), without involving the scheduler. The _benefit_ is that you get to carry along a bit of data.
 
 > IPC is the seL4 mechanism for implementing cross-domain function calls.
 
-![[seL4-PPC.png]]
+![seL4 PPC](../image/seL4-PPC.png)
 
 Present seL4 mainline has the clients represented implicitly, but this being fixed with the introduction of **explicit reply capabilities** in the [new mixed-criticality (MCS) kernel](https://ts.data61.csiro.au/projects/TS/realtime.pml) that is making its way through verification, and will eventually replace mainline. The MCS kernel makes invocation more like a function call, by providing passive servers, effectively resulting in *a migrating-threads model*.
 
@@ -81,7 +81,7 @@ IPC makes use of portals - pieces of code, used as trampolines into the kernel t
  * Reliable
  * Portals (allow ad-hoc optimized IPC paths).
 
-[[Pebble]]
+[Pebble](/products/Metta/Prior-Art/Pebble.md)
 
 A **portal** is a piece of trusted code that transfers the calling thread from the invoking task to the invoked task and may perform additional actions (parameter modification, virtual memory, etc.).
  - portal code is generated dynamically and performs portal-specific actions.
@@ -118,7 +118,7 @@ The portal specification includes:
 
 To transfer control to B, A’s thread executes a trap instruction, which transfers control to the nucleus. The nucleus determines which portal A wishes to invoke, looks up the address of the associated portal code, and transfers control to the portal code. The portal code is responsible for saving registers, copying arguments, changing stacks, and mapping pages shared between the domains. The portal code then transfers control to component B.
 
-![portal transfer](portal_transfer.png)
+![portal transfer](../image/portal_transfer.png)
 
 As part of a portal traversal, the portal code can manipulate the page tables of the invoking and/or invoked protection domains. This most commonly occurs when a thread wishes to map, for the duration of the portal invocation, a region of memory belonging to the invoking protection domain into the virtual address space of the invoked protection domain; this gives the thread a window into the address space of the invoking protection domain while running in the invoked protection domain. When the thread returns, the window is closed. <-- ''this is due to observation that IPC usually contains either small paramaters that fit into registers or big parameters that can easier be mapped as whole page or several pages of memory.''
 
@@ -132,7 +132,7 @@ Portal code may **never block** and may not contain loops. This is essential to 
 
 Portal code is generated at runtime by portal manager, using code templates provided by various managers involved in portal invocation and client-server interface specification (level of trust, processing of arguments and return values).
 
-> cache flushing. We can reduce this time by employing various techniques used for run-time code generation, e.g., the techniques used by VCODE [Engler96].
+> cache flushing. We can reduce this time by employing various techniques used for run-time code generation, e.g., the techniques used by VCODE \[Engler96].
 
 \[Engler96] D. Engler, “VCODE: A Retargetable, Extensible, Very Fast Dynamic Code Generation System”, Proc. Conference on Programming Language Design and Implementation (PLDI’96), pp. 160-170 (1996). **\[vcode-pldi.ps]**
 

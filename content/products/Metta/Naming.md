@@ -37,7 +37,7 @@ Good names are important! Already used names are in **bold**.
  * Nabu - babylonian god of wisdom and writing -- name for an obsidian-like knowledge base
  * Bragi (god of poetry) - name for a text editor
      * thought to use Baldr as editor name, because pretty - but below says it's better as a gui system name, perhaps true.
- - Edda - (kernel?) debugger (see [[Ideas|UI Ideas]])
+ - Edda - (kernel?) debugger (see [UI Ideas])
  * Eir - (goddess of healing) "A breathe of Eir"
  * Erin - One of three queens of the Tuatha De Danann (Áes dána).
  * Atta - self/ego (buddhist)

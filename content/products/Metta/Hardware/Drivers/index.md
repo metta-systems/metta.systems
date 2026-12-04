@@ -8,7 +8,7 @@ title "Drivers"
 - [ ] VC4
     - [ ] 3D accel
         - [ ] GLES on RPi3: https://github.com/LdB-ECM/Raspberry-Pi/blob/master/GLES2_Rotate/rpi-GLES.c
-- [x] [[🔈 Audio]]
+- [x] [Audio]
 - [ ] Wired Network
 - [ ] Wifi
 - [ ] Bluetooth
@@ -61,7 +61,7 @@ CSUD lacks interrupt transfers, but [Circle USB](https://github.com/rsta2/circle
       * Use ipv6 packets
         * needs network stacking/layering
 
-![[pl011_impls.png]]
+![pl011_impls](../../image/pl011_impls.png)
 
 
 # Completed

@@ -93,4 +93,4 @@ Package structure allows installing several binary-incompatible libraries alongs
 
 `libraryname.dl` is a common name for dynamic library loaded by dyl server. `libraryname.lib` is a static library, which is usually linked in by the appropriate linker, but it might be possible to open them at runtime by using the same string feature specifiers and a bit of magic.
 
-(see-also:: [[#OMOS]])
+(Bibliography link to OMOS? See index.md for citeseer)

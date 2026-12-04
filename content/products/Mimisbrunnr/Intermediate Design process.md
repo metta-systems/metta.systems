@@ -1,3 +1,7 @@
++++
+title "Design process"
++++
+
 This is a great question that sits at the intersection of information retrieval, database internals, and knowledge representation. Let me walk through the landscape from most practical/proven to more exotic.
 
 ## The Core Problem

@@ -1,3 +1,7 @@
++++
+title "plan"
++++
+
 - [ ] Native "files" should be possible to store in multiple blobs (for example, an object file some.o can be split into code, data and debug info sections stored separately, but accessed as a single thing - copying would copy all sections at the same time for example; but it will make linking much easier - for example no need to copy debug info around, just refer to this particular sub-blob).
 
 #### Similar filesystems

@@ -1,3 +1,7 @@
++++
+title "Design"
++++
+
 ### 1.1 Naming
 
 The system follows a Norse mythological naming convention consistent with the broader Mettā ecosystem:

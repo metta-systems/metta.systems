@@ -4,7 +4,7 @@ draft #true
 +++
 (see-also:: [EROS/Lite](https://github.com/capros-os/capros/blob/master/docs/ErosLite/ErosLite.html))
 
-Converted from pdf [[EROS A Capability System.pdf]]:
+Converted from pdf [EROS A Capability System.pdf](EROS-A-Capability-System.pdf):
 
 # EROS: A Capability System
 
@@ -535,15 +535,3 @@ P. Harbison. HYDRA/C.mmp: An Exper- imental Computer System McGraw Hill,
 
 
 View publication stats
-
-
-
-
-
-
-
-
-
-
-
-

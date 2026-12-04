@@ -33,7 +33,7 @@ https://github.com/daniel5151/gdbstub
 
 ---
 
-![[lldb-embedded-target.png]]
+![lldb-embedded-target](image/lldb-embedded-target.png)
 
 https://llvm.org/devmtg/2016-03/Tutorials/LLDB-tutorial.pdf
 

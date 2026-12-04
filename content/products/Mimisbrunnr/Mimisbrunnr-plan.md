@@ -1,3 +1,7 @@
++++
+title "plan in graphics"
++++
+
 ```mermaid
 %%{init: {'theme': 'base', 'themeVariables': {'background': '#ffffff', 'primaryColor': '#e8edf3', 'primaryTextColor': '#1b1f24', 'primaryBorderColor': '#5b6b7f', 'lineColor': '#7a828c', 'clusterBkg': '#f6f7f9', 'clusterBorder': '#9aa3ad', 'titleColor': '#1b1f24', 'edgeLabelBackground': '#ffffff', 'fontSize': '14px'}}}%%
 flowchart LR

@@ -7,7 +7,7 @@ title "Merge me"
 
 #kernel
 
-Vesper is a tiny kernel used as a base for [[Metta|Metta]] OS.
+Vesper is a tiny kernel used as a base for Metta OS.
 
 It tries to remain small and secure. To achieve this, kernel functionality is extremely limited - it provides only `address space isolation` and `IPC` via `capabilities`, after boot-up kernel does not allocate any memory itself.
 
@@ -27,11 +27,7 @@ A capability-based single-address-space nano-kernel.
 - $ Capabilities are a mechanism providing access rights control and universal authority delegation for OS objects.
 - $ Interrupts come from hardware, usually in privileged mode and kernel is responsible for translating them into invocations of the device drivers' handlers. This is a hardware mechanism,  all policy decisions about interrupts are delegated to the library OS. 
 
-@sa [[🤘🏼 Metta/3 Vesper/Scheduling/Scheduling]]
-
-@sa [[Real Time]]
-
-![vesper logo](vesper-logo.png)
+![vesper logo](../image/vesper-logo.png)
 
 ---
 

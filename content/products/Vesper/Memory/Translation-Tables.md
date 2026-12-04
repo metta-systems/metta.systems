@@ -77,13 +77,13 @@ trait BlockOnly {
 trait TableOrBlock: TableOnly, BlockOnly {}
 ```
 
-![ARM VMSAv8 32](../images/ARM-VMSAv8-32.png)
+![ARM VMSAv8 32](../image/ARM-VMSAv8-32.png)
 
-![ARM VMSAv8 64](../images/ARM-VMSAv8-64.png)
+![ARM VMSAv8 64](../image/ARM-VMSAv8-64.png)
 
-![ARM 4-level paging](../images/ARM-4-level-paging.png)
+![ARM 4-level paging](../image/ARM-4-level-paging.png)
 
-![ARM 3-level paging](../images/ARM-3-level-paging.png)
+![ARM 3-level paging](../image/ARM-3-level-paging.png)
 
 ## x86_64 mappings
 
@@ -115,7 +115,7 @@ PT -> Stage4
 | Stage5        | -- N/A --                               | MASK=9,SHIFT=12<br><br>4K block only      |
 | Final page    | MASK=12,SHIFT=0                         | MASK=12,SHIFT=0                           |
 
-![Intel 4-level paging](../images/Intel-4-level-paging.png)
+![Intel 4-level paging](../image/Intel-4-level-paging.png)
 
 ## RISC-V mappings
 
@@ -145,11 +145,11 @@ PPN[2] = paddr[55:30] // 26 bits
 
 Sv32 has 2 stages, Sv39 has 3 stages, Sv48 has 4 stages:
 
-![RISC-V Sv32 memory mode](../images/RISC-V-Sv32-memory-mode.png)
+![RISC-V Sv32 memory mode](../image/RISC-V-Sv32-memory-mode.png)
 
-![RISC-V Sv39 memory mode](../images/RISC-V-Sv39-memory-mode.png)
+![RISC-V Sv39 memory mode](../image/RISC-V-Sv39-memory-mode.png)
 
-![RISC-V Sv48 memory mode](../images/RISC-V-Sv48-memory-mode.png)
+![RISC-V Sv48 memory mode](../image/RISC-V-Sv48-memory-mode.png)
 
 | Mode       | Sv32                                     | Sv39                                    | Sv48                                      |
 | ---------- | ---------------------------------------- | --------------------------------------- | ----------------------------------------- |
@@ -169,4 +169,4 @@ https://docs.rs/mips/0.2.1/mips/paging/index.html
 
 PowerMac with PowerPC!
 
-![PowerPC MMU diagram](../images/PowerPC-MMU-diagram.png)
+![PowerPC MMU diagram](../image/PowerPC-MMU-diagram.png)

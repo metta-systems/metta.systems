@@ -18,20 +18,20 @@ However, [MakeMe IDE](https://web.archive.org/web/20070228094653/http://www.bebu
 
 #beos #prototype #ui 
 
-![[beos-Login.png]]
+![beos-Login](../image/beos-Login.png)
 
-![[beos-Prefs & Find.png]]
+![beos-Prefs & Find](../image/beos-Prefs-and-Find.png)
 
-![[beos-Connection.png]]
+![beos-Connection](../image/beos-Connection.png)
 
-![[beos-Mail.png]]
+![beos-Mail](../image/beos-Mail.png)
 
-![[beos-BeShare.png]]
+![beos-BeShare](../image/beos-BeShare.png)
 
-![[beos-NetOptimist - browser.png]]
+![beos-NetOptimist - browser](../image/beos-NetOptimist-browser.png)
 
-![[beos-Multimedia.png]]
+![beos-Multimedia](../image/beos-Multimedia.png)
 
-![[beos-Perso.png]]
+![beos-Perso](../image/beos-Perso.png)
 
-![[beos-3D desktop.png]]
+![beos 3D desktop](../image/beos-3D-desktop.png)

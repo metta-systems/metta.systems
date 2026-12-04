@@ -30,7 +30,7 @@ GND   |     3,5     | black       | 20, 09     |             |
 
 The [FreeNove GPIO HAT](https://github.com/Freenove/Freenove_Breakout_Board_for_Raspberry_Pi) makes connections easier:
 
-![[JTAg RasPi4 pinout.png]]
+![JTAG RasPi4 pinout](../../image/JTAG-RasPi4-pinout.png)
 
 
 #todo 
@@ -38,4 +38,4 @@ The [FreeNove GPIO HAT](https://github.com/Freenove/Freenove_Breakout_Board_for_
 Need to build a 10 pin 1mm header to 10 pin 2.5mm header translation PCB, should be simple 1-1 wire translation.
 - Use KiCAD?
 - Print on JLCPCB?
-- Bought a [[Cortex SWD Adapter]] instead.
+- Bought a [Cortex SWD Adapter](Cortex-SWD-Adapter.md) instead.

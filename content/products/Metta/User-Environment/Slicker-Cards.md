@@ -3,25 +3,25 @@ title "Cards (since 27.05.2013)"
 +++
 #slicker #ui 
 
-![[slicker-large.png]]
+![slicker-large](../image/slicker-large.png)
 
-![[slicker-menu.png]]
+![slicker-menu](../image/slicker-menu.png)
 
-![[slicker-infocenter.png]]
+![slicker-infocenter](../image/slicker-infocenter.png)
 
-![[slicker-comparison.png]]
+![slicker-comparison](../image/slicker-comparison.png)
 
 From http://slicker.org/setup/files/slicker_redesign_paper.pdf:
 
-![[slicker_redesign_paper.pdf]]
+![slicker_redesign_paper](../image/slicker_redesign_paper.pdf)
 
 From http://slicker.org/setup/files/usability.pdf (december 2009)
 
-![[slicker-usability.pdf]]
+![slicker-usability](../image/slicker-usability.pdf)
 
 ## Cards (since 27.05.2013)
 
-![[slicker-cards.png]]
+![slicker-cards](../image/slicker-cards.png)
 
 Cards provide a frame work for embedded applets to be docked at the edge of the screen. These cards are "stackable" and provide a "retractable/extendable" work area.
 
@@ -44,21 +44,21 @@ The Launch button, a button located at the base of the card, and remains their e
 Here are the colours used in my design for what is being called Slicker. In each case there is the colour block followed by the use of that colour and then the RGB and hex values. The colours are mainly based on a grey-blue to keep them quite neutral and I have kept the basic selection to a minimum as I think the function of the Kicker/Slicker is to work without being distracting. I suggest that these colours are used as the default but also that the user may choose their own.
 
 -   Text Colour **R:74 G:75 B:79 @<font style="background-color: black; color:#4A4B4F">#4A4B4F</font>@
-![[slicker-text-colour.jpg]]
+![slicker-text-colour](../image/slicker-text-colour.jpg)
 -   Arrow Colour R:127 G:127 B: 127 @<font style="background-color: black; color:#7F7F7F">#7F7F7F</font>@
-![[slicker-arrow-colour.jpg]]
+![slicker-arrow-colour](../image/slicker-arrow-colour.jpg)
 -   Separator Colour **R:172 G:174 B: 182 @<font style="background-color: black; color:#ACAEB6">#ACAEB6</font>@
-![[slicker-separator-colour.jpg]]
+![slicker-separator-colour](../image/slicker-separator-colour.jpg)
 -   LCD Panel BG Colour R:194 G:194 B: 202 @<font style="background-color: black; color:#C2C2CA">#C2C2CA</font>@
-![[slicker-lcd-panel-bg-colour.jpg]]
+![slicker-lcd-panel-bg-colour](../image/slicker-lcd-panel-bg-colour.jpg)
 -   Rear Card BG Colour **R:211 G:214 B: 223 @<font style="background-color: black; color:#D3D6DF">#D3D6DF</font>@
-![[slicker-rear-card-bg-colour.jpg]]
+![slicker-rear-card-bg-colour](../image/slicker-rear-card-bg-colour.jpg)
 -   Front Card BG Colour R:240 G:240 B: 248 @<font style="background-color: black; color:#F0F0F8">#F0F0F8</font>@
-![[slicker-front-card-bg-colour.jpg]]
+![slicker-front-card-bg-colour](../image/slicker-front-card-bg-colour.jpg)
 
 ### Card look
 
-![[slicker-card-look.png]]
+![slicker-card-look](../image/slicker-card-look.png)
 
 The idea behind the colours and style of the apps that will be on the cards is that they should have an LCD look to them. I would like this to happen as the cards would be able to carry any application and it would help unify the card system if they had a similarity throughout them.
 
@@ -68,13 +68,13 @@ The reason I have chosen rounded corners to the layout is that it is perceived b
 
 ## The Taskbar
 
-![[slicker-taskbar.jpg]]
+![slicker-taskbar](../image/slicker-taskbar.jpg)
 
 A typical taskbar with not so typical features... The taskbar is an "organic" app that cleanly expands or contracts as needed (with consideration to settings the User configures) Transparent, it organizes windows according to it's configuration. Can also be called as a Card applet, or as a miniapp.
 
 ## The Slider
 
-![[slicker-slider.jpg]]
+![slicker-slider](../image/slicker-slider.jpg)
 
 The slider is a corner piece to Slicker, it provides a constant, "solid" launching pad. The slider is comprised on two primary areas the shade and sheath, and is home of the miniapps.
 

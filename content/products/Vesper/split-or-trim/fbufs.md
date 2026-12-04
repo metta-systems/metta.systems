@@ -7,7 +7,7 @@ title "Merge me"
 
 An in-depth examination of fast buffer (fbuf) implementations, tracing the evolution from Druschel & Peterson's original design through Nemesis OS to your capability-based kernel adaptation.
 
-![io_uring_diagram.png]
+![io uring diagram](../image/io_uring_diagram.png)
 
 ---
 

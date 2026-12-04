@@ -1,3 +1,7 @@
++++
+title "previous clone of publications"
++++
+
 ---
 title: "Publications"
 source: "https://www2.seas.gwu.edu/~gparmer/pubs.html"

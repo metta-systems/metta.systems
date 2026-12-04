@@ -15,4 +15,4 @@ Metadata: Using TLA+ for teaching distributed systems. [link](http://muratbuffal
 
 Channelkit:
 
-![[Channelkit all cards.png]]
+![Channelkit all cards](../../image/Channelkit-all-cards.png)

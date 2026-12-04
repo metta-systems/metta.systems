@@ -1,3 +1,7 @@
++++
+title "REDESIGN Update"
++++
+
 # Mímisbrunnr — The Well of Knowledge
 
 **An associative filesystem for the Mettā operating system**

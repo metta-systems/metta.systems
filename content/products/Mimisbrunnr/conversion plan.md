@@ -1,3 +1,7 @@
++++
+title "conversion plan"
++++
+
 # Old Filesystems notes → current design: merge checklist
 
 Old notes: `~/Obsidian Sync Vaults/second-brain/🤘🏼 Metta/Filesystems/`. Current design: `doc/agentic/`.

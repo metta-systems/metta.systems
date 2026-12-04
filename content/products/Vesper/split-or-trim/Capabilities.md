@@ -3,12 +3,6 @@ draft #true
 title "Merge me"
 +++
 
- - [x] Rust implementation of capabilities - ?
-   - [x] Need to implement in kernel entries storage and lookup
-   - [x] cte = cap table entry (a cap_t plus mdb_node_t)
-   - [-] mdb = ? (mdb_node_new)
-   - [-] sameObjectAs()
-
 - $ [Object-capability model](https://en.m.wikipedia.org/wiki/Object-capability_model)
 
 - $ [A Rust-based userland which also adds compile-time assurances to seL4 development.](https://github.com/auxoncorp/ferros)
@@ -21,7 +15,7 @@ title "Merge me"
 
 Capability allows execution of a particular call context. Some of the contexts are provided by the kernel and form kernel syscalls space. Low level syscalls are implemented as separate entities, other syscalls are implemented via capability invocations.
 
-[[Barrelfish]] has only two levels of CNodes:
+[Barrelfish] has only two levels of CNodes:
 ```cpp
     case ObjType_L1CNode:
     case ObjType_L2CNode:
@@ -41,13 +35,13 @@ Capability allows execution of a particular call context. Some of the contexts a
 Original capabilities paper:
 - [Dennis And Van Horn](https://wiki.c2.com/?DennisAndVanHorn)
 
-![[Programming semantics for multiprogrammed computations, J.Dennis and E.C. Van Horn.pdf]]
+![Programming semantics for multiprogrammed computations, J.Dennis and E.C. Van Horn.pdf](../image/Programming-semantics-for-multiprogrammed-computations,-J.Dennis-and-E.C.-Van-Horn.pdf)
 
 - [KeyKOS Architecture-Major microkernel features](http://www.cap-lore.com/CapTheory/KK/Arch/Major.Micro.html)
 - [Differences Between Coyotos and EROS — A Quick Summary](https://web.archive.org/web/20160427231521/http://www.coyotos.org/docs/misc/eros-comparison.html)
 
 Additional fast capability system papers about EROS (successor of KeyKOS):
-[[EROS A Capability System]]
-![[EROS A Capability System.pdf]]
+[EROS A Capability System]
+![EROS A Capability System](../image/EROS-A-Capability-System.pdf)
 
-![[EROS A fast Capability System.pdf]]
+![EROS A fast Capability System](../image/EROS-A-fast-Capability-System.pdf)

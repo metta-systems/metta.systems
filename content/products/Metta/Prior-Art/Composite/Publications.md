@@ -5,7 +5,7 @@ title "Publications"
 title: "Publications newer"
 source: "https://faculty.cs.gwu.edu/gparmer/pubs.html"
 author:
-  - "[[Gabriel Parmer]]"
+  - "[Gabriel Parmer]"
 published:
 created: 2025-06-17
 description:
@@ -21,7 +21,7 @@ Most of the code underlying these publications can be found on [github](https://
 ## Peer-Reviewed and Published Papers
 
 - Wenyuan Shao, Xinyu Han, Evan Stella, Linnea Dierksheide, Phani Kishore Gadepalli, Gabriel Parmer, **Janus: OS Support for a Secure, Fast Control-Plane**. in Proceedings of the 31st IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2025, ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas25janus.pdf))
-- ![[gparmer Janus.png]]
+- ![gparmer Janus](../../image/gparmer-Janus.png)
 - Esma Kökten, Gabriel Parmer, Björn B. Brandenburg, SPR: Shielded Processor Reservations with Bounded Management Overhead. in Proceedings of the 31st IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2025, ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas25spr.pdf))
 - Xinyu Han, Yuan Gao, Gabriel Parmer, Timothy Wood, Byways: High-Performance, Isolated Network Functions for Multi-Tenant Cloud Servers. in Proceedings of the ACM Symposium on Cloud Computing (SoCC), 2024, ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/socc24byways.pdf))
 - Maorui Bai, Runyu Pan, Gabriel Parmer, OmniWasm: Efficient, Granular Fault Isolation and Control-Flow Integrity for Arm Microcontrollers. in Proceedings of the 30th IEEE Real-Time and Embedded Technology and Applications Symposium (RTAS), 2024, ([pdf](https://faculty.cs.gwu.edu/gparmer/publications/rtas24omniwasm.pdf))

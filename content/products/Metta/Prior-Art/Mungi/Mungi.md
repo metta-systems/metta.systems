@@ -10,7 +10,7 @@ The design of Mungi is based on the following principles:
 - a single, flat virtual address space,
 - orthogonal persistence,
 - a strong but unintrusive protection model.
-[[Sombrero Project]]
+[Sombrero Project]
 The single address space incorporates all memory objects on all nodes in a distributed system. There are no user-visible memory hierarchies, no file system. Any memory object is potentially persistent, i.e. can outlive its creator process. All objects are uniquely identified by their virtual address, which is a 64-bit number. Any object is potentially accessible by any process, provided the process is authorised to do so. Sharing is trivially achieved by exchanging addresses (and passwords, if required).
 
 As there is no file system, all the secondary memory in the system is nothing but paging store. The address of an object does _per se_ not give any indication on where the object is located, and there is really no such concept as "location" at the user level. If a process references a non-resident object, the kernel will obtain a copy and store it in local primary memory. This is not different from paging in traditional VM systems, except that a page may be obtained from disk **or** across the network.
