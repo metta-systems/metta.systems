@@ -1,6 +1,5 @@
 +++
 title "Capabilities"
-aliases "/products/Vesper/capabilities/"
 +++
 
 ## Capability System

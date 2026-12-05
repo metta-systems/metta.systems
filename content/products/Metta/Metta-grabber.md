@@ -2,7 +2,6 @@
 title "Metta grabber (uvvy)"
 date "2016-03-07"
 tags "metta"
-aliases "/products/Metta/metta-grabber/"
 +++
 (Disclaimer: здесь и далее читать как «для меня», «в моём сегодняшнем понимании» и т.п.)
 

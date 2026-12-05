@@ -17,21 +17,19 @@ Fluke is a microkernel designed with a **purely atomic API** — every kernel op
 - User-level debugging
 - Correct & prompt state exportability
 
-The key insight: user-mode register state acts as the "continuation," eliminating the need for kernel-internal continuation structures.
+**The key insight: user-mode register state acts as the "continuation," eliminating the need for kernel-internal continuation structures.**
 
 ---
 
 ## Core Design Principles
 
-```
-┌────────────────────────────────────────────────────────────────┐
-│                    ATOMIC API PROPERTIES                       │
-├────────────────────────────────────────────────────────────────┤
-│  PROMPTNESS: Thread state accessible without indefinite delay  │
-│  CORRECTNESS: Extracted state can recreate identical thread    │
-│  INTERRUPTIBLE: All syscalls can be cleanly interrupted        │
-│  RESTARTABLE: Interrupted syscalls automatically restart       │
-└────────────────────────────────────────────────────────────────┘
+```mermaid
+graph TD
+  API["Atomic API properties"]
+  API --> P["<b>Promptness</b><br>Thread state accessible without indefinite delay"]
+  API --> C["<b>Correctness</b><br>Extracted state can recreate identical thread"]
+  API --> I["<b>Interruptible</b><br>All syscalls can be cleanly interrupted"]
+  API --> R["<b>Restartable</b><br>Interrupted syscalls automatically restart"]
 ```
 
 ---
@@ -42,15 +40,18 @@ Fluke exports **9 primitive object types**:
 
 |Object|Description|
 |---|---|
-|**Thread**|Flow of control, associated with a Space|
 |**Space**|Address space - associates memory and threads|
-|**Region**|Exportable memory range (like Mach memory object)|
-|**Mapping**|Imported memory range into a Space from a Region|
+|**Thread**|Flow of control, associated with a Space|
+|**Region**|Exportable memory range (like Mach memory object), associated with a Space|
+|**Mapping**|Imported memory region; associated with a Space (destination) and Region (source).|
 |**Port**|Server-side IPC endpoint|
-|**PortSet**|Collection of Ports for server to wait on|
-|**Mutex**|Kernel-supported mutex, safe for cross-process sharing|
-|**Cond**|Condition variable|
-|**Reference**|Cross-process handle to other objects (Port, Thread, Space, Region, Mapping)|
+|**PortSet**|Collection of Ports on which a server thread waits|
+|**Mutex**|Kernel-supported mutex, safe for sharing betwen processes|
+|**Cond**|A kernel-supported condition variable|
+|**Reference**|Cross-process handle to other objects (Port, Thread, Space, Region, Mapping). Most often used as a handle on a Port that is used for initiating client-side IPC.|
+
+![region mapping](../../image/region-mapping-fluke.png)
+
 
 ### Common Operations (all object types)
 
@@ -73,6 +74,19 @@ fluke_<type>_set_state()   // Import/restore object state
 |**Long**|`mutex_lock`|8|7%|
 |**Multi-stage**|`cond_wait`, IPC|23|22%|
 |**Total**||**107**|100%|
+
+| Type | Example | Count | Percent |
+| ---- | ------- | ----- | ------- |
+| Trivial| thread_self |> 8 |> 7% |
+| Short | mutex_trylock |> 68 |> 64% |
+| Long | mutex_lock |> 8 |> 7% |
+| Multi-stage | cond_wait, IPC |> 23 |> 22% |
+| Total | |> 107 |> 100% |
+| Intermediate | | |> 5 |> |
+
+(107 distinct kernel API calls in Fluke)
+
+
 
 - **Trivial**: Always complete without blocking
 - **Short**: Usually complete immediately, may roll back on page fault

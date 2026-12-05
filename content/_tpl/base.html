@@ -50,10 +50,6 @@
             <div class="wrapper">{% include "_tpl/part/footer.html" %}</div>
         </footer>
     </div>
-    {% if code_languages %}
-    <script src="{{ asset("/js/highlight.pack.js") }}"></script>
-    <script>hljs.initHighlightingOnLoad();</script>
-    {% endif %}
     {% if "mermaid" in code_languages %}
     <script type="module">
       import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";

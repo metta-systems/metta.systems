@@ -2,7 +2,7 @@
 title "Manifesto"
 date "2014-01-15"
 tags "metta"
-aliases "/products/Metta/Vision/manifest/"
+aliases "/misc/manifesto/"
 +++
 ### Metta
 

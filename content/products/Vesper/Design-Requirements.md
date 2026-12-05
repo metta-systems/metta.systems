@@ -1,6 +1,5 @@
 +++
 title "Design requirements"
-aliases "/products/Vesper/design-requirements/"
 +++
 
 A key to understanding how a full operating system could be implemented using capability-based resource access, is understand what the resources are, and how they are composed together to create higher-level abstractions. For example, how are individual capabilities to memory pages composed to provide the expected semantics for `fork`? How are individual thread capabilities composed together with a component to provide system scheduling?

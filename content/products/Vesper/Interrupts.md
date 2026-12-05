@@ -1,6 +1,5 @@
 +++
 title "Interrupts"
-aliases "/products/Vesper/interrupts/"
 +++
 
 - [ ] Implement HAL for interrupt controllers

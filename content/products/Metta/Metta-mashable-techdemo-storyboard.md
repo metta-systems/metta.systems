@@ -2,7 +2,6 @@
 title "Metta - mashable techdemo storyboard"
 date "2016-03-07"
 tags "metta"
-aliases "/products/Metta/metta-mashable-techdemo-storyboard/"
 +++
 Fire up a console, we'll use two consoles for this demo - one will run the streaming video server, another will be our client. The
 
