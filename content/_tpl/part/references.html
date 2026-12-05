@@ -1,0 +1,10 @@
+{% if page.references %}
+<section class="references">
+    <h2>References</h2>
+    <ul>
+    {% for reference in page.references %}
+        <li id="{{ reference.id }}">{% if reference.label %}<span class="reference-label">{{ reference.label }}</span> {% endif %}{{ reference.html }}</li>
+    {% endfor %}
+    </ul>
+</section>
+{% endif %}

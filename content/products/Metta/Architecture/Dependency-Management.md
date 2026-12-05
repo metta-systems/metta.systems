@@ -47,8 +47,6 @@ http://choices.cs.illinois.edu Choices sources, search for 2K config system
 
 # Components
 
-Clemens Szypersky defines a software component as a unit of composition with contractually specified interfaces and explicit context dependencies only. A software component can be deployed independently and is subject to composition by third parties.
-
 To provide usability, OS-Kit adopted a subset of COM as the basic framework allowing components to interact with each other efﬁciently through well-deﬁned interfaces. However, in COM-based systems, components run within an address space with no protection between them.
 
 A unique aspect of MMLite is its focus on support for transparently replacing components while these components are in use (mutation). MMLite uses COM interfaces, which in turn support dynamic reconﬁgurability on a per-object and per-component basis. However, COM does not provide protection between the components. In MMLite it is not clear if it provides isolation between components or not.

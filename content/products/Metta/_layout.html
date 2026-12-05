@@ -11,6 +11,7 @@
         <div class="window-body">
         {% if page.description %}<p>{{ page.description }}</p>{% endif %}
         {{ content }}
+        {% include "_tpl/part/references.html" %}
         </div>
     </article>
 </div>

@@ -1,5 +1,6 @@
 +++
-title "BeOS 1"
+title "BeOS"
+tags "beos" "prototype" "ui"
 +++
 - Filesystem metadata (database of attributes!) - Mimisbrunnr
 - separation of app_server and app GUI windows
@@ -12,11 +13,8 @@ An illegal clone of BeOS in Germany
 
 However, [MakeMe IDE](https://web.archive.org/web/20070228094653/http://www.bebug.be/ZETA'sMakeMe.html):
 
-#todo copy the above website and pics to `MakeMe IDE`!
 
 ---
-
-#beos #prototype #ui 
 
 ![beos-Login](../image/beos-Login.png)
 

@@ -11,9 +11,9 @@ tags "slicker" "ui"
 
 ![slicker-comparison](../image/slicker-comparison.png)
 
-From [http://slicker.org/setup/files/slicker_redesign_paper.pdf](../doc/slicker_redesign_paper.pdf)
+From [http://slicker.org/setup/files/slicker_redesign_paper.pdf](/doc/slicker_redesign_paper.pdf)
 
-From [http://slicker.org/setup/files/usability.pdf (december 2009)](../doc/slicker-usability.pdf)
+From [http://slicker.org/setup/files/usability.pdf (december 2009)](/doc/slicker-usability.pdf)
 
 ## Cards (since 27.05.2013)
 

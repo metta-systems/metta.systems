@@ -2,6 +2,8 @@
 title "Components and Units"
 +++
 
+Clemens Szypersky defines a software component as a unit of composition with contractually specified interfaces and explicit context dependencies only. A software component can be deployed independently and is subject to composition by third parties.
+
 In software, “component” often suggests a reusable functional part, while “module” usually suggests a self-contained unit or file with a defined responsibility.
 
 (Composite OS "component", Nemesis "modules")
@@ -53,56 +55,3 @@ protection domain = current isolation/address-space boundary
 ```
 
 This is also why Composite can dynamically change protection boundaries without changing the logical component graph.
-
-
-
-# Naming
-
-| Term          | Language/tradition    | Sense                                            | Feel                                        |
-| ------------- | --------------------- | ------------------------------------------------ | ------------------------------------------- |
-| **Þáttur**    | Old Norse / Icelandic | Part, section, episode; literally a “share”      | **thow-tur**, literary and modular          |
-| **Lið**       | Old Norse             | Part, member, *element*; also a troop or retinue | **leeth**, compact and sturdy               |
-| **Eining**    | Icelandic             | Unit, unity                                      | **ay-ning**, clean and technical            |
-| **Aṅga**      | Sanskrit / Buddhist   | Limb, constituent, *component*                   | **ang-ga**, elegant and direct              |
-| **Nidāna**    | Buddhist Sanskrit     | Link, supporting factor, causal component        | **nee-dah-na**, smooth and conceptual       |
-| **Skandha**   | Buddhist Sanskrit     | Aggregate, constituent “bundle” of experience    | **skun-dha**, distinctive but heavier       |
-| **Kumi** 組    | Japanese              | Group, set, assembly, organized *unit*           | **koo-mee**, friendly and versatile         |
-| **Bu** 部      | Japanese              | Section, division, department, *part*            | **boo**, minimal and technical              |
-| **Tan’i** 単位  | Japanese              | Unit of measurement or organization              | **tahn-ee**, precise                        |
-| **Kata** 型    | Japanese              | Form, pattern, *type*, template                  | **kah-tah**, excellent for reusable modules |
-| **Ma** 間      | Japanese              | Interval, space, relational gap                  | **mah**, poetic and architectural           |
-| **Kakera** 欠片 | Japanese              | Fragment, piece, **shard**                       | **kah-keh-rah**, softer and more evocative  |
-
-My strongest picks for software or system modules would be:
-
-- **Kumi** — a composed group or module
-- **Kata** — a reusable form or pattern
-- **Aṅga** — a constituent part of a larger whole
-- **Þáttur** — a distinct section or feature
-- **Eining** — a self-contained unit
-- **Ma** — a space or connective boundary between components
-
-For a naming system, you could use **Kumi** for modules, **Aṅga** for subcomponents, and **Ma** for interfaces or connections.
-
-Definitely. If you like **shard**, these have a similar “discrete piece of a larger whole” feeling:
-
-- **Khaṇḍa** — Sanskrit: piece, section, fragment; also related to Buddhist **khandha**, an aggregate or constituent. **Khan-da**
-- **Kakera** 欠片 — Japanese: fragment, splinter, little piece. Soft and evocative.
-- **Danpen** 断片 — Japanese: fragment, shard, discrete piece. More technical.
-- **Brot** — Old Norse / Icelandic: fragment, broken piece. Short and stark.
-- **Flís** — Old Norse / Icelandic: splinter, chip, sliver. Very shard-like.
-- **Bútur** — Icelandic: piece, bit, small component.
-- **Aṅga** — Sanskrit: limb or constituent part. Less broken, more anatomical.
-- **Aṃśa** — Sanskrit: portion, share, fraction. Elegant and compact.
-- **Darn** — Welsh: piece, bit, fragment. Pronounced roughly **darn**.
-- **Meros** μέρος — Greek: part, portion, constituent.
-- **Frustum** — Latin/English: a piece broken off; also a geometric truncated solid.
-- **Cinder** — a small remnant of something burned; more atmospheric.
-- **Splint** / **splinter** — narrow broken piece, with a sharper feel.
-- **Facet** — a distinct face or component of a larger structure; polished rather than broken.
-
-My favorites for names are **Khaṇḍa**, **Kakera**, **Flís**, **Aṃśa**, and **Brot**.
-
----
-
-For fbufs - xbufs, orbis or rás (Norse: Course, running, channel).

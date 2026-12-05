@@ -147,3 +147,12 @@ page-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; ma
     html, body { color: #000; background: #fff; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Reference lists from `page.references`: the style's own labels ([1]) number them. */
+.references ul {
+  list-style: none;
+  padding-left: 0;
+}
+.references li {
+  margin-bottom: 0.5em;
+}

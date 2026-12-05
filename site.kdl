@@ -27,3 +27,8 @@ search {
 }
 
 mermaid
+
+bibliography {
+    files "references.bib"
+    style "ieee"
+}
