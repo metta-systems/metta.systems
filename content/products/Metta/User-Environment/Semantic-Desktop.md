@@ -10,13 +10,7 @@ This page is a collection of various links, papers and thoughts on the subject o
 
 ### Available papers
 
-[L. Sauermann](http://www.dfki.uni-kl.de/~sauermann/): [The Gnowsis Semantic Desktop](http://www.gnowsis.com/thesis/GnowsisThesis.zip)
-
-[L. Sauermann](http://www.dfki.uni-kl.de/~sauermann/), [S. Schwarz](http://www.dfki.uni-kl.de/~schwarz/):  [Introducing the Gnowsis Semantic Desktop](http://iswc2004.semanticweb.org/posters/PID-QLIOYDYE-1090244935.pdf)
-
-[S. Decker](http://www.isi.edu/~stefan/), M. Frank: [The Social Semantic Desktop](http://www.deri.ie/publications/techpapers/documents/DERI-TR-2004-05-02.pdf)
-
-Chirita, Gavriloaie, Ghita, Nejdl, Paiu: [Activity Based Metadata for Semantic Desktop Search](http://www.deri.ie/publications/techpapers/documents/DERI-TR-2004-05-02.pdf)
+[@sauermannGnowsisUsingSemantic2003; @sauermannIntroducingGnowsisSemantic2004; @deckerSocialSemanticDesktop2004; @chiritaActivityBasedMetadata2005]
 
 ### Assorted Thoughts
 

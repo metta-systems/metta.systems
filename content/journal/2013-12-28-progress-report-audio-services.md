@@ -77,10 +77,9 @@ Why not use existing regserver connections? Well, it's not secure, surprisingly 
 
 ### Fin
 
-That's the review of the past two months. There's also a pending article on personal device cluster management, which I'm still unable to finish, so for the time being I will direct you to an amazing thesis article by Bryan A. Ford, the main inspirator behind this project. [Here it is on the UIA site][1] (large PDF, see chapter 2. Naming).
+That's the review of the past two months. There's also a pending article on personal device cluster management, which I'm still unable to finish, so for the time being I will direct you to an amazing thesis article by Bryan A. Ford, the main inspirator behind this project. [@fordUIAGlobalConnectivity2008] (large PDF, see chapter 2, Naming).
 
 Happy New Year! Be free.
 
-  [1]: http://pdos.csail.mit.edu/papers/ford-phd-thesis.pdf "Bryan's thesis"
 
 मेता

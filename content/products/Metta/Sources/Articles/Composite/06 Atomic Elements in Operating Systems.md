@@ -1,5 +1,6 @@
 +++
 title "Atomic Elements in Operating Systems"
+math #true
 +++
 ---
 title: "06 Atomic Elements in Operating Systems"

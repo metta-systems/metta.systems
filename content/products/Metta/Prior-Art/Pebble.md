@@ -16,7 +16,7 @@ Pebble builds on Fluke and Exokernel works by slightly improving on them.
 
 From SPACE it takes cross-domain-calls as generalization of interrupt handling.
 
-> Like Dijkstra’s THE system [Dijkstra68], Pebble hides the details of interrupts from higher level components and uses only semaphores for synchronization.
+> Like Dijkstra’s THE system [@dijkstraStructureTHEMultiprogramming1968], Pebble hides the details of interrupts from higher level components and uses only semaphores for synchronization.
 
 # Philosophy and Architecture
 
@@ -47,10 +47,10 @@ In the presence of migrating threads the distinction between them becomes extrem
 # Previous works
 
 (As spec'd in Pebble whitepapers)
- - Micro-kernels: Mach and L4.
- - Protection domains and portals: SPACE.
- - Specialized code generation: Synthesis and Synthetix.
- - Efficient parameter passing: LRPC.
- - Object oriented OS: Spring.
- - Dynamically replaceable components: Kea.
- - User-level implementation of high-level abstractions: Exokernel
+ - Micro-kernels: Mach [@accettaMachNewKernel1986] and L4 [@liedtkeMicrokernelConstruction1995].
+ - Protection domains and portals: SPACE [@probertSPACENewApproach1991].
+ - Specialized code generation: Synthesis [@massalinSynthesisEfficientImplementation1992] and Synthetix [@puOptimisticIncrementalSpecialization1995].
+ - Efficient parameter passing: LRPC [@bershadLightweightRemoteProcedure1990].
+ - Object oriented OS: Spring [@mitchellOverviewSpringSystem1994].
+ - Dynamically replaceable components: Kea [@veitchKeaDynamicallyExtensible1996].
+ - User-level implementation of high-level abstractions: Exokernel [@englerExokernelOperatingSystem1995]

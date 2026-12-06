@@ -153,7 +153,7 @@ the Domain Control Block. Kernel uses DCBs to schedule domains' CPU time and oth
 
 #### Interfaces
 
-All interfaces are strongly typed, and these types are defined in an interface definition language. It is clearly important, therefore, to start with a good type system, and [Evers93] presents a good discussion of the issues of typing in a systems environment. The type system used in Metta is a hybrid: it includes notions both of the abstract types of interfaces and of concrete data types. It represents a compromise between the conceptual elegance and software engineering benefits of purely abstract type systems such as that used in Emerald [Raj91], and the requirements of efficiency and inter-operability: the goal is to implement an operating system with few restrictions on programming language.
+All interfaces are strongly typed, and these types are defined in an interface definition language. It is clearly important, therefore, to start with a good type system, and [@eversDistributedComputingObjects1993] presents a good discussion of the issues of typing in a systems environment. The type system used in Metta is a hybrid: it includes notions both of the abstract types of interfaces and of concrete data types. It represents a compromise between the conceptual elegance and software engineering benefits of purely abstract type systems such as that used in Emerald [@rajEmeraldGeneralpurposeProgramming1991], and the requirements of efficiency and inter-operability: the goal is to implement an operating system with few restrictions on programming language.
 
 Concrete types are data types whose structure is explicit. They can be predefined (such as booleans, strings, and integers of various sizes) or constructed (as with records, sequences, etc). The space of concrete types also includes typed references to interfaces.
 
@@ -170,7 +170,7 @@ Interfaces are defined in an IDL language called Meddle, a compiler named meddle
 
 A name-space scheme (based on Plan-9 contexts) allows implementations of interfaces to be published and a trader component from the TCB may be used to find component(s) exporting a particular interface type or instance.
 
-There are few restrictions on how the name space is structured. The model followed is that of [Saltzer79]:
+There are few restrictions on how the name space is structured. The model followed is that of [@saltzerNamingBindingObjects1978]:
 a name is a textual string, a binding is an association of a name with some value, and a context is a collection of bindings. Resolving a name is the process of locating the value bound to it. Name resolution requires that a context be specified. Context can bind names to other contexts, therefore providing a recursive tree-like structure.
 
 #### VCPU

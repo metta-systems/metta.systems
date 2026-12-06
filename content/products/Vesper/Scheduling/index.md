@@ -4,9 +4,11 @@ title "Scheduling"
 
 #todo Clean up these paragraphs a bit, they are mixture of two similar articles from the old wiki:
 
-Scheduling can be viewed as the process of multiplexing the CPU resource between computational tasks. The schedulable entity of an operating system often places constraints both on the scheduling algorithms which may be employed and the functionality provided to the application.
+Barham's thesis [@barhamDevicesMultiserviceOperating1996, §3.6] puts the case for user-level scheduling:
 
-The recent gain in popularity of multi-threaded programming due to languages such as Modula-3 has led many operating system designers to provide kernel-level thread support mechanisms. The kernel therefore schedules threads rather than processes. Whilst this reduces the functionality required in applications and usually results in more efficient processor context-switches, the necessary thread scheduling policy decisions must also be migrated into the kernel. As pointed out in \[Barham 96], this is highly undesirable.
+> Scheduling can be viewed as the process of multiplexing the CPU resource between computational tasks. The schedulable entity of an operating system often places constraints both on the scheduling algorithms which may be employed and the functionality provided to the application.
+>
+> The recent gain in popularity of multi-threaded programming due to languages such as Modula-3 has led many operating system designers to provide kernel-level thread support mechanisms [@accettaMachNewKernel1986]. The kernel therefore schedules threads rather than processes. Whilst this reduces the functionality required in applications and usually results in more efficient processor context-switches, the necessary thread scheduling policy decisions must also be migrated into the kernel. As pointed out in section 2.6 [of the thesis], this is highly undesirable.
 
 Since nano-kernel avoids policies, implementing a scheduling policy inside the kernel is unadvisable.
 

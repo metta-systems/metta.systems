@@ -1,5 +1,7 @@
 +++
 title "Capability-based OS Design"
+math #true
+tags "capabilities"
 +++
 ---
 title: "05 Capability-based OS Design"

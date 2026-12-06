@@ -22,10 +22,10 @@ June 23, 1997
 ## 1 Introduction
 
 Control of protected resources may use `(object, user, authority)` triples, which aggregate as an **access control list** (ACL). ACLs have two disadvantages; they are a static lattice of authorities rather than dynamic, and the notion of user introduces many opportunities for unintended sharing of authority.
-A **capability** is an unforgeable (object, type, author- ity) triple Den66]. A capability system is one in which capabilities provide the system's mechanism for security and access control. To access any object in such a system, a program must hold and invoke a capability for that object. Possession of a capability is a necessary and sufficient proof of authority to per- form the operations authorized by the capability on the object that it names.
+A **capability** is an unforgeable (object, type, author- ity) triple [@dennisProgrammingSemanticsMultiprogrammed1966]. A capability system is one in which capabilities provide the system's mechanism for security and access control. To access any object in such a system, a program must hold and invoke a capability for that object. Possession of a capability is a necessary and sufficient proof of authority to per- form the operations authorized by the capability on the object that it names.
 The capability model is attractive for several rea- sons: It is possible to construct a formal semantics for such a system, and to prove useful properties from that semantics. Simultaneously, capabilities provide a natural framework in which to expose the underly- ing machine representation in a secure and consistent fashion, allowing programmers to better understand application performance and providing fine-grain ac-
 
-countability for resources with low overhead. Finally, programs in a capability-based system can be con- fined Lam73]. A confined program cannot leak infor- mation to an unauthorized party; it lives in a "black box." Such an environment is a safe container within which to run an untrusted program.
+countability for resources with low overhead. Finally, programs in a capability-based system can be con- fined [@lampsonNoteConfinementProblem1973]. A confined program cannot leak infor- mation to an unauthorized party; it lives in a "black box." Such an environment is a safe container within which to run an untrusted program.
 Architecturally, since they eliminate consideration of user identity, capabilities reduce the number of name spaces that must implemented by the supervisor. Capability-based systems are readily secured. The set of objects reachable by a program is readily com- putable: it is a transitive, reflexive, semi-symmetric closure of objects reachable from the program's initial capability set. If the primitive capabilities are prop- erly designed this set can be shown to be closed.2 The capability model should be faster: all other things be- ing equal there is one less criterion to examine (user identity) and no list to traverse to determine access rights.
 EROS (the Extremely Reliable Operating System) is a new capability system which provides these advan- tages while delivering unusually high performance. Preliminary measurements suggest that EROS deliv-
 
@@ -37,24 +37,24 @@ ers performance on most critical kernel paths that closely approaches the maximu
 2	Background
 
 Capabilities were the first protection mechanism to  be  given  a  semantically  rigorous  definition
- Den66], and were used by several multiprocess- ing systems of the ,970's (e.g., C.mmp Wul8,], CAL Lam76], Plessey 000 Lev84], Sigma-7, Bur- roughs B5700 Org73]) as their underlying protection model. Operating systems for these machines focused on two issues:
+ [@dennisProgrammingSemanticsMultiprogrammed1966], and were used by several multiprocess- ing systems of the ,970's (e.g., C.mmp [@wulfHYDRACmmpExperimental1981], CAL [@lampsonReflectionsOperatingSystem1976], Plessey 000 [@levyCapabilityBasedComputerSystems1984], Sigma-7, Bur- roughs B5700 [@computerSystemOrganization1973]) as their underlying protection model. Operating systems for these machines focused on two issues:
 
 ,. bridging the semantic gap between the operating system and the application, and
- . extending the protection semantics of capabili- ties to the abstractions defined by the system supervisor Wul8,, Lam76, For94].
+ . extending the protection semantics of capabili- ties to the abstractions defined by the system supervisor [@wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976; @fordEvolvingMachMigrating1994].
 
 The first of these issues motivated the CISC architec- tures of the late 70's and early 80's.
 A variety of architectural shortcomings resulted in low performance for these systems, effectively caus- ing the abandonment3 of fine-grain capability archi- tectures:
 
-ï Excessive abstraction and the resulting com- plex objects (e.g., files) preclude enforcing au- thorities using the underlying hardware Col88, Wul8,, Lam76].
-ï Bufered messages are complex, slow, and the message buffer is an unaccountably multiplexed resource Wul8,, Lam76, For94].
-ï Small granularity protection domains are not well-supported by hardware, and the difficulty of implementation Wul8,, Lam76]. leads to com- plexity and its associated performance cost.
+ï Excessive abstraction and the resulting com- plex objects (e.g., files) preclude enforcing au- thorities using the underlying hardware [@colwellPerformanceEffectsArchitectural1988; @wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976].
+ï Bufered messages are complex, slow, and the message buffer is an unaccountably multiplexed resource [@wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976; @fordEvolvingMachMigrating1994].
+ï Small granularity protection domains are not well-supported by hardware, and the difficulty of implementation [@wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976]. leads to com- plexity and its associated performance cost.
 ï Encryption, if used to support unforgeability, has significant time (decryption) and space (ex- tra bits) overhead.
-ï Indirection through "object tables" is costly but often used to allow object deletion without locat- ing all outstanding capabilities Wul8,, Lam76].
+ï Indirection through "object tables" is costly but often used to allow object deletion without locat- ing all outstanding capabilities [@wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976].
 ï Dynamic allocation in the supervisor is complex, and usually improperly accounted for, e.g., in the use of variable-length capability lists
 
 3 with the notable exception of the IBM AS/400
 ï 
-Passive stores require reconstruction of authori- ties on restart, which requires persistence, but a common file system name space subverts many advantages of capabilities Wul8,, Lam76].
+Passive stores require reconstruction of authori- ties on restart, which requires persistence, but a common file system name space subverts many advantages of capabilities [@wulfHYDRACmmpExperimental1981; @lampsonReflectionsOperatingSystem1976].
 ï Localized persistence, where modules decide in- dependently when to store, requires communi- cating programs to implement their own, often expensive, consistency mechanism (e.g., transac- tions).
 
 Collectively, these failings have deprecated capabil- ity systems among both researchers and commercial users. However, the security and reliability guaran- tees of capability model are compelling.
@@ -360,9 +360,9 @@ In addition to capabilities for real resources, EROS implements capabilities for
 
 A processor capacity reserve is a 6-tuple of the form: (period, duration, quanta, start time, active priority, inactive priority). The duration specifies the number of guaranteed nanoseconds of computation within each period, beginning at the given start time (immediately if the start time is zero). The quanta specifies how often a process running under this re- serve will be preempted in favor of other ready pro- cesses under the same reserve. The active priority gives the priority of this process during its reserved period. The inactive priority indicates the priority (if any) with which the process runs when its period has been depleted. Reserves whose inactive priority is below that of the kernel idle thread (which is al- ways ready to run) will not execute outside of their reserved duration.
 Processor reserves are allocated by an user-level agent known as the reserve manager. The reserve man- ager accepts requests for reserves, determines if those requests can be met without violating previous reser- vations, and if so, returns a capability to an appro- priate kernel reserve. This reserve capability can be placed in the schedule slot of a process's root node; all processes sharing a given reserve capability will run under the named reserve.
-In contrast to previous implementations Kit93, Mer93], Processor reserves are not inherited across IPC operations. Priority inheritance raises a host of protection domain violation issues - if reserves are in- herited, a caller might call a service and then shut off
+In contrast to previous implementations [@kitayamaIntegratedManagementPriority1993; @mercerProcessorCapacityReserves1993], Processor reserves are not inherited across IPC operations. Priority inheritance raises a host of protection domain violation issues - if reserves are in- herited, a caller might call a service and then shut off
 
-its reserve, denying service to other callers. Reserve inheritance lends itself to "QoS cross-talk," Les96] (which manifests as variance), and understanding the behavior of nested server calls in the face of priority inheritance is difficult. Instead, EROS enables each application to construct a single end-to-end reserva- tion by instancing its services under whatever proces- sor reserve is appropriate.
+its reserve, denying service to other callers. Reserve inheritance lends itself to "QoS cross-talk," [@leslieDesignImplementationOperating1996] (which manifests as variance), and understanding the behavior of nested server calls in the face of priority inheritance is difficult. Instead, EROS enables each application to construct a single end-to-end reserva- tion by instancing its services under whatever proces- sor reserve is appropriate.
 The EROS CPU reserve implementation differs from previous implementations by unifying reserves and priority management. Depending on the selected ad- mission control mechanism, reserves can be used to provide isochronous scheduling guarantees or softer periodic service at high priority. We have found it occasionally useful to run infrequently executed, un- reserved processes at higher priority than the reserved processes, most notably those processes associated with system recovery.
 
 
@@ -399,7 +399,7 @@ sumptions that are essential to making UNIX fast (e.g. statistically justified o
 ï Benchmarking rehosted environments does not expose any of the advantages of the new system. If what you want to do is run UNIX, you should run UNIX.
 
 Equally important, both our own past experience and that of others suggests that this evaluation strat- egy does not lend itself to a correct understand- ing of the performance of the respective systems
- Che93, Bom9 ].-8
+ [@chenImpactOperatingSystem1993; @bombergerKeyKOSNanoKernelArchitecture1992].-8
 
 8.1	Issues in Comparison
 
@@ -407,10 +407,10 @@ Three differences in semantics between UNIX and EROS make direct comparisons of 
 Accountability The EROS architecture requires (as a matter of policy) that all storage be provided by the application, and that every piece of application- provided storage have real backing store. This adds to the cost of demand-zero memory regions, as the metadata and content structures (nodes and pages respectively) must be explicitly purchased by some user level application. No analogous accountability is applied by UNIX and similar systems, since the analogous storage is fabricated from a statistically overcommitted resource (the swap area). Transpar- ent persistence of an overcommitted swap area cannot be recovered by restarting.
 Persistence By design, EROS has no analogue to the UNIX sync operation. Under normal circum- stances, applications build structures in memory and
 
-    8 The conclusions of Bershad and Chen in [Che\:;j] are mis- taken. Simply reversing the order of user and supervisor mem- ory delays in Figure 2-1 makes it apparent that the operating system structure had essentially no effect on application be- havior. The graph actually reveals the poor design and archi- tecture of Mach ;j.0 and the inefficiency of its IPC mechanism, and strongly suggests that a better microkernel architecture should exceed the performance of the native UNIX system.
+    8 The conclusions of Bershad and Chen in [@chenImpactOperatingSystem1993] are mis- taken. Simply reversing the order of user and supervisor mem- ory delays in Figure 2-1 makes it apparent that the operating system structure had essentially no effect on application be- havior. The graph actually reveals the poor design and archi- tecture of Mach ;j.0 and the inefficiency of its IPC mechanism, and strongly suggests that a better microkernel architecture should exceed the performance of the native UNIX system.
 
 rely on the underlying checkpoint mechanism to ren- der them persistent. A separate, fine-grain mecha- nism exists for use by transactioned facilities.
-The overhead associated with file system metadata is substantial and well explored Gan94, Sel95]. Ulti- mately, this overhead derives from the fact the run- time state (including that of the file system imple- mentation) is not persistent, and therefore cannot be relied on to resume from a consistent state. The use of a transparent system-wide checkpoint operation re- moves this impediment, which eliminates the need for transactioned metadata update. Explicit metadata management is relegated to those exceptional appli- cations such as databases that have unusual prompt- ness requirements.
+The overhead associated with file system metadata is substantial and well explored [@gangerMetadataUpdatePerformance1994; @seltzerFileSystemLogging1995]. Ulti- mately, this overhead derives from the fact the run- time state (including that of the file system imple- mentation) is not persistent, and therefore cannot be relied on to resume from a consistent state. The use of a transparent system-wide checkpoint operation re- moves this impediment, which eliminates the need for transactioned metadata update. Explicit metadata management is relegated to those exceptional appli- cations such as databases that have unusual prompt- ness requirements.
 Since this reflects the normal behavior of the system (i.e. what the user will actually see), we view it as a realistic (albeit unfair) comparison. The reliabil- ity tradeoffs inherent in this policy are discussed in Section ??.
 fork UNIX systems place heavy reliance on the fork () primitive, which has no analogous operation in EROS. In benchmarks, and also in real systems, the fork call is nearly always followed immediately by exec. The end result is the creation of a new pro- cess with a new address space. The metric of interest, then, is the create process operation. This is the one that should be benchmarked.
 
@@ -427,7 +427,7 @@ The performance of applications is dependent on three factors: memory speed and 
 
 4. Interprocess communication performance,
 
-Processor speed and memory subsystem are inde- pendent of the choice of operating system. Critical service operations can be compared directly by mi- crobenchmarks. The lmbench benchmark suite does a reasonably effective job of measuring such low-level operations McV93]. We therefore propose to adapt the lmbench microbenchmark suite to the EROS plat- form for measurement purposes.
+Processor speed and memory subsystem are inde- pendent of the choice of operating system. Critical service operations can be compared directly by mi- crobenchmarks. The lmbench benchmark suite does a reasonably effective job of measuring such low-level operations [@mcvoyLmbenchPortableTools1996]. We therefore propose to adapt the lmbench microbenchmark suite to the EROS plat- form for measurement purposes.
 
 For each benchmark, we propose to measure both CPU cycles and cache misses in the instruction, data, and TLB caches. The latter measurements expose deferred post-service overheads that would not oth- erwise be demonstrated by a microbenchmark.
 
@@ -439,7 +439,7 @@ Most of the early hardware protection mechanisms were capability based cite Ples
 
 9.1	KeyKOS
 
-KeyKOS is an earlier capability system from which the EROS architecture is derived Har85]. Originally constructed for the IBM 370, and later ported to the Motorola 88000 family, KeyKOS delivered perfor- mance rougly equivalent to that of Mach .5 Bom9 ]. In addition to formal underpinnings described else- where Sha97], EROS brings the performance of the architecture into line with that of more aggressive systems such as L4.
+KeyKOS is an earlier capability system from which the EROS architecture is derived [@hardyKeyKOSArchitecture1985]. Originally constructed for the IBM 370, and later ported to the Motorola 88000 family, KeyKOS delivered perfor- mance rougly equivalent to that of Mach .5 [@bombergerKeyKOSNanoKernelArchitecture1992]. In addition to formal underpinnings described else- where [@shapiroVerifyingOperatingSystem1997], EROS brings the performance of the architecture into line with that of more aggressive systems such as L4.
 
 9.2	Mach	4.0
 
@@ -449,7 +449,7 @@ Bryan Ford has given considerabley attention to the problem of IPC performance i
 
 L3 L3:IPC,L3:SpaceMux, and later L4, have estab- lished new standards for interprocess communication times. The work already done on EROS has demon- strated that these times can be matched in the EROS
 
-context Sha96d]. The principle insight to draw from this work, in our opinion, is that context switch and exception handling have much more to do with the hardware architcture than with the specifics of any particular operating system architecture.
+context [@shapiroMeasuredPerformanceFast1996]. The principle insight to draw from this work, in our opinion, is that context switch and exception handling have much more to do with the hardware architcture than with the specifics of any particular operating system architecture.
 
 
 10	Conclusions
@@ -462,75 +462,3 @@ The critical path operations of the EROS system meet or substantially exceed the
 The key point to take away from this paper is that ca- pability systems are not slower than "conventional" operating systems. EROS provides a clear existence proof, operating at or near the performance limits im- posed by the underlying hardware. The performance presented here is achieved by an implementation constructed in a high-level, portable, optimization- challenged source language (C++), augmented by less than ,500 lines of assembly code, which including drivers, compiles to less than ,60 kilobytes of code.
 Further	infor-
 mation on the EROS system can be found via our web page at http://www.cis.upenn.edu/ eros.
-
-
-References
-
- Bom9 ] Allen C. Bomberger, A. Peri Frantz, William S. Frantz, Ann C. Hardy, Nor-
-
-man Hardy, Charles R. Landau, Jonathan
-S. Shapiro. "The KeyKOS NanoKernel Ar- chitecture," Proceedings of the USENIX Workshop on Micro-Kernels and Other Kernel Architectures. USENIX Associa- tion. April ,99 . pp 95-,, .
- Che93] J. Bradley Chen and Brian N. Bershad. "The Impact of Operating System Struc- ture on Memory System Performance" Proc. 14th SOSP, December ,993.
- Col88]  Robert P. Colwell, Edward F. Gehringer,
-E. Douglas Jensen, "Performance Effects of Architectural Complexity in the In- tel 43 ." ACM Transactions on Computer Systems, 6(3), August ,988, pp. 96-339.
- Den66] J. B. Dennis and E. C. Van Horn, "Programming Semantics for Multipro- grammed Computations" in Communica- tions of the ACM, vol. 9, pp. ,43-,54, March ,966.
- For94]	Bryan Ford and Jay Lepreau, "Evolving Mach 3.0 to a Migrating Threads Model," Proceedings of the Winter USENIX Con- ference, January ,994. ftp://mancos.cs.utah.edu/papers/   thread-migrate.ps.Z
- Gan94] Gregory R. Ganger and Yale N. Patt. "Metadata Update Performance in File Systems" in Proceedings of the USENIX Symposium on Operating Systems Design and Implementation, Nov. ,994, pp. 49-60.
- Har85]	Norman Hardy. "The KeyKOS Archi- tecture" Operating Systems Review. Oct.
-,985, pp 8- 5.
- Key86]	Key Logic, Inc. U.S. Patent 4!584!639: Computer Security System.
- Kit93] Takuro Kitayama, Tatsuo Nakajima, Hi- roshi Arakawa, and Hideyuki Tokuda. "In- tegrated Management of Priority Inver- sion in Real-Time Mach." IEEE Real-Time Systems Symposium. December ,993
- Lam73] Butler W. Lampson. "A Note on the Con- finement Problem." Communications of the ACM Vol ,6, No ,0, ,973
- Lam76] Butler W. Lampson and Howard E. Stur- gis. "Reflections on an Operating System Design." Communications of the ACM Vol
-,9, No 5, May ,976.
-
- Lan9 ] Charles R. Landau. "The Checkpoint Mechanism in KeyKOS," Proceedings of the Second International Workshop on Ob- ject Orientation in Operating Systems. IEEE. September ,99 . pp 86-9,.
- Les96]	Need citation here
- Lie93] Jochen Liedtke. "Improving IPC by Ker- nel Design." Proceedings of the 14th ACM Symposium on Operating System Princi- ples, ACM ,993.
- Lie95] Jochen Liedtke. Improved Address-Space Switching on Pentium Processors by Transparently Multiplexing User Address Spaces, GMD TR 933, November ,995.
- Lev84] Henry M. Levy. Capability-Based Com- puter Systems. Digital Press. ,984.
- Lyc78] H. Lycklama and D. L. Bayer, "The MERT Operating System," Bell System Techni- cal Journal, 57(6, part ), pp. 049- 086, July/August ,978.
- McV93] Larry McVoy, and C. Staelin. "lmbench: Portable Tools for Performance Analysus" in Proceedings of the 1196 USENIX Tech- nical Conference. San Diego, CA, January
-,996, pp. 79- 95.
- Mer93] C. W. Mercer, S. Savage and H. Tokuda. "Processor Capacity Reserves: An Ab- straction for Managing Processor Usage," in Proc. 4th Workshop on Workstation Op- erating Systems, October ,993.
- Org73]	"Computer System Organization:	The B5700/B6700 Series,"  Academic  Press,
-,973.
- Sal75] Jerome H. Saltzer and Michael D. Schroeder. "The Protection of Information in Computer Systems," in Proceedings of the IEEE, 63(9), Sept. ,975, pp. , 78-
-,308.
- Sel95] M. Seltzer, K. Smith, H. Balakrishnan, J. Chang, S. McMains, and V. Padmanab- han, "File System Logging versus Clus- tering: A Performance Comparison", Pro- ceedings of the 1995 USENIX Technical Conference, January ,995, New Orleans, LA, pp. 49- 64.
- Sel95]	Margo Seltzer, Yasuhiro Endo, Christo- pher Small, Keith Smith, "Dealing with
-
-
-,,
-
-Disaster:	Surviving Misbehaved Kernel Extensions" in Proceedings of the	1996
-Symposium on Operating System Design and Implementation.
- Tho78]	K. Thompson, "UNIX Implementation," Bell System Technical Journal, 57(6, part
- ), pp. ,93,-,946, July/August ,978.
- Sha96a] Jonathan S. Shapiro. A Programmer s In- troduction to EROS. Available via the EROS home page at http://www.cis.upenn.edu/   eros
-
- Sha96b] Jonathan S. Shapiro. The EROS Object Reference Manual. In progress. Draft avail- able via the EROS home page at http://www.cis.upenn.edu/   eros
- Sha96c] Jonathan S. Shapiro, David J. Farber, and Jonathan M. Smith. "State Caching in the EROS Kernel - Implementing Efficient Or- thogonal Persistence in a Pure Capability System", Proceedings of the 7th Interna- tional Workshop on Persistent Object Sys- tems, Cape May, N.J. ,996
- Sha96d] Jonathan S. Shapiro, David J. Farber, Jonathan M. Smith. "The Measured Per- formance of a Fast Local IPC". Pro- ceedings of the 5th International Work- shop on Object Orientation in Operating Systems, Seattle, Washington, November
-,996, IEEE
- Sha97] Jonathan S. Shapiro and Sam Weber. Verifying Operating System Security. De- partment of Computer and Information Science Technical Report MS-CIS-97- 6, Forthcoming.
- Wul8,]	William A. Wulf, Roy Levin, and Samuel
-P. Harbison. HYDRA/C.mmp: An Exper- imental Computer System McGraw Hill,
-,98,.
-
-
-
-
-
-
-
-
-
-
-
-
-
-, 
-
-
-View publication stats

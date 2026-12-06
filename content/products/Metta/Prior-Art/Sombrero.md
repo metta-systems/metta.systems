@@ -25,89 +25,19 @@ Following is a list of currently available [publications](#publications), [MS th
 
 ### Publications
 
-[Reduction of Software Development Costs under the Sombrero Distributed Single Address Space Operating System](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/pdpta2002.pdf) R. Feigen, A. Skousen and D. Miller, *The 2002 International Conference on Parallel and Distributed Processing Techniques and Applications (PDPTA'2002)*, June 2002.
-
-[The Sombrero Single Address Space Operating System Prototype A Testbed for Evaluating Distributed Persistent System Concepts and Implementation.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/pdpta2000.pdf) A. Skousen and D. Miller, *The 2000 International Conference on Parallel and Distributed Processing Techniques and Applications (PDPTA'2000)*, June 2000.
-
-[Using a Single Address Space Operating System for Distributed Computing and High Performance.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/ipccc99.pdf) A. Skousen and D. Miller, *18th IEEE International Performance, Computing, and Communications Conference*, February 1999, pages 8-14.
-
-[Using a Distributed Single Address Space Operating System to Support Modern Cluster Computing.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/hicss-32.pdf) A. Skousen and D. Miller, *Proceedings of the 32nd Hawaii Interntional Conference on System Sciences (HICSS-32)* January 1999.
-
-[Operating System Structure and Processor Architecture for a Large Distributed Single Address Space.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/pdcs98.pdf) A. Skousen and D. Miller, *10th IASTED Parallel and Distributed Computing Conference (PDCS98)*, October 1998, pages 631-634.
-
-[The Sombrero Distributed Single Address Space Operating System Project.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/usenix_nt.pdf) A. Skousen and D. Miller, *2nd USENIX Windows NT Symposium*, August 1998, page 168.
+[@feigenReductionSoftwareDevelopment2002; @skousenSombreroSingleAddress2000; @skousenUsingSingleAddress1999; @skousenUsingDistributedSingle1999; @skousenOperatingSystemStructure1998; @skousenSombreroDistributedSingle1998]
 
 ### Ph.D. Dissertation, MS Theses and MCS Projects
 
-[SOMBRERO: Implementation of a Single Address Space Paradigm for Distributed Computing Exhibiting Reduced Complexity.](https://web.archive.org/web/20050404222746/http://www.eas.asu.edu/~sasos/docs/alan_dissertation.pdf) Alan C. Skousen, Ph.D. Dissertation, Computer Science and Engineering Department, Arizona State University, August 2002.
-
-[Distributed Consistency Management in Sombrero, A Single Address Space Distributed Operating System.](https://web.archive.org/web/20050404222746/http://www.eas.asu.edu/~sasos/docs/j_olson_thesis.pdf) John Olson, MS Thesis, Computer Science and Engineering Department, Arizona State University, August 2002.
-
-**
-
-**[Reduction of Software Development Costs under Sombrero, A Single Address Space Distributed Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/rgf_thesis.pdf)**
-
-**Ron Feigen, MS Thesis, Computer Science and Engineering Department, Arizona State University, December 2001.**
-
-**[Distributed Scheduling in Sombrero, A Single Address Space Distributed Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/distr_scheduling.pdf) Milind H. Patil, MS Thesis, Computer Science and Engineering Department, Arizona State University, December 1999.**
-
-**[Protection Structures in the Sombrero Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/sak%20thesis.pdf) Shahjehan A. Khatri, MS Thesis, Computer Science and Engineering Department, Arizona State University, December 1997.**
-
-**[Sombrero System Interface.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/syscall.pdf) Mark Carnes, MCS Project Report, Computer Science and Engineering Department, Arizona State University, December 1996.**
-
-**[RPLB Design Project Report.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/rplb%20report%20body.pdf) Michael J. Torla, MCS Project Report, Computer Science and Engineering Department, Arizona State University, July 1997.**
-
-**[SOMBRERO: A Very Large Single Address Space Distributed Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/acs%20thesis.pdf) Alan C. Skousen, MS Thesis, Computer Science and Engineering Department, Arizona State University, December 1994.**
-
-**
+[@skousenSombreroImplementationSingle2002; @olsonDistributedConsistencyManagement2002; @feigenReductionSoftwareDevelopment2001; @patilDistributedSchedulingSombrero1999; @khatriProtectionStructuresSombrero1997; @carnesSombreroSystemInterface1996; @torlaRPLBDesignProject1997; @skousenSombreroVeryLarge1994]
 
 ### Other Documents
 
-[An Operating System that Reduces the Complexity of Applications in Distributed Systems.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/nsf04_PS_and_PD.pdf) D. Miller, Proposal to National Science Foundation, November 2004.
-
-[Operating System Design to Reduce the Complexity of Distributed Systems.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/nsf2003.pdf) D. Miller, Proposal to National Science Foundation, December 2003.
-
-[Sombrero version 0.002 - Sombrero Distributed SASOS Prototype.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/wip_final.pdf) D. Miller, Work in Progress submitted to SOSP'03, October 2003.
-
-[A Hardware Supported Single Address Space Operating System Prototype.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/nsf98.pdf) D. Miller, Proposal to National Science Foundation, November 1998.
-
-[Resource Access and Protection in the Sombrero Protection Model, Software Protection Data Structures and Hardware Range Protection Lookaside Buffer.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/wp02g.pdf) A. Skousen and D. Miller, ASU Computer Science and Engineering Department Technical Report TR-95-013, January 1996 (White Paper 02).
-
-[Implementing a Very Large Single Address Space across Multiple Nodes: Memory Partitioning, Protection Domain Migration, Kernel Replication, Consistency and Fault Tolerance.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/wp10f.pdf) A. Skousen and D. Miller, ASU Computer Science and Engineering Department Technical Report TR-95-021, January 1996 (White Paper 10).
+[@millerOperatingSystemThat2004; @millerOperatingSystemDesign2003; @millerSombreroVersion00022003; @millerHardwareSupportedSingle1998; @skousenResourceAccessProtection1996; @skousenImplementingVeryLarge1996]
 
 ### Presentations
 
-**
-
-**[Sombrero: Implementation of a Single Address Space Paradigm for Distributed Computing Exhibiting Reduced Complexity](https://web.archive.org/web/20050404222746/http://www.eas.asu.edu/~sasos/docs/acs_dissertation_talk.ppt)**.
-
-**Ph.D. Dissertation Defense Presentation, by Alan Skousen, ASU, August 2002.**
-
-**[Distributed Consistency Management in Sombrero, A Single Address Space Distributed Operating System](https://web.archive.org/web/20050404222746/http://www.eas.asu.edu/~sasos/docs/j_olson_pres_talk.ppt) . MS Thesis Defense Presentation, by John Olson, ASU, August 2002. [Additional Figures for Presentation](https://web.archive.org/web/20050404222746/http://www.eas.asu.edu/~sasos/docs/j_olson_Pres_PICS.ppt).**
-
-**
-
-[Reduced Development Costs in the Sombrero Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/rgf_talk.ppt) MS Thesis Defense Presentation by Ron Feigen, ASU, December 2001.
-
-[The Sombrero Single Address Space Operating System Prototype A Testbed for Evaluating Distributed Persistent System Concepts and Implementation.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/pdpta2000pres.ppt) A. Skousen and D. Miller, Presentation by Donald Miller at PDPTA'2000, Los Vegas, Nevada, June 2000.
-
-[Distributed Scheduling in Sombrero, A Single Address Space Distributed Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/distr_scheduling.ppt) MS Thesis Defense Presentation by Milind Patil, ASU, August1999.
-
-[Using a single Address Space Operating System for Distributed Computing and High Performance.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/ipccc99.ppt) Presentation by Donald Miller at IPCCC99, Scottsdale, Arizona, February 1999.
-
-[Single Address Spaces and Single Address Space Operating Systems.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/sass%20and%20sasoss.ppt) Presentation by Donald Miller to ASU Student Chapter of the IEEE Computer Society, ASU, September 1998.
-
-[The Sombrero Single Address Space Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/the%20sombrero%20sasos.ppt) Presentation by Donald Miller to ASU Student Chapter of the IEEE Computer Society, ASU, September 1998.
-
-[Operating System Structure and Processor Architecture for a Large Distributed Single Address Space.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/pdcs98.ppt) Presentation by A. Skousen at PDCS98, Las Vegas, Nevada, October 1998.
-
-[Single Address Spaces, Single Address Space Operating Systems and Sombrero.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/sass%20sasoss%20and%20sombrero.ppt) Presentation by Donald Miller to Mungi SASOS Group and (partially) to Grasshopper SASOS Group, Sydney, New South Wales, Australia, June 1998.
-
-[Protection Structures in the Sombrero Operating System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/sombrero%20protection%20structures.ppt) MS Thesis Defense Presentation by Shah Khatri, ASU, December 1997.
-
-[Effects of the Single Address Space Paradign on CPU and OS Design for a Distributed Computer System.](https://web.archive.org/web/20050404222746/ftp://ftp.eas.asu.edu/pub/cse/sasos/sas%20paradigm.ppt) Presentation by Donald Miller to ASU 64-bit OS Group during 97-98 academic year.
-
-**
+[@skousenSombreroImplementationSingle2002; @olsonDistributedConsistencyManagement2002; @feigenReducedDevelopmentCosts2001; @skousenSombreroSingleAddress2000; @patilDistributedSchedulingSombrero1999; @skousenUsingSingleAddress1999; @millerSingleAddressSpaces1998a; @millerSombreroSingleAddress1998; @skousenOperatingSystemStructure1998; @millerSingleAddressSpaces1998b; @khatriProtectionStructuresSombrero1997; @millerEffectsSingleAddress1997]
 
 ---
 

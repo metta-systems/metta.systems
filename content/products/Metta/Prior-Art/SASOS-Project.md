@@ -21,7 +21,7 @@ Recently active: [Kotz research](https://cs.dartmouth.edu/~dfk/research//index.h
 
 ## Summary
 
-In this "SASOS" project we explored the potential for "single address-space operating systems". In the mid 1990s there was a lot of interest in operating systems that used a single, large address space, made possible by the new 64-bit microprocessors, to hold all processes and persistent data. Although the concept was interesting, it required an address to be used once and then never reused. We actually *measured* the usage of live computer systems to get a good estimate on how quickly such an address space would be consumed \[[kotz:jaddrtrace](https://cs.dartmouth.edu/~dfk/research//project/sasos/#kotz:jaddrtrace)\].
+In this "SASOS" project we explored the potential for "single address-space operating systems". In the mid 1990s there was a lot of interest in operating systems that used a single, large address space, made possible by the new 64-bit microprocessors, to hold all processes and persistent data. Although the concept was interesting, it required an address to be used once and then never reused. We actually *measured* the usage of live computer systems to get a good estimate on how quickly such an address space would be consumed [@kotzExpectedLifetimeSingleaddressspace1996].
 
 ### Related projects elsewhere
 
@@ -51,18 +51,4 @@ The views and conclusions contained on this site and in its documents are those 
 
 ## Papers
 
-\[Also available in [BibTeX](https://cs.dartmouth.edu/~dfk/research//project/sasos/kotz-project-sasos.bib)\]
-
-Papers are listed in reverse-chronological order.
-
-**1996:**
-
-- David Kotz and Preston Crow. **The Expected Lifetime of Single-Address-Space Operating Systems.** *Computing Systems*, volume 9, number 3, pages 155–178. MIT Press, Summer 1996. \[[Details](https://cs.dartmouth.edu/~dfk/research//kotz-jaddrtrace/index.html)\]
-
-**1994:**
-
-- David Kotz and Preston Crow. **The Expected Lifetime of “Single-Address-Space” Operating Systems.** *Proceedings of the ACM SIGMETRICS Conference on Measurement and Modeling of Computer Systems*, pages 161–170. ACM, May 1994. doi:10.1145/183019.183036. \[[Details](https://cs.dartmouth.edu/~dfk/research//kotz-addrtrace/index.html)\]
-
-**1993:**
-
-- David Kotz and Preston Crow. **The Expected Lifetime of “Single-Address-Space” Operating Systems.** Technical Report number PCS-TR93-198, Dept. of Math and Computer Science, Dartmouth College, October 1993. Revised version appeared in SIGMETRICS ’94, and revised again on March 15, 1996. \[[Details](https://cs.dartmouth.edu/~dfk/research//kotz-addrtrace-tr/index.html)\]
+Three revisions of the same paper: the 1996 journal article, the 1994 SIGMETRICS paper and the 1993 technical report [@kotzExpectedLifetimeSingleaddressspace1996; @kotzExpectedLifetimeSingleaddressspace1994; @kotzExpectedLifetimeSingleaddressspace1993].

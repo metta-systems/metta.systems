@@ -28,28 +28,11 @@ Check these links for further information:
 
 ## Publications
 
-|     |     | **Ben Leslie, Nicholas FitzRoy-Dale and Gernot Heiser**   *Encapsulated user-level device drivers in the Mungi operating system*   *Proceedings of the Workshop on Object Systems and Software Architectures 2004,* Victor Harbor, South Australia, Australia, January, 2004 |
-| --- | --- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-|     |     | **Daniel Potts, Charles Gray, Ben Leslie and Gernot Heiser**   *A secure, language independent, high performance component interface*   *Proceedings of the Workshop on Object Systems and Software Architectures 2004,* Victor Harbor, South Australia, January, 2004       |
-|     |     | **Ben Leslie and Gernot Heiser**   *Towards untrusted device drivers*   Technical Report UNSW-CSE-TR-0303, School of Computer Science and Engineering, March, 2003                                                                                                           |
-|     |     | **Gernot Heiser, Kevin Elphinstone, Jerry Vochteloo, Stephen Russell and Jochen Liedtke**   *The Mungi single-address-space operating system*   *Software: Practice and Experience,* 28(9), 901–928, (July, 1998)                                                            |
-|     |     | **Jerry Vochteloo**   *Design, implementation and performance of protection in the Mungi single-address-space operating system,* PhD Thesis, University of NSW, Sydney 2052, Australia, 1998                                                                                 |
-|     |     | **Gernot Heiser, Fondy Lam and Stephen Russell**   *Resource management in the Mungi single-address-space operating system*   *Proceedings of the 21st Australasian Computer Science Conference,* Perth, Australia, February, 1998                                           |
-|     |     | **Gernot Heiser, Fondy Lam and Stephen Russell**   *Resource management in the Mungi single-address-space operating system*   Technical Report UNSW-CSE-TR-9705, University of NSW, August, 1997                                                                             |
-|     |     | **Gernot Heiser, Kevin Elphinstone, Jerry Vochteloo, Stephen Russell and Jochen Liedtke**   *Implementation and performance of the Mungi single-address-space operating system*   Technical Report UNSW-CSE-TR-9704, University of NSW, June, 1997                           |
-|     |     | **Gernot Heiser, Jerry Vochteloo, Kevin Elphinstone and Stephen Russell**   *The Mungi kernel API/Release 1.0*   Technical Report UNSW-CSE-TR-9701, School of Computer Science and Engineering, March, 1997                                                                  |
-|     |     | **Jerry Vochteloo, Kevin Elphinstone, Stephen Russell and Gernot Heiser**   *Protection domain extensions in Mungi*   *Proceedings of the 5th IEEE International Workshop on Object Orientation in Operating Systems,* Seattle, WA, USA, October, 1996                       |
-|     |     | **Gernot Heiser, Kevin Elphinstone, Stephen Russell and Jerry Vochteloo**   *Mungi: a distributed single-address-space operating system*   *Proceedings of the 17th Australasian Computer Science Conference,* Christchurch, New Zealand, January, 1994                      |
-|     |     | **Jerry Vochteloo, Stephen Russell and Gernot Heiser**   *Capability-based protection in the Mungi operating system*   *Proceedings of the 3rd IEEE International Workshop on Object Orientation in Operating Systems,* Asheville, NC, USA, December, 1993                   |
-|     |     | **Kevin Elphinstone**   *Address space management issues in the Mungi operating system*   Technical Report UNSW-CSE-TR-9312, School of Computer Science and Engineering, November, 1993                                                                                      |
-|     |     | **Gernot Heiser, Kevin Elphinstone, Stephen Russell and Jerry Vochteloo**   *Mungi: a distributed single address-space operating system*   Technical Report UNSW-CSE-TR-9314, School of Computer Science and Engineering, November, 1993                                     |
+[@leslieEncapsulatedUserlevelDevice2004; @pottsSecureLanguageIndependent2004; @leslieUntrustedDeviceDrivers2003; @heiserMungiSingleaddressspaceOperating1998; @vochtelooDesignImplementationPerformance1998; @heiserResourceManagementMungi1998; @heiserResourceManagementMungi1997; @heiserImplementationPerformanceMungi1997; @heiserMungiKernelAPIRelease1997; @vochtelooProtectionDomainExtensions1996; @heiserMungiDistributedSingleaddressspace1994; @vochtelooCapabilitybasedProtectionMungi1993; @elphinstoneAddressSpaceManagement1993; @heiserMungiDistributedSingle1993]
 
 #### Selected Undergraduate Theses
 
-|  |  | **Andrew Baumann**   *A thread model for Mungi,* BE Thesis, University of NSW, Sydney 2052, Australia, 2002 |
-| --- | --- | --- |
-|  |  | **Ben Leslie**   *Mungi device drivers,* BE Thesis, University of NSW, Sydney 2052, Australia, 2002 |
-|  |  | **Antony Edwards**   *A component architecture for system extensibility,* BE Thesis, University of NSW, Sydney 2052, Australia, 2000 |
+[@baumannThreadModelMungi2002; @leslieMungiDeviceDrivers2002; @edwardsComponentArchitectureSystem2000]
 
 ---
 

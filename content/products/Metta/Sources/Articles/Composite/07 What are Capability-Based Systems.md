@@ -1,5 +1,7 @@
 +++
 title "What are Capability-Based Systems?"
+math #true
+tags "capabilities"
 +++
 ---
 title: "07 What are Capability-Based Systems?"

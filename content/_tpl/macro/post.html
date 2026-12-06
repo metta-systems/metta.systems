@@ -52,6 +52,7 @@
             {% endif %}
         {% else %}
             {{ content }}
+            {% with page = post %}{% include "_tpl/part/references.html" %}{% endwith %}
         {% endif %}
     </div>
     {% if not read_more %}
