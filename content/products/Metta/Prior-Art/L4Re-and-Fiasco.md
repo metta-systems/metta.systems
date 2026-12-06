@@ -1,6 +1,8 @@
 +++
-title "Fiasco.OC Kernel Syscalls (IPC-based)"
+title "Fiasco.OC / L4Re"
 +++
+[Fiasco.OC kernel and L4Re Runtime environment](https://l4re.org/)
+
 ## Fiasco.OC Kernel Syscalls (IPC-based)
 
 Like seL4, Fiasco uses capability-based IPC as the fundamental primitive:
@@ -49,18 +51,15 @@ These are invoked by sending messages to kernel object capabilities:
 
 # L4Re Userspace Framework APIs
 
-```
-┌────────────────────────────────────────────────────┐
-│              Application                           │
-├────────────────────────────────────────────────────┤
-│  L4Re Libraries (libL4Re, libL4sys)                │
-│  ┌──────────┬──────────────┬──────────┬──────────┐ │
-│  │ Rm       │ Mem_alloc    │ Parent   │ Log      │ │
-│  │ (regions)│ (dataspaces) │          │ (printf) │ │
-│  └──────────┴──────────────┴──────────┴──────────┘ │
-├────────────────────────────────────────────────────┤
-│  Fiasco.OC Microkernel (IPC primitives)            │
-└────────────────────────────────────────────────────┘
+```mermaid
+block-beta
+  columns 6
+  app["Application"]:6
+  libraries["L4Re Libraries (libL4Re, libL4sys)"]:6
+  space rm["Rm<br/>(regions)"] mem_alloc["Mem_alloc<br/>(dataspaces)"] parent["Parent"] log["Log<br/>(printf)"] space
+  kernel["Fiasco.OC Microkernel (IPC primitives)"]:6
+  classDef library fill:#FFFFDE,stroke:#AAAA33
+  class libraries,rm,mem_alloc,parent,log library
 ```
 
 ### Core L4Re Services (IPC protocols)
