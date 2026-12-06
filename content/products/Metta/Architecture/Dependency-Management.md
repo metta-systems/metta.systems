@@ -53,8 +53,7 @@ A unique aspect of MMLite is its focus on support for transparently replacing co
 
 # OMOS
 
-**\[specomos.ps]**
-
+Source: [@specomos]
 > [...] OMOS, a fully programmable linker/loader and persistent server, that fills the roles taken by the linker, loader, shared library support, and exec operating system service in a traditionally structured system\[20, 19, 18]. OMOS also provides the means to construct programs that are specialized to their expected operational conditions. This is done in two ways: by inferring operational characteristics from the symbolic names found in modules, or absent from them (implicit disclosure), and by explicit disclosure through annotations. OMOS provides a mechanism to annotate program components, and to examine and respond to those annotations. Through this mechanism OMOS provides a simple way to negotiate an appropriate implementation, without adulterating or complicating module interfaces.
 
 Formal modularity model:
@@ -63,8 +62,7 @@ Formal modularity model:
 
 \[almost all of bibliography needed for reading]
 
-**\[omos.ps]**
-
+Source: [@omos]
 ----
 
 [Smart linkers](http://compilers.iecc.com/comparch/article/91-08-108) discussion on usenet. 1991!

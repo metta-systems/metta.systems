@@ -114,8 +114,7 @@ The portal specification includes:
 
 ### Portal Invocation
 
-**\[es99.pdf]**
-
+Source: [@es99]
 To transfer control to B, A’s thread executes a trap instruction, which transfers control to the nucleus. The nucleus determines which portal A wishes to invoke, looks up the address of the associated portal code, and transfers control to the portal code. The portal code is responsible for saving registers, copying arguments, changing stacks, and mapping pages shared between the domains. The portal code then transfers control to component B.
 
 ![portal transfer](../image/portal_transfer.png)
@@ -142,8 +141,7 @@ libjit
 
 ----
 
-**\[lrpc.pdf]**
-
+Source: [@bershadLightweightRemoteProcedure1990]
 > Multiple processors are used to reduce LRPC latency by caching domain
 contexts on idle processors. As we show in Section 4, the context switch that
 occurs during an LRPC is responsible for a large part of the transfer time. This time is due partly to the code required to update the hardware’s virtual memory registers and partly to the extra memory fetches that occur as a result of invalidating the translation lookaside buffer (TLB).

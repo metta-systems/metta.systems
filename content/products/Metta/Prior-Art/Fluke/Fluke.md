@@ -39,8 +39,7 @@ The key parts of Fluke (Nested Process) architecture:
   The most basic interface, the Parent interface, is used for direct parent/child communication, and effectively acts as a first-level “name service” interface through which the child requests access to other services. This is the only interface that all nesters interpose on; nesters selectively interpose on other interfaces only as necessary to perform their function. The cost of interposition on the Parent interface is minimal because the child usually makes only a few requests on this interface, during its initialization phase, to find other interfaces of interest.
 
 ### Atomic API
-**[atomic-osdi99.pdf]**
-
+Source: [@fordInterfaceExecutionModels1999]
 We have defined and implemented a kernel API that makes every exported operation fully interruptible and restartable, thereby appearing atomic to the user. To achieve interruptibility, all possible kernel states in which a thread may become blocked for a “long” time are represented as kernel system calls, without requiring the kernel to retain any unexposable internal state.
 
 Execution model: process (one stack per thread) <---> interrupt (one stack per CPU, continuations)

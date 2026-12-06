@@ -2,8 +2,7 @@
 title "Passive and Active Objects"
 +++
 
-**\[passive.pdf]**
-
+Source: [@passive]
 Passive objects - entities which do not have their own threads and client threads migrate to these objects to do useful work. ([see also](Migrating-Threads.md))
 
 > A passive object model provides enhanced performance and simplicity because it is more closely matched to the basic nature of microprocessors and the requirements of applications. It also provides more functionality by making the flow of control between objects a first-class abstraction which can be examined, manipulated, and used to carry information about the operation in progress.

@@ -2,8 +2,7 @@
 title "Thread migration vs Rendezvous"
 +++
 
-**\[thread-migrate.pdf]**
-
+Source: [@fordEvolvingMachMigrating1993]
 The key element of our design is decoupling of the thread abstraction into the execution context and the schedulable thread of control, consisting of a chain of contexts. A key element of our implementation is that threads are now "based" in the kernel, and temporarily make excursions into tasks via upcalls.
 
  * Thread - a sequential flow of control.
