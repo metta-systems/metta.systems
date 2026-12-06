@@ -2,7 +2,7 @@
 title "stm32mp157f"
 +++
 
-This board has open specs for _everything_, _except_ the 3D core.
+This board has open specs for _everything_, _except_ the 3D core. The cpus are 32 bit arm though.
 
 - the demo board has built-in STLink v3 JTAG debugger
 

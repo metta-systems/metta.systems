@@ -11,7 +11,7 @@ Zeta OS
 
 An illegal clone of BeOS in Germany
 
-However, [MakeMe IDE](https://web.archive.org/web/20070228094653/http://www.bebug.be/ZETA'sMakeMe.html):
+However, [MakeMe IDE](https://web.archive.org/web/20070228094653/http://www.bebug.be/ZETA'sMakeMe.html) is nice.
 
 
 ---

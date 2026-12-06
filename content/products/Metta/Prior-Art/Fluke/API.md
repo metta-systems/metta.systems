@@ -387,9 +387,6 @@ Influences:                          Descendants:
 
 ---
 
-## References
+## Sources
 
-1. Ford et al., "Interface and Execution Models in the Fluke Kernel", OSDI 1999
-2. Ford et al., "Microkernels Meet Recursive Virtual Machines", OSDI 1996
-3. Tullmann et al., "User-level Checkpointing Through Exportable Kernel State", IWOOOS 1996
-4. Fluke API Documentation: https://www-old.cs.utah.edu/flux/fluke/html/
+[@fordInterfaceExecutionModels1999; @fordMicrokernelsMeetRecursive1996; @tullmannUserlevelCheckpointingExportable1996; @fordFlukeFlexibleMukernel1996]

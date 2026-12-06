@@ -1,5 +1,5 @@
 +++
-title "The Event Channel Mechanism"
+title "Nemesis"
 +++
 Core Architecture
 

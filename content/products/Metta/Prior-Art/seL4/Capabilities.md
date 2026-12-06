@@ -51,7 +51,7 @@ struct mdb_node_t {
 
 > Note that there are important differences between a derivation tree that relates to the *retyping* operation in seL4 and Barrelfish, and the mapping tree in Lietke’s L4 (e.g. L4 Pistacio) and Fiasco. The concrete difference between the two approach is if delegation is performed by referencing a capability, or a virtual address (which is viewed as a capability). As these designs must consider two address spaces (capabilities and virtual addresses), they differ with respect to how memory is represented in each, and how it moves between each. I’ll generalize both here and focus only on the tree-based structure of how the capabilities are delegated between components.
 
-From [[Capability-based OS Design]]
+From "Capability-based OS Design"
 
 # Capability structure
 

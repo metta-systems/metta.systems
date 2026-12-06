@@ -108,6 +108,15 @@ pre {
     overflow-x: auto;
 }
 
+// TeX math on `math #true` pages, rendered by sagys as native MathML.
+math {
+    font-family: "STIX Two Math", "Latin Modern Math", math;
+}
+
+math[display="block"] {
+    overflow-x: auto;
+}
+
 code {
     background: var(--code-paper);
     padding: 2px;
