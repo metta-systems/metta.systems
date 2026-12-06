@@ -66,12 +66,11 @@ Implemented from the grounds up full audio stack support in Linux Skype UI, incl
 **Software Engineer.**
 *June 2004 &mdash; July 2004.*
 
-<details>
-    <summary>Read more</summary>
-Implemented wireless router monitoring interface using native Infinet libraries and Qt.<br/>
-<br/>
+{% more %}
+Implemented wireless router monitoring interface using native Infinet libraries and Qt.
+
 Implemented Qt3 version of monitoring software. Integrated with existing framework libraries.
-</details>
+{% end %}
 <br/>
 
 ## IA Neftegaz.RU [neftegaz.ru](https://www.neftegaz.ru/)
@@ -79,12 +78,11 @@ Implemented Qt3 version of monitoring software. Integrated with existing framewo
 **Web Developer.**
 *July 2003 &mdash; May 2004.*
 
-<details>
-    <summary>Read more</summary>
-Maintained a large Oil &amp; Gas industry portal web site acting as both a web-programmer (writing PHP and Ruby code) and as a server administrator. Wrote a speed-optimized website statistics analyzer in Ruby. Implemented a big system upgrade by installing a new Linux system with fresh software and greatly optimized it for speed.<br/>
-<br/>
-Achieved better performance of the system by integrating better log files analysis. Improved site visitors log detail level compared to the previous implementation.<br/>
-</details>
+{% more %}
+Maintained a large Oil & Gas industry portal web site acting as both a web-programmer (writing PHP and Ruby code) and as a server administrator. Wrote a speed-optimized website statistics analyzer in Ruby. Implemented a big system upgrade by installing a new Linux system with fresh software and greatly optimized it for speed.
+
+Achieved better performance of the system by integrating better log files analysis. Improved site visitors log detail level compared to the previous implementation.
+{% end %}
 <br/>
 
 ## Visual Mechanics [vismech.ru](https://www.rusprofile.ru/id/4230162)
@@ -92,12 +90,11 @@ Achieved better performance of the system by integrating better log files analys
 **Web Developer.**
 *September 2001 &mdash; July 2003.*
 
-<details>
-    <summary>Read more</summary>
-Coded PHP for a lot of websites including several web shops. Took part in a big web-based document flow software project.<br/>
-<br/>
-Implemented web shop framework in PHP, which was used for several further projects. Created a <a href="https://github.com/berkus/negine">visual table constructor</a> tool for a website backoffice.<br/>
-</details>
+{% more %}
+Coded PHP for a lot of websites including several web shops. Took part in a big web-based document flow software project.
+
+Implemented web shop framework in PHP, which was used for several further projects. Created a [visual table constructor](https://github.com/berkus/negine) tool for a website backoffice.
+{% end %}
 <br/>
 
 ## AG Courier [zauralmedia.ru](https://spravkaru.info/kurgan/company/kurer)
@@ -105,16 +102,13 @@ Implemented web shop framework in PHP, which was used for several further projec
 **Systems administrator, Developer.**
 *June 2000 &mdash; July 2001.*
 
-<details>
-    <summary>Read more</summary>
-Maintained a small network of <a href="https://en.wikipedia.org/wiki/Non-linear_editing#DV">non-linear video editing</a> PC stations. Wrote assorted in-house software.<br/>
-<br/>
-<ul>
-<li>Designed and implemented a small CRM tool in PHP.</li>
-<li>Reverse-engineered binary storage format used by the broadcasting hardware.</li>
-<li>Designed and implemented a news ticker (crawl) text input editor application for TV broadcasting in C++. The editor allows a human operator to enter multiple entries, enable and disable them based on a given schedule, and generate dumps for a set of calendar dates in a format supported by the video broadcasting hardware. It was used to organize and simplify maintenance of crawling texts by keeping an archive, automatically expiring entries, allowing quick search and replace within an archive. Usability (UX in particular) was of utmost concern during design phase - operator has to enter as many as 500 entries in one run, hence things like keyboard shortcuts, dictionary-based autocompletion, quick search and replace were implemented. The system was implemented using Borland C++ Builder.</li>
-</ul>
-</details>
+{% more %}
+Maintained a small network of [non-linear video editing](https://en.wikipedia.org/wiki/Non-linear_editing#DV) PC stations. Wrote assorted in-house software.
+
+- Designed and implemented a small CRM tool in PHP.
+- Reverse-engineered binary storage format used by the broadcasting hardware.
+- Designed and implemented a news ticker (crawl) text input editor application for TV broadcasting in C++. The editor allows a human operator to enter multiple entries, enable and disable them based on a given schedule, and generate dumps for a set of calendar dates in a format supported by the video broadcasting hardware. It was used to organize and simplify maintenance of crawling texts by keeping an archive, automatically expiring entries, allowing quick search and replace within an archive. Usability (UX in particular) was of utmost concern during design phase - operator has to enter as many as 500 entries in one run, hence things like keyboard shortcuts, dictionary-based autocompletion, quick search and replace were implemented. The system was implemented using Borland C++ Builder.
+{% end %}
 <br/>
 
 # Open Source Software projects

@@ -1,0 +1,5 @@
+{%- set number = number | default(nth) -%}
+<figure id="figure-{{ number }}">
+  <img src="{{ asset(args[0]) }}" alt="{{ alt | default(caption) }}">
+  <figcaption><span class="figure-number">Figure {{ number }}.</span> {{ caption }}</figcaption>
+</figure>

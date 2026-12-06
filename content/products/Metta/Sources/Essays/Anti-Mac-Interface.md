@@ -67,9 +67,7 @@ The first Macintosh principle states that the interface should be based on metap
 
 _(Note the link in the upper right to move out into the hallway, as shown in the next screenshot._
 
-![antimac_magiccap_hallway](../../image/antimac_magiccap_hallway.png)
-> _**Figure 1.** The Magic Cap interface is based on literal metaphors for desktops, buildings, and villages._
-
+{{ figure "../../image/antimac_magiccap_hallway.png" caption="The Magic Cap interface is based on literal metaphors for desktops, buildings, and villages." }}
 Although the use of metaphor may ease learning for the computer novice, it can also cripple the interface with irrelevant limitations and blind the designer to new paradigms more appropriate for a computer-based application. The designers of the Phelps farm tractor in 1901 based their interface on a metaphor with the interface for the familiar horse: farmers used reins to control the tractor. The tractor was steered by pulling on the appropriate rein, both reins were loosened to go forward and pulled back to stop, and pulling back harder on the reins caused the tractor to back up [^5]. It's clear in hindsight that this was a dead end, and automobiles have developed their own user interfaces without metaphors based on earlier technologies. Nonetheless, people today are designing information-retrieval interfaces based on metaphors with books, even though young folks spend more time flipping television channels and playing video games than they do turning the pages of books.
 
 The three classic problems with metaphors [^9] are:
@@ -90,9 +88,7 @@ Using direct manipulation, users interact directly with objects in the interface
 
 Direct manipulation also means that users must always operate at the atomic level. They cannot group a related series of basic actions into one high-level action or use conditionals. Suppose we have a group of images and want to convert all of the PICT files into icons (see Figure 2).
 
-![antimac_direct_manipulation](../../image/antimac_direct_manipulation.png)
-> **Figure 2.** _We wish to convert all the PICT files into icons. This task involves several steps and would be very difficult to accomplish with direct manipulation. A simple scripting language provides a natural specification of the task._
-
+{{ figure "../../image/antimac_direct_manipulation.png" caption="We wish to convert all the PICT files into icons. This task involves several steps and would be very difficult to accomplish with direct manipulation. A simple scripting language provides a natural specification of the task." }}
 If the conversion requires several steps, this will be a very tedious process with direct manipulation, but a simple scripting language provides a natural means for specifying this task. Direct manipulation also limits the precision of our actions to the precision achieved with eye-hand-mouse coordination. Language and mathematics can be more precise ("Place the bottom of the triangle level with the middle of the circle") and more dynamic ("Maintain the height of this histogram bar at 37% of that of the bar to its left"). Finally, direct manipulation requires the user to be involved in every action, but sometimes the user may not know what to do. For example, as applications become more complex and involve many files spread throughout the computer, installation and removal of applications exceeds the understanding of most users. Rather than directly dragging files to the proper places, most users would prefer pressing a single button on an installation program and have the computer move the files to the appropriate places. Indeed, install and uninstall programs have become an essential adjunct of complex software packages.
 
 ### See-and-Point
@@ -193,9 +189,7 @@ Much of this information does not require natural language understanding. We alr
 
 The richer internal representation of objects will allow more intelligent interpretation of user commands, but it will also be reflected in a more expressive interface with a richer external representation. The Macintosh interface was originally designed for a 9-inch display that contained less than 200,000 black-and-white pixels. It is remarkable how well it has translated to today's 21-inch displays that contain 2,000,000 color pixels — an increase of a factor of 240 in information capability. This trend will continue until displays approach the size of a desk and the practical resolution of the human eye (an additional factor of 340), and the interface should take advantage of this change to increase the expressiveness of the objects it displays.
 
-![antimac_bookshelf](../../image/antimac_bookshelf.png)
-> **Figure 3.** _The variety and rich visual affordances of a bookcase make it easy to recognize objects of interest._
-
+{{ figure "../../image/antimac_bookshelf.png" caption="The variety and rich visual affordances of a bookcase make it easy to recognize objects of interest." }}
 Notice in Figure 3 how the books on a bookshelf have a wide variety of appearances and yet are all recognizable as books. This variety adds visual interest and helps us quickly locate a particular book. Yet in our computer interfaces, all documents of a given application usually appear identical. This practice is starting to change — some graphics applications represent documents with thumbnail images, but that is only a beginning. Improved displays and sound can give us a computer world that is as comfortable to navigate as the real world.
 
 In addition to richer output, richer input devices will allow the user more flexibility in manipulating objects, and monitoring devices like active badges [^20] will allow the computer to accommodate the user's needs without explicit commands.
