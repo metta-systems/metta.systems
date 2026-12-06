@@ -1,0 +1,1 @@
+📦 [{{ args[0] }}](https://lib.rs/crates/{{ args[0] }}) [![crates.io](https://img.shields.io/crates/v/{{ args[0] }}?labelColor=blue&color=darkblue)](https://crates.io/crates/{{ args[0] }}){% if gh is defined %} <a href="https://github.com/{{ gh }}" alt="GitHub"><i class="lni lni-github"></i></a>{% endif %}

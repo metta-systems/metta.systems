@@ -12,114 +12,114 @@ to regular cargo. Here's a list of commands I use (will be updated over time, la
 
 Sorted alphabetically:
 
-{% <crate name="cargo-aoc" gh="gobanos/cargo-aoc"> %} - Advent of Code helper.{% </crate> %}
+{{ crate "cargo-aoc" gh="gobanos/cargo-aoc" }} - Advent of Code helper.
 
-{% <crate name="cargo-audit" gh="rustsec/rustsec"> %} - audit Cargo.lock for security vulnerabilities.{% </crate> %}
+{{ crate "cargo-audit" gh="rustsec/rustsec" }} - audit Cargo.lock for security vulnerabilities.
 
-{% <crate name="cargo-binutils" gh="rust-embedded/cargo-binutils"> %} - proxy for LLVM tools like llvm-nm, llvm-objdump and llvm-size. Beware of nasty LLVM bugs like [this one](https://github.com/llvm/llvm-project/issues/58407).{% </crate> %}
+{{ crate "cargo-binutils" gh="rust-embedded/cargo-binutils" }} - proxy for LLVM tools like llvm-nm, llvm-objdump and llvm-size. Beware of nasty LLVM bugs like [this one](https://github.com/llvm/llvm-project/issues/58407).
 
-{% <crate name="cargo-bloat" gh="RazrFalcon/cargo-bloat"> %} - find out what takes most of the space in your executable.{% </crate> %}
+{{ crate "cargo-bloat" gh="RazrFalcon/cargo-bloat" }} - find out what takes most of the space in your executable.
 
-{% <crate name="cargo-bundle" gh="burtonageo/cargo-bundle"> %} - create OS-specific app bundles from rust binaries.{% </crate> %}
+{{ crate "cargo-bundle" gh="burtonageo/cargo-bundle" }} - create OS-specific app bundles from rust binaries.
 
-{% <crate name="cargo-cache" gh="matthiaskrgr/cargo-cache"> %} - manage and clean cargo cache.{% </crate> %}
+{{ crate "cargo-cache" gh="matthiaskrgr/cargo-cache" }} - manage and clean cargo cache.
 
-{% <crate name="cargo-clippy" gh="rust-lang-nursery/rust-clippy"> %} - over 300 lints to make your Rust code tidy.{% </crate> %}
+{{ crate "cargo-clippy" gh="rust-lang-nursery/rust-clippy" }} - over 300 lints to make your Rust code tidy.
 
-{% <crate name="cargo-deny" gh="embarkstudios/cargo-deny"> %} - manage large dependency graphs, check licenses, security advisories or outright ban certain packages.{% </crate> %}
+{{ crate "cargo-deny" gh="embarkstudios/cargo-deny" }} - manage large dependency graphs, check licenses, security advisories or outright ban certain packages.
 
-{% <crate name="cargo-dfu" gh="dfu-rs/cargo-dfu"> %} - flash embedded firmware using DFU.{% </crate> %}
+{{ crate "cargo-dfu" gh="dfu-rs/cargo-dfu" }} - flash embedded firmware using DFU.
 
-{% <crate name="cargo-edit" gh="killercup/cargo-edit"> %} - `cargo add`, `cargo rm`, and `cargo upgrade` Cargo.toml dependencies.{% </crate> %}
+{{ crate "cargo-edit" gh="killercup/cargo-edit" }} - `cargo add`, `cargo rm`, and `cargo upgrade` Cargo.toml dependencies.
 
-{% <crate name="cargo-expand" gh="dtolnay/cargo-expand"> %} - show result of macro expansion and `#[derive]` expansion.{% </crate> %}
+{{ crate "cargo-expand" gh="dtolnay/cargo-expand" }} - show result of macro expansion and `#[derive]` expansion.
 
-{% <crate name="cargo-fix" gh="rust-lang-nursery/rustfix"> %} - automatically apply fix-it suggestions from rustc and clippy to entire project. For better effect, run `cargo clean` first, then `cargo fix --clippy`.{% </crate> %}
+{{ crate "cargo-fix" gh="rust-lang-nursery/rustfix" }} - automatically apply fix-it suggestions from rustc and clippy to entire project. For better effect, run `cargo clean` first, then `cargo fix --clippy`.
 
-{% <crate name="cargo-fmt" gh="rust-lang-nursery/rustfmt"> %} - format Rust code, applies rustfmt to entire crate.{% </crate> %}
+{{ crate "cargo-fmt" gh="rust-lang-nursery/rustfmt" }} - format Rust code, applies rustfmt to entire crate.
 
-{% <crate name="cargo-fuzz" gh="rust-fuzz/cargo-fuzz"> %} - use libFuzzer to fuzz your code easily.{% </crate> %}
+{{ crate "cargo-fuzz" gh="rust-fuzz/cargo-fuzz" }} - use libFuzzer to fuzz your code easily.
 
-{% <crate name="cargo-geiger" gh="anderejd/cargo-geiger"> %} - count number of `unsafe` operations in crate and its dependencies.{% </crate> %}
+{{ crate "cargo-geiger" gh="anderejd/cargo-geiger" }} - count number of `unsafe` operations in crate and its dependencies.
 
-{% <crate name="cargo-generate" gh="ashleygwilliams/cargo-generate"> %} - generate cargo project from a given template.{% </crate> %}
+{{ crate "cargo-generate" gh="ashleygwilliams/cargo-generate" }} - generate cargo project from a given template.
 
-{% <crate name="cargo-graph" gh="kbknapp/cargo-graph"> %} - create GraphViz DOT files and dependency graphs.{% </crate> %}
+{{ crate "cargo-graph" gh="kbknapp/cargo-graph" }} - create GraphViz DOT files and dependency graphs.
 
-{% <crate name="cargo-insta" gh="mitsuhiko/insta"> %} - snapshot testing using [insta](https://insta.rs/).{% </crate> %}
+{{ crate "cargo-insta" gh="mitsuhiko/insta" }} - snapshot testing using [insta](https://insta.rs/).
 
-{% <crate name="cargo-make" gh="sagiegurari/cargo-make"> %} - a decent replacement for make.{% </crate> %}
+{{ crate "cargo-make" gh="sagiegurari/cargo-make" }} - a decent replacement for make.
 
-{% <crate name="cargo-outdated" gh="kbknapp/cargo-outdated"> %} - display out-of-date dependencies.{% </crate> %}
+{{ crate "cargo-outdated" gh="kbknapp/cargo-outdated" }} - display out-of-date dependencies.
 
-{% <crate name="cargo-play" gh="fanzeyi/cargo-play"> %} - instant playground. Run your code from single .rs file like if it was a full rust project.{% </crate> %}
+{{ crate "cargo-play" gh="fanzeyi/cargo-play" }} - instant playground. Run your code from single .rs file like if it was a full rust project.
 
-{% <crate name="cargo-release" gh="sunng87/cargo-release"> %} - for when you're ready to share your crate with the world, automates mundane release tasks - bumping versions, tagging repo, updating docs, etc.{% </crate> %}
+{{ crate "cargo-release" gh="sunng87/cargo-release" }} - for when you're ready to share your crate with the world, automates mundane release tasks - bumping versions, tagging repo, updating docs, etc.
 
-{% <crate name="cargo-show-asm" gh="pacak/cargo-show-asm"> %} - see the assembly (with `cargo asm --asm`) or llvm-ir (with `cargo asm --llvm` or `--llvm-input`) generated for Rust code. This is an updated version
-of the unmaintained `cargo-asm` crate. Install with `cargo install --locked --all-features cargo-show-asm`.{% </crate> %}
+{{ crate "cargo-show-asm" gh="pacak/cargo-show-asm" }} - see the assembly (with `cargo asm --asm`) or llvm-ir (with `cargo asm --llvm` or `--llvm-input`) generated for Rust code. This is an updated version
+of the unmaintained `cargo-asm` crate. Install with `cargo install --locked --all-features cargo-show-asm`.
 
-{% <crate name="cargo-src" gh="nrc/cargo-src"> %} - detailed rust source code browser with semantic details.{% </crate> %}
+{{ crate "cargo-src" gh="nrc/cargo-src" }} - detailed rust source code browser with semantic details.
 
-{% <crate name="cargo-sweep" gh="holmgr/cargo-sweep"> %} - clean unused build files.{% </crate> %}
+{{ crate "cargo-sweep" gh="holmgr/cargo-sweep" }} - clean unused build files.
 
-{% <crate name="cargo-testify" gh="greyblake/cargo-testify"> %} - show popup notifications about testing results.{% </crate> %}
+{{ crate "cargo-testify" gh="greyblake/cargo-testify" }} - show popup notifications about testing results.
 
-{% <crate name="cargo-tree" gh="sfackler/cargo-tree"> %} - visualise crate dependencies as a tree.{% </crate> %}
+{{ crate "cargo-tree" gh="sfackler/cargo-tree" }} - visualise crate dependencies as a tree.
 
-{% <crate name="cargo-update" gh="nabijaczleweli/cargo-update"> %} - add `cargo install-update` command to upgrade already installed binaries.{% </crate> %}
+{{ crate "cargo-update" gh="nabijaczleweli/cargo-update" }} - add `cargo install-update` command to upgrade already installed binaries.
 
-{% <crate name="cargo-vendor" gh="alexcrichton/cargo-vendor"> %} - vendor dependencies into a local directory.{% </crate> %}
+{{ crate "cargo-vendor" gh="alexcrichton/cargo-vendor" }} - vendor dependencies into a local directory.
 
-{% <crate name="cargo-watch" gh="passcod/cargo-watch"> %} - add a `cargo watch` command to monitor and rebuild source in case of changes.{% </crate> %}
+{{ crate "cargo-watch" gh="passcod/cargo-watch" }} - add a `cargo watch` command to monitor and rebuild source in case of changes.
 
-{% <crate name="cargo-web" gh="koute/cargo-web"> %} - automatically build and run web projects (use with [parcel](https://github.com/koute/parcel-plugin-cargo-web) for amazing results).{% </crate> %}
+{{ crate "cargo-web" gh="koute/cargo-web" }} - automatically build and run web projects (use with [parcel](https://github.com/koute/parcel-plugin-cargo-web) for amazing results).
 
 ## Standalone commands
 
 Sorted alphabetically:
 
-{% <crate name="aarch64-esr-decoder" gh="google/aarch64-esr-decoder"> %} - decode aarch64 Exception Syndrome Register values quickly.{% </crate> %}
+{{ crate "aarch64-esr-decoder" gh="google/aarch64-esr-decoder" }} - decode aarch64 Exception Syndrome Register values quickly.
 
-{% <crate name="bandwhich" gh="imsnif/bandwhich"> %} - a CLI network monitor.{% </crate> %}
+{{ crate "bandwhich" gh="imsnif/bandwhich" }} - a CLI network monitor.
 
-{% <crate name="bat" gh="sharkdp/bat"> %} - cat with wings. Replace your cat command with a nicer one by doing "alias cat bat".{% </crate> %}
+{{ crate "bat" gh="sharkdp/bat" }} - cat with wings. Replace your cat command with a nicer one by doing "alias cat bat".
 
-{% <crate name="bingrep" gh="m4b/bingrep"> %} - cross-platform binary parser and colorizer. See binary file headers in a nice way.{% </crate> %}
+{{ crate "bingrep" gh="m4b/bingrep" }} - cross-platform binary parser and colorizer. See binary file headers in a nice way.
 
-{% <crate name="biodiff" gh="8051enthusiast/biodiff"> %} - compare binary files using sequence alignment. Makes it easier to see diffs in files that are aaaalmost the same.{% </crate> %}
+{{ crate "biodiff" gh="8051enthusiast/biodiff" }} - compare binary files using sequence alignment. Makes it easier to see diffs in files that are aaaalmost the same.
 
-{% <crate name="bootimage" gh="rust-osdev/bootimage"> %} - create a bootable OS image from a kernel binary. Integrates with cargo.{% </crate> %}
+{{ crate "bootimage" gh="rust-osdev/bootimage" }} - create a bootable OS image from a kernel binary. Integrates with cargo.
 
-{% <crate name="broot" gh="canop/broot"> %} - a CLI file manager with nice tree navigation.{% </crate> %}
+{{ crate "broot" gh="canop/broot" }} - a CLI file manager with nice tree navigation.
 
-{% <crate name="cc-cli" gh="sousandrei/cc-cli"> %} - git hook for conventional commits - "git commit" and pick details using a CLI.{% </crate> %}
+{{ crate "cc-cli" gh="sousandrei/cc-cli" }} - git hook for conventional commits - "git commit" and pick details using a CLI.
 
-{% <crate name="clog-cli" gh="clog-tool/clog-cli"> %} - conventional commits changelog generator. Old.{% </crate> %}
+{{ crate "clog-cli" gh="clog-tool/clog-cli" }} - conventional commits changelog generator. Old.
 
-{% <crate name="cocogitto" gh="cocogitto/cocogitto"> %} - conventional commits swiss army knife. Does everything.{% </crate> %}
+{{ crate "cocogitto" gh="cocogitto/cocogitto" }} - conventional commits swiss army knife. Does everything.
 
-{% <crate name="commit-emoji" gh="berkus/commit-emoji"> %} - git hook to add emoji to your conventional commits. Disclosure: This is my crate.{% </crate> %}
+{{ crate "commit-emoji" gh="berkus/commit-emoji" }} - git hook to add emoji to your conventional commits. Disclosure: This is my crate.
 
-{% <crate name="convco" gh="convco/convco"> %} - conventional commits tooling, similar to cocogitto.{% </crate> %}
+{{ crate "convco" gh="convco/convco" }} - conventional commits tooling, similar to cocogitto.
 
-{% <crate name="dirstat-rs" gh="scullionw/dirstat-rs"> %} - graphical (CLI) directory tree size statistics. Really nice and fast.{% </crate> %}
+{{ crate "dirstat-rs" gh="scullionw/dirstat-rs" }} - graphical (CLI) directory tree size statistics. Really nice and fast.
 
-{% <crate name="dts_viewer" gh="yodaldevoid/dts_viewer"> %} - a CLI viewer for device tree files (DTS, source).{% </crate> %}
+{{ crate "dts_viewer" gh="yodaldevoid/dts_viewer" }} - a CLI viewer for device tree files (DTS, source).
 
-{% <crate name="du-dust" gh="bootandy/dust"> %} - graphical (CLI) disk usage statistics. Pretty and fast.{% </crate> %}
+{{ crate "du-dust" gh="bootandy/dust" }} - graphical (CLI) disk usage statistics. Pretty and fast.
 
-{% <crate name="dua-cli" gh="byron/dua-cli"> %} - Disk Usage Analyzer. Graphical (CLI) disk usage statistics.{% </crate> %}
+{{ crate "dua-cli" gh="byron/dua-cli" }} - Disk Usage Analyzer. Graphical (CLI) disk usage statistics.
 
-{% <crate name="elfcat" gh="ruslashev/elfcat"> %} - generates a cross-referenced HTML file with contents of an input ELF binary.{% </crate> %}
+{{ crate "elfcat" gh="ruslashev/elfcat" }} - generates a cross-referenced HTML file with contents of an input ELF binary.
 
-{% <crate name="erdtree" gh="solidiquis/erdtree"> %} - a nicely looking file tree. Be sure to set up one of [Nerd Fonts](https://nerdfonts.com) in your terminal.{% </crate> %}
+{{ crate "erdtree" gh="solidiquis/erdtree" }} - a nicely looking file tree. Be sure to set up one of [Nerd Fonts](https://nerdfonts.com) in your terminal.
 
-{% <crate name="eza" gh="eza-community/eza"> %} - a modern `ls` replacement. Do `alias ls eza`.{% </crate> %}
+{{ crate "eza" gh="eza-community/eza" }} - a modern `ls` replacement. Do `alias ls eza`.
 
-{% <crate name="fd-find" gh="sharkdp/fd"> %} - super fast and simple alternative to `find`. Do `alias find fd` for your interactive sessions (the CLI is not compatible with find so keep the scripts happy).{% </crate> %}
+{{ crate "fd-find" gh="sharkdp/fd" }} - super fast and simple alternative to `find`. Do `alias find fd` for your interactive sessions (the CLI is not compatible with find so keep the scripts happy).
 
-{% <crate name="fdtdump" gh="rs-embedded/fdtdump"> %} - dump device tree files (DTB, compiled).{% </crate> %}
+{{ crate "fdtdump" gh="rs-embedded/fdtdump" }} - dump device tree files (DTB, compiled).
 
 <!-- [flamegraph]() -
 
@@ -139,7 +139,7 @@ Sorted alphabetically:
 
 [jilu]() - -->
 
-{% <crate name="just" gh="casey/just"> %} - a quick and easy tool runner, useful for automating repeated tasks.{% </crate> %}
+{{ crate "just" gh="casey/just" }} - a quick and easy tool runner, useful for automating repeated tasks.
 
 <!-- [kibi]() -
 
@@ -181,7 +181,7 @@ Sorted alphabetically:
 
 [ugdb]() - -->
 
-{% <crate name="version-sync" gh="mgeisler/version-sync"> %} - keep your version number in documentation and elsewhere in sync with version specified in Cargo.toml{% </crate> %}
+{{ crate "version-sync" gh="mgeisler/version-sync" }} - keep your version number in documentation and elsewhere in sync with version specified in Cargo.toml
 
 <!-- [wasm-pack]() -
 

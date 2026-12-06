@@ -3,7 +3,7 @@ title "Building WASM with Rust"
 tags "rust" "wasm"
 aliases "/blog/building-wasm-with-rust/"
 +++
-There are several options to build Rust into WebAssembly. {{<crate name="cargo-web" />}} was the preferred way for {{<crate name="yew" />}}, but nowadays yew also supports {{<crate name="wasm-bindgen" />}} and this opens up some possibilities for javascript interop.
+There are several options to build Rust into WebAssembly. {{ crate "cargo-web" }} was the preferred way for {{ crate "yew" }}, but nowadays yew also supports {{ crate "wasm-bindgen" }} and this opens up some possibilities for javascript interop.
 
 <!-- more -->
 

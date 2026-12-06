@@ -32,3 +32,5 @@ bibliography {
     files "references.bib"
     style "ieee"
 }
+
+shortcodes "content/_tpl/shortcodes"
