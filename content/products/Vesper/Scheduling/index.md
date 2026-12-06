@@ -1,5 +1,6 @@
 +++
 title "Scheduling"
+weight 80
 +++
 
 #todo Clean up these paragraphs a bit, they are mixture of two similar articles from the old wiki:

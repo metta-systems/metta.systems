@@ -1,98 +1,59 @@
 +++
 title "Vesper"
-description "A substrate for scalable performant Metta nodes."
+description "The capability nanokernel at the base of Mettā OS."
 weight 20
 layout "/products/Vesper/_landing.html"
 extra subtitle="Capability-based nanokernel" mark_image="/products/Vesper/image/mark-vesper.webp" art_image="/image/art-server.webp"
+tags "kernel" "nucleus"
 +++
-
 # 🧠 Vesper
 
-#kernel
+Vesper is the nanokernel at the base of Metta OS. It is deliberately small: the kernel does only
+what cannot safely be done anywhere else, and everything else — memory management, scheduling
+policy, device drivers, naming — lives in servers and libraries in user space.
 
-Vesper is a tiny kernel used as a base for Metta OS.
+> Vesper provides mechanisms, not policies.
 
-It tries to remain small and secure. To achieve this, kernel functionality is extremely limited - it provides only `address space isolation` and `IPC` via `capabilities`, after boot-up kernel does not allocate any memory itself.
+## Design at a glance
 
-Key factors:
-- small trusted core
-- single address space
-- capability-based access
+**Capabilities are the only authority.** Every kernel object — memory, address spaces, threads,
+communication channels, interrupts — is reached through a capability in a component's capability
+table. Holding the capability is the permission; there is no ambient authority. Capabilities can
+be copied, narrowed, delegated and revoked, and a server can interpose on them to impose its own
+memory, scheduling or security policy. See [Capabilities](Capabilities.md) and
+[Kernel objects](Kernel-Objects.md).
 
-```
-A capability-based single-address-space nano-kernel.
-```
+**One system call.** The kernel has a single entry point, `CapInvoke`. Managing capabilities,
+retyping memory, mapping pages and communicating are all invocations of some capability. See
+[System call ABI](System-Call-ABI.md).
 
-> It provides mechanisms but not policies. Vesper tries to move as many policy decisions as possible to the library OS.
+**The kernel allocates no memory.** After boot all free memory is handed to user space as
+*untyped* capabilities. User-level managers retype it into kernel objects, so every byte the
+kernel uses is paid for by whoever holds the authority. See [Memory allocation](Memory/Allocators.md).
 
-- $ Single-address-space is a mechanism for providing pointer transparency between processes. Sharing a buffer is nearly as simple as passing out its address. Even though single-address-space is not a basic requirement and may be seen as an imposed policy decision, it does provide mechanism for efficient data passing between protection domains. This is important for modern media-rich communications.
-- $ IPC is a mechanism providing secure interaction between processes.
-- $ Capabilities are a mechanism providing access rights control and universal authority delegation for OS objects.
-- $ Interrupts come from hardware, usually in privileged mode and kernel is responsible for translating them into invocations of the device drivers' handlers. This is a hardware mechanism,  all policy decisions about interrupts are delegated to the library OS. 
+**Isolation without a layout policy.** The kernel isolates address spaces through translation-table
+capabilities with map and unmap operations, and does not care how those spaces are laid out. Metta
+builds a [single address space](../Metta/Architecture/SASOS.md) on top — every region has a
+globally unique address, so sharing a buffer is as simple as passing a pointer — but that is
+Metta's policy, not Vesper's. See [Memory model](Memory/Memory-Model.md).
 
-![vesper logo](image/vesper-logo.png)
+**Threads migrate between protection domains.** A protection domain is a component: a capability
+table plus an address space. Calling a server does not wake a server thread; the caller's own
+thread moves into the server's component, runs the service and returns. Its time budget travels
+with it, so work done on a client's behalf is charged to that client. See
+[Protection domains](Protection-Domains.md), [PPC](Communication/PPC.md) and
+[Thread migration](Communication/Migrating-Threads.md).
 
----
+**An event kernel.** The kernel runs on one stack per CPU and never blocks inside itself. Long
+operations are restartable: they record their progress and can be preempted and resumed, which
+keeps interrupt latency low. See [Event kernel model](Scheduling/Event-Kernel-Model.md).
 
-## Overview
+**Scheduling in user space.** The kernel provides time and dispatch; user-level schedulers decide
+who runs. When a scheduling decision is needed, the kernel upcalls the responsible scheduler. See
+[Scheduling](Scheduling/index.md).
 
-The kernel only provides the IPC calls necessary for safe transfer of control between protection domains.
-
-Exokernel's distinctive trait is that it provides mechanisms but not policies. Vesper tries to move as many policy decisions as possible to the library OS.
-
-* IPC is a mechanism providing secure interaction between processes.
-
-* Capabilities are a mechanism providing access rights control and universal authority delegation for OS objects.
-
-* Interrupts come from hardware, usually in privileged mode and kernel is responsible for translating them into invocations of the device drivers' handlers.
-
-* Single-address-space is a mechanism for providing pointer transparency between processes. Sharing a buffer is nearly as simple as passing out its address. However, single-address-space could be implemented by mapping frames to same virtual addresses in different processes. Therefore, the SAS property is a policy, not mechanism and could be moved to library OS. Vesper therefore does not dictate specific address space arrangements.
-
-The rest of the OS functionality is based on capabilities implemented by various servers in the library OS. Capabilities could be selectively interposed on to allow servers to implement custom memory allocation, scheduling and security policies.
-
----
-
-🧠 Vesper is a capability-based nanokernel.
-
-It strives to remain small and secure. To achieve this, kernel functionality is extremely limited - it provides only address space isolation and PPC via capabilities, it does not allocate any memory itself nor has any active threads.
-
-## Overview
-
-The kernel only provides the PPC calls necessary for safe transfer of control between protection domains.
-
-Its distinctive trait is that it provides mechanisms but not policies. Vesper tries to move as many policy decisions as possible to the library OS.
-
-* Capabilities are a mechanism providing access rights control and universal authority delegation for OS objects.
-
-* PPC is a mechanism providing secure interaction between processes.
-
-* Time is a mechanism for implementing userspace scheduling.
-
-* Single-address-space is a(n entirely optional) mechanism for providing pointer transparency between processes. Sharing a buffer is nearly as simple as passing out its address. However, single-address-space could be implemented by mapping frames to same virtual addresses in different processes. Therefore, the SAS property is a policy, not mechanism and could be moved to library OS. Vesper therefore does not dictate specific address space arrangements.
-
-The rest of the OS functionality is based on capabilities implemented by various servers in the library OS. Capabilities could be selectively interposed on to allow servers to implement custom memory allocation, scheduling and security policies.
-
-A minimal virtual memory management primitive supported by kernel via Untypeds.
-
-
-* [Design Requirements](Design-Requirements.md)
-* [Capabilities](Capabilities.md)
-* [Kernel Objects](Kernel-Objects.md)
-* [System Call ABI](System-Call-ABI.md)
-* Memory/
-  * [Memory Model](./Memory/Memory-Model.md)
-  * [Translation Tables](./Memory/Translation-Tables.md)
-  * [Memory Allocation](./Memory/Allocators.md)
-* Communication/
-  * [PPC](./Communication/PPC.md)
-  * [Event Counts and Notifications](./Communication/Event-Counts-and-Notifications.md)
-  * [Zero-copy Buffers](./Communication/Zerocopy-Buffers.md)
-  * [Upcalls and Activations](./Communication/Upcalls-and-Activations.md)
-  * [Rendezvous Endpoints](./Communication/Rendezvous-Endpoints.md)
-* Scheduling/
-  * [Scheduling](./Scheduling/index.md)
-  * [Event Kernel Model](./Scheduling/Event-Kernel-Model.md)
-  * [Real Time](./Scheduling/Real-Time.md)
-* [Boot](Boot.md)
-* [Protection Domains](Protection-Domains.md)
-* [Debugging and Testing](Debugging-and-Testing.md)
+**Asynchronous events.** Hardware interrupts become notifications delivered to the driver holding
+the interrupt's capability, and every decision about handling them is made in user space.
+Asynchronous communication uses event counts and notifications, and bulk data moves through
+zero-copy buffers. See [Event counts and notifications](Communication/Event-Counts-and-Notifications.md)
+and [Zero-copy buffers](Communication/Zerocopy-Buffers.md).

@@ -1,5 +1,6 @@
 +++
 title "Passive and Active Objects"
+weight 30
 +++
 
 Source: [@passive]

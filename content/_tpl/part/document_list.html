@@ -1,11 +1,11 @@
 <ul class="entry-list">
-{% for entry in children if not entry.source is endingwith("/index.md") %}
+{% for entry in children %}
     <li><a href="{{ entry.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ entry.title }}{% if entry.description %}<small>{{ entry.description }}</small>{% endif %}</span></a></li>
-{% endfor %}
-{% for child in children if child.source is endingwith("/index.md") %}
-    <li><a href="{{ child.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ child.title }}</span></a></li>
-    {% for entry in children_of(child) %}
-    <li><a href="{{ entry.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ entry.title }}<small>{{ child.title }}</small></span></a></li>
+    {% if entry.source is endingwith("/index.md") %}
+    {% set section = entry %}
+    {% for entry in children_of(section) %}
+    <li><a href="{{ entry.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ entry.title }}<small>{{ section.title }}</small></span></a></li>
     {% endfor %}
+    {% endif %}
 {% endfor %}
 </ul>

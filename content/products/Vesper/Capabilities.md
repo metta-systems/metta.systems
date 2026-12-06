@@ -1,5 +1,6 @@
 +++
 title "Capabilities"
+weight 20
 +++
 
 ## What Are Capabilities?

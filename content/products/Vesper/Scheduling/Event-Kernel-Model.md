@@ -1,11 +1,14 @@
 +++
 title "Event Kernel Model"
+weight 10
 +++
 
 See [Event Kernels](/journal/2026-09-02-event-kernels.md)
 
 migrate that post here? duplicate?
 
+
+The kernel has no threads of its own: it runs only on behalf of the thread that trapped or the interrupt that fired, on one kernel stack per CPU.
 
 This should probably go somewhere together with the kernel model (latency considerations):
 
