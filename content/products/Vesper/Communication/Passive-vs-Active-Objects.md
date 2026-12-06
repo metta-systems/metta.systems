@@ -23,13 +23,11 @@ Presented benefits:
 #### Q&A
 
 Q: "A passive model provides less protection, because clients must trust servers with their threads."  
-A: Migration of a thread to a server object does not necessarily grant the server any rights other than the right to temporarily execute in its scheduling context. With proper design, even this right can be revoked or transferred back into the client object in a way that fully maintains the protection of both the server and the client. Our work on supporting migrating threads on Mach \[7] demonstrates how this can be done.
+A: Migration of a thread to a server object does not necessarily grant the server any rights other than the right to temporarily execute in its scheduling context. With proper design, even this right can be revoked or transferred back into the client object in a way that fully maintains the protection of both the server and the client. Our work on supporting migrating threads on Mach [@fordEvolvingMachMigrating1993] demonstrates how this can be done.
 
 Q: "It is more difficult to program in a passive model, because all objects must handle internal synchronization issues."
 A: **It is true that in an active object model**, a simple object can be created requiring no internal synchronization by creating just one thread in the object. However, in a full microkernel implementation of passive objects, it often turns out to be extremely easy to achieve the same effect, such as by creating only one "`activation record`" on which incoming threads can run, or by maintaining a global lock acquired and released automatically on entry and exit from the object.
 
-#todo bibliography:
+Further reading:
 
-\[7] Bryan Ford and Jay Lepreau. `Evolving Mach 3.0 to use migrating threads.` Technical Report UUCS-93-022, University of Utah, August 1993. A portion of this paper will appear in Proc. of the Winter 1994 USENIX Conference. **\[thread-migrate.pdf]**
-
-\[1] Brian N. Bershad, Thomas E. Anderson, Edward D. Lazowska, and Henry M. Levy. `Lightweight remote procedure call.` ACM Transactions on Computer Systems, 8(1):37-55, February 1990. (contains general-purpose migrating threads model) **\[lrpc.pdf]**
+- [@bershadLightweightRemoteProcedure1990] (contains general-purpose migrating threads model)

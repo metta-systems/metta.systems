@@ -2,6 +2,10 @@
 title "Translation Tables"
 +++
 
+Topic: How to achieve "universal" translation tables management.
+
+
+
 Need to devise a good abstraction for flexible memory translation tables.
 
 Need to support AArch64 and x86-64 at the very least and be flexible enough for other format of tables.

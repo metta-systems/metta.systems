@@ -2,9 +2,121 @@
 title "Scheduling"
 +++
 
+#todo Clean up these paragraphs a bit, they are mixture of two similar articles from the old wiki:
+
+Scheduling can be viewed as the process of multiplexing the CPU resource between computational tasks. The schedulable entity of an operating system often places constraints both on the scheduling algorithms which may be employed and the functionality provided to the application.
+
+The recent gain in popularity of multi-threaded programming due to languages such as Modula-3 has led many operating system designers to provide kernel-level thread support mechanisms. The kernel therefore schedules threads rather than processes. Whilst this reduces the functionality required in applications and usually results in more efficient processor context-switches, the necessary thread scheduling policy decisions must also be migrated into the kernel. As pointed out in \[Barham 96], this is highly undesirable.
+
+Since nano-kernel avoids policies, implementing a scheduling policy inside the kernel is unadvisable.
+
+Scheduling must be delegated to user-level scheduler and kernel should only provide thread manipulation and interrupt support functions necessary. Capability model provides a way for server holding capability to a thread to manipulate it's registers and stack.
+
+A library OS implementation of scheduling is therefore possible.
+
+The desire to move such decisions out of the kernel make interesting variants where actual scheduling is performed by the user-level domain scheduler upon an **upcall** from the kernel.
+
+RT-friendly scheduling in seL4:
+![seL4 Benno scheduling](../image/seL4-Benno-scheduling.png)
+
+# Scheduling and Synchronization
+
+ - The scheduler is a replaceable component.
+ - The scheduler runs in user mode.
+ - The scheduler implements all actions that may change the calling thread’s state (e.g. run → blocked and blocked → ready).
+ - Threads cannot block anywhere except inside the scheduler. The scheduler knows all waiting and active threads.
+ - The scheduler provides synchronization via events.
+
+## CPU Inheritance Scheduling
+
+ * Threads schedule "each other" by donating the CPU using "directed yield" primitive.
+ * One "root scheduler thread" per CPU sources all CPU time.
+ * Kernel "dispatcher" manages threads, events and CPU donation without making any scheduling policy decisions.
+
+## The Dispatcher
+
+ * Implements thread sleep, wakeup, schedule, etc.
+ * Runs in context of currently running thread.
+ * Has no notion of thread priority, CPU usage, clocks or timers.
+ * Dispatcher wakes up a scheduler thread when
+   * Scheduler's client blocks.
+   * Event of interest to the scheduler occurs.
+
+## The schedule() operation
+
+`schedule(thread, control_port, sensitivity)`
+
+Sensitivity levels:
+ * SCHEDULE_ON_BLOCK  Wake the scheduler any time its client thread blocks.
+ * SCHEDULE_ON_SWITCH Wake the scheduler only when a different client is requesting the CPU.
+ * SCHEDULE_ON_CONFLICT  Wake the scheduler only when two or more clients are runnable at the same time.
+
+----
+
+[Wait-free syncronization](http://www.cs.brown.edu/~mph/publications.html) (for lock-free scheduler)
+
+----
+
+Upcalls let user processes make better scheduling decisions when activated by the kernel scheduler. 
+In particular, the user-level scheduler in each process may choose which thread to execute now based on application-specific knowledge. 
+
+Upcalls work much like signal handlers - there is usually ONE entry point to the domain, which is invoked by the kernel and given a bit of process context to perform userspace scheduling.
+
 ## Self-Scheduling Model
 
 The kernel provides mechanism (time slices as capabilities). Policy lives entirely in user-space schedulers. **Time operations are capability invocations, not special syscalls.**
+
+## Threading
+
+Vesper provides threads to represent an execution context *and manage processor time*. A thread is represented by its thread control block object (TCB). Each TCB has an associated CapSpace and VSpace which may be shared with other threads. A TCB may also have an IPC buffer, which is used to pass extra arguments during IPC or kernel object invocation that do not fit in the architecture-defined message registers. While it is not mandatory that a thread has an IPC buffer, it will not be able to perform most kernel invocations, as they require cap transfer. Each thread belongs to exactly one security domain (*this is probably not necessary*).
+
+#### Structures notes
+
+  * `kern__thread_create` creates a thread in nester address space, inits thread stack to point to in-kernel thread booter. Activation is not created until first thread's upcall. Thread is added to runnable queue.
+
+  * when scheduler donates cpu time to newly created thread, a new activation is created and thread boot upcalls into target space's thread entrypoint.
+
+  * whenever thread returns from the entrypoint, it is about to exit – all resources are cleaned up, activations terminated and thread destroys itself. (same as calling `kern__thread_destroy`)
+
+
+For modern OS a for-free thread distributability is crucial (@sa Alpha kernel).
+
+---
+
+ #todo these need final summarisation
+
+#### Threads / Activations \[migrating threads model]
+
+Migrating threads implementation. Threads start living in kernel and make excursions to user tasks and above.
+Mach style - thread/activation duality with similar semantics to Mach's.
+
+Separation between "kernel" and "glue code".
+
+Tasks make "bindings" which declares which interfaces and calls they can perform. Security checks are performed when binding. Token revocation can happen during runtime as well at interface granularity level (?).
+
+From [@fordInterfaceExecutionModels1999]:
+
+scheduler activations [@andersonSchedulerActivationsEffective1992]
+
+Quicksilver [@haskinRecoveryManagementQuickSilver1988] and Nonstop [@bartlettNonStopKernel1981] are transactional operating systems; in both of these systems, the kernel provides primitives for maintaining transactional semantics in a distributed system. In this way, transactional semantics are provided for high-level services such as ﬁle operations even though the basic kernel operations on which they are built may not be.
+
+#### IPC
+
+Atomic "stateless" IPC - no continuations.
+Purely atomic kernel API [@fordInterfaceExecutionModels1999].
+
+both process- and interrupt-models are possible for testing thanks to fluke architecture.
+(process-model improves preemptibility, interrupt-model improves memory usage)
+
+ * In terms of preemption latency, an interrupt-model kernel can perform as well as an equivalently conﬁgured process-model kernel, but a fully-preemptible process-model kernel provides the lowest latency.
+
+> from sel4: (seL4 is a single kernel-stack operating system)
+
+process-fully-preemptible model is good for low-latency desktop.
+interrupt-partially-preemptible shall be fine for embedded/memory constrained devices and appliances.
+
+> For example, Mach’s average per-thread kernel memory overhead was reduced by 85% when the kernel was changed to use a partial interrupt model [@dravesControlTransferOperating1994; @dravesUsingContinuationsImplement1991].
+
 
 ### TimeCap: Time as a First-Class Capability
 

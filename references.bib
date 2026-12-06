@@ -1545,12 +1545,13 @@
 }
 
 @inproceedings{fordEvolvingMachMigrating1994,
-  title = {Evolving {{Mach}} 3.0 to a Migrating Threads Model},
+  title = {Evolving {{Mach}} 3.0 to a Migrating Thread Model},
   booktitle = {Proceedings of the Winter {{USENIX}} Conference},
   author = {Ford, Bryan and Lepreau, Jay},
   date = {1994-01},
   url = {ftp://mancos.cs.utah.edu/papers/thread-migrate.ps.Z},
   ids = {For94},
+  file = {thread-migrate.pdf},
   keywords = {osdev,ipc,mach}
 }
 
@@ -2285,6 +2286,7 @@
   date = {1996},
   url = {https://www-old.cs.utah.edu/flux/fluke/html/},
   note = {Postscript and HTML originally available under http://www.cs.utah.edu/projects/flux/fluke/},
+  annotation = {No local copy.},
   keywords = {osdev,fluke}
 }
 
@@ -2340,7 +2342,6 @@
   number = {UUCS-93-022},
   date = {1993-08},
   addendum = {A portion of this paper appears in Proc. of the Winter 1994 {{USENIX}} Conference},
-  file = {thread-migrate.pdf},
   keywords = {osdev,ipc,mach}
 }
 
@@ -2459,4 +2460,106 @@
   date = {1995-03},
   file = {specomos.ps;specomos.pdf},
   keywords = {osdev,omos,linking}
+}
+
+% Vesper pages (products/Vesper/)
+
+@article{dasguptaDesignImplementationClouds1990,
+  title = {The Design and Implementation of the {{Clouds}} Distributed Operating System},
+  author = {Dasgupta, Partha and others},
+  journaltitle = {Computing Systems},
+  volume = {3},
+  number = {1},
+  date = {1990},
+  annotation = {Winter 1990 issue; from the reference list of thread-migrate.pdf.},
+  keywords = {osdev,clouds,distributed}
+}
+
+@inproceedings{liedtkeMicrokernelConstruction1995,
+  title = {On µ-Kernel Construction},
+  booktitle = {Proceedings of the 15th {{ACM}} Symposium on Operating Systems Principles},
+  author = {Liedtke, Jochen},
+  date = {1995-12},
+  keywords = {osdev,l4}
+}
+
+@inproceedings{bartlettNonStopKernel1981,
+  title = {A {{Non Stop}} Kernel},
+  booktitle = {Proceedings of the 8th {{ACM}} Symposium on Operating Systems Principles},
+  author = {Bartlett, J. F.},
+  pages = {22--29},
+  date = {1981-12},
+  annotation = {From the reference list of atomic-osdi99.pdf.},
+  keywords = {osdev,transactions}
+}
+
+@phdthesis{dravesControlTransferOperating1994,
+  title = {Control Transfer in Operating System Kernels},
+  author = {Draves, R. P.},
+  institution = {Carnegie Mellon University},
+  date = {1994-05},
+  annotation = {From the reference list of atomic-osdi99.pdf.},
+  keywords = {osdev,mach,ipc}
+}
+
+@inproceedings{dravesUsingContinuationsImplement1991,
+  title = {Using Continuations to Implement Thread Management and Communication in Operating Systems},
+  booktitle = {Proceedings of the 13th {{ACM}} Symposium on Operating Systems Principles},
+  author = {Draves, Richard P. and Bershad, Brian N. and Rashid, Richard F. and Dean, Randall W.},
+  venue = {Asilomar, CA},
+  date = {1991-10},
+  annotation = {From the reference lists of atomic-osdi99.pdf and thread-migrate.pdf.},
+  keywords = {osdev,mach,ipc}
+}
+
+@article{haskinRecoveryManagementQuickSilver1988,
+  title = {Recovery Management in {{QuickSilver}}},
+  author = {Haskin, R. and Malachi, Y. and Sawdon, W. and Chan, G.},
+  journaltitle = {{{ACM}} Transactions on Computer Systems},
+  volume = {6},
+  number = {1},
+  pages = {82--108},
+  date = {1988-02},
+  annotation = {From the reference list of atomic-osdi99.pdf.},
+  keywords = {osdev,transactions}
+}
+
+% Fluke page (products/Metta/Prior-Art/Fluke/Fluke.md), from the reference list of fluke-rvm.pdf
+
+@inproceedings{liedtkePersistentSystemReal1993,
+  title = {A Persistent System in Real Use -- Experiences of the First 13 Years},
+  booktitle = {Proceedings of the Third International Workshop on Object Orientation in Operating Systems},
+  author = {Liedtke, J.},
+  pages = {2--11},
+  date = {1993-12},
+  keywords = {osdev,l3,persistence}
+}
+
+@inproceedings{cheritonCachingModelOperating1994,
+  title = {A Caching Model of Operating System Kernel Functionality},
+  booktitle = {Proceedings of the First Symposium on Operating Systems Design and Implementation},
+  author = {Cheriton, D. R. and Duda, K. J.},
+  pages = {179--193},
+  publisher = {{USENIX} Association},
+  date = {1994-11},
+  keywords = {osdev,cache-kernel}
+}
+
+@incollection{mullenderProcessManagementDistributed1987,
+  title = {Process Management in Distributed Operating Systems},
+  booktitle = {Experiences with Distributed Systems},
+  author = {Mullender, S. J.},
+  series = {Lecture Notes in Computer Science},
+  number = {309},
+  publisher = {Springer-Verlag},
+  date = {1987},
+  keywords = {osdev,amoeba,distributed}
+}
+
+@techreport{loepereMKKernelExecutive1995,
+  title = {{{MK}}++ Kernel Executive Summary},
+  author = {Loepere, K. and others},
+  institution = {Open Software Foundation},
+  date = {1995},
+  keywords = {osdev,mach}
 }

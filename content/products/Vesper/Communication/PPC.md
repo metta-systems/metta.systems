@@ -1,7 +1,58 @@
 +++
-draft #true
-title "Merge me"
+title "Cross-Domain Communication (PPC)"
 +++
+
+## Cross-Domain Communication (PPC)
+
+Single address space enables zero-copy via shared buffers. No marshaling needed - just grant the capability.
+
+### IPC Methods Comparison
+
+|Method|Use Case|Latency|Details|
+|---|---|---|---|
+|**Buffer Sharing**|Large data (video, packets)|~50-100 cycles|Zero-copy, kernel validates cap not data|
+|**Synchronous Call**|Small messages (≤6 words)|~200-500 cycles|Register-based, direct domain switch|
+|**Notifications**|IRQs, wakeups, completion|~30 cycles|Bitmap-based, coalescing, non-blocking|
+|**Event Counts**|Streaming, flow control|~30 cycles|Monotonic counter, exact counts|
+
+### Buffer Sharing Pattern
+
+```rust
+// Large buffer sharing pattern (Nemesis-style)
+
+// Producer creates buffer in shared region
+let buf: BufferCap<ReadWrite> = Buffer::create(
+    64 * 1024,  // 64KB
+    BufferFlags::CACHED | BufferFlags::SHARED,
+)?;
+
+// Write video frame directly (no copy)
+let frame_data = buf.as_mut_slice();
+encoder.write_frame(frame_data);
+
+// Derive read-only cap for consumer
+let consumer_view = buf.derive(Rights::READ)?;
+
+// Grant to consumer domain + notify
+consumer_domain.grant(consumer_view)?;
+consumer_notify.signal(FRAME_READY)?;
+
+// Consumer reads same physical memory - zero copy!
+```
+
+### Buffer Pool Pattern
+
+```
+   Producer                    Consumer
+┌───────────┐                ┌───────────┐
+│  [Full]   │                │[Reading..]│
+│  [Full]   │      ⇄         │  [Empty]  │
+│[Writing..]│                │  [Empty]  │
+└───────────┘                └───────────┘
+
+Ring buffer of BufferCaps - producer fills, consumer drains.
+No allocation in hot path.
+```
 
 From [Gernot's blog](https://microkerneldude.wordpress.com/2019/03/07/how-to-and-how-not-to-use-sel4-ipc/)
 
@@ -131,9 +182,8 @@ Portal code may **never block** and may not contain loops. This is essential to 
 
 Portal code is generated at runtime by portal manager, using code templates provided by various managers involved in portal invocation and client-server interface specification (level of trust, processing of arguments and return values).
 
-> cache flushing. We can reduce this time by employing various techniques used for run-time code generation, e.g., the techniques used by VCODE \[Engler96].
+> cache flushing. We can reduce this time by employing various techniques used for run-time code generation, e.g., the techniques used by VCODE [@englerVCODERetargetableExtensible1996].
 
-\[Engler96] D. Engler, “VCODE: A Retargetable, Extensible, Very Fast Dynamic Code Generation System”, Proc. Conference on Programming Language Design and Implementation (PLDI’96), pp. 160-170 (1996). **\[vcode-pldi.ps]**
 
 [GNU lightning](http://www.gnu.org/software/lightning/manual/lightning.html), a code generation system based on VCODE and similar in structure and operation.
 
@@ -156,4 +206,4 @@ thread continues to idle, but on the client’s original processor in the contex
 
 #### Fluke
 
-Utah-Mach. \[Ford and Lepreau 1994, thread-migrate.pdf] changed Mach IPC semantics to migrating RPC which is based on thread migration between address spaces, similar to the ''Clouds model \[Bernabeu-Auban et al. 1988].'' Substantial performance gain was achieved, a factor of 3 to 4.
+Utah-Mach. [@fordEvolvingMachMigrating1994] changed Mach IPC semantics to migrating RPC which is based on thread migration between address spaces, similar to the ''Clouds model [@bernabeu-aubanArchitectureRaKernel1988].'' Substantial performance gain was achieved, a factor of 3 to 4.

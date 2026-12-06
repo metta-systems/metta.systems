@@ -2,7 +2,7 @@
 title "Thread migration vs Rendezvous"
 +++
 
-Source: [@fordEvolvingMachMigrating1993]
+Source: [@fordEvolvingMachMigrating1994]
 The key element of our design is decoupling of the thread abstraction into the execution context and the schedulable thread of control, consisting of a chain of contexts. A key element of our implementation is that threads are now "based" in the kernel, and temporarily make excursions into tasks via upcalls.
 
  * Thread - a sequential flow of control.
@@ -36,9 +36,9 @@ Activation represents:
 Activation is now exported to user-code as "thread".
 This is necessary to provide controllability and protection at the same time. "Thread" migrates between tasks and enters and leaves the kernel. "Activation", a user-mode part, remains permanently fixed to a particular task. Arbitrary control is permitted only on a specific activation, but not the thread as a whole.
 
-Clouds [16]
+Clouds [@dasguptaDesignImplementationClouds1990]
 
-"Scheduler activations"[1] - kernel threads with special support for user-level scheduling (primarily concerned with behavior of kernel threads within a PD, orthogonal to this paper). Theoretically could be combined in the same system.
+"Scheduler activations" [@andersonSchedulerActivationsEffective1992] - kernel threads with special support for user-level scheduling (primarily concerned with behavior of kernel threads within a PD, orthogonal to this paper). Theoretically could be combined in the same system.
 
 In an object-based environment, invocation of relatively fine-grained objects is prohibitively inefficient if all objects must be active.
 
@@ -46,13 +46,12 @@ In an object-based environment, invocation of relatively fine-grained objects is
 
 Termination mechanism used (splicing up activations at the point of termination and letting the upper half continue work, while the original thread returns to the previous activation) required careful planning of kernel data structures and locking mechanisms, in particular, the line between the kernel and glue code had to be defined precisely. Once worked out, this technique not only added additional controllability, but considerably simplified the implementation of control mechanisms in the kernel.
 
-temporary mapping [23]
+temporary mapping [@liedtkeImprovingIPCKernel1993]
 
-thread migrations to other nodes researched in depth in Alpha [11]
+thread migrations to other nodes researched in depth in Alpha [@clarkArchitecturalOverviewAlpha1992]
 
 #todo bibliography:
 
-[11] Raymond K. Clark, E. Douglas Jensen, and Franklin D. Reynolds. An architectural overview of the Alpha real-time distributed kernel. In Proc. of the USENIX Workshop on Micro-kernels and Other Kernel Architectures, pages 127-146, Seattle, WA, April 1992. **\[AlphaRtDistributedKernel.pdf]**
 
 ![what is wrong with threads](https://media.freefeed.net/attachments/f94fe45e-ba66-4394-8bfa-52b1b1292992.png)
 
