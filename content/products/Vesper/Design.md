@@ -30,23 +30,7 @@ system above it change policy without changing the kernel.
 There is one system call. A thread executes `SVC #0` with a key (a capability reference) in `x0`,
 an operation code in `x1` and up to six arguments in `x2`–`x7`; the kernel returns a status in
 `x0` and results in `x1` and `x2`. Everything the kernel can do is an operation on some kernel
-object, reached through a key:
-
-| Object | Operations |
-|---|---|
-| Untyped | Retype |
-| Key table | CopyDerive, Move, Delete, Revoke |
-| Thread | Return, Grant, Suspend, Resume, Retire |
-| Time | Split, Merge, Transfer, Query |
-| Scheduler | ShareRegion, ConfigureThread, StartThread, AssignRecord, BindEventCount, BindDispatcher, Dispatch, ConfigureActivation, ArmTimer, Adopt, MoveThread |
-| Invocation | Call, CallWithKey |
-| Notification | Signal, Await, Poll |
-| Event count | Advance, Await, Read |
-| Wait set | AddMember, UpdateMember, RemoveMember, Await |
-| IRQ control, IRQ handler | Issue; SetNotification, Clear, Ack, Retire, Query |
-| Address space | Activate, Bind, CreateInvocation, CreateStackPool, DestroyStackPool, Retire |
-| Frame, page table | Map, Unmap; cache maintenance on frames |
-| Debug console | Write |
+object, reached through a key.
 
 Frames, page tables, address spaces and ASID pools are architecture-specific types; the rest are
 common to all targets. New functionality means a new object type or operation, never a new

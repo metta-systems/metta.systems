@@ -65,23 +65,10 @@ for now and rejected by the nucleus.
 
 ## Kernel objects
 
-| Object | What it is |
-|---|---|
-| Untyped | Free memory, retyped into every other kind of object |
-| Key table | A component's capability table |
-| Thread | A thread of execution |
-| Time | A CPU time budget on one core |
-| Scheduler | Authority to act as a user-space scheduler |
-| Invocation | An entry point into another component, for protected procedure calls |
-| Notification | A coalescing signal, also used for interrupts |
-| Event count | A monotonic counter for flow control |
-| Wait set | Lets one thread wait on several notifications and event counts |
-| IRQ control, IRQ handler | Authority over interrupt lines, and one line bound to a notification |
-| Debug console | Text output for debugging, where policy allows it |
-| Frame, page table, address space, ASID pool | Architecture-specific memory and translation objects |
-
-The operations each one supports are listed under
-[design requirements](Design.md).
+Capabilities refer to kernel objects: untyped memory, key tables, threads, time, schedulers,
+invocations, notifications, event counts, wait sets, interrupt lines, frames and address spaces.
+What each one is and which operations it supports is described under
+[Kernel objects](Kernel-Objects.md).
 
 ## Creating objects
 
