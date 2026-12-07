@@ -20,3 +20,7 @@ Latest [Manual](http://sel4.systems/Info/Docs/seL4-manual-10.1.1-mcs.pdf).
 | Type of activity | Best-effort                                                          | Soft RT       | Hard RT                                                                                   |
 | ---------------- | -------------------------------------------------------------------- | ------------- | ----------------------------------------------------------------------------------------- |
 | Time sensitivity | time is fungible,<br>only the amount of time allocated has relevance | \<in between> | time is not fungible,<br>the time allocation has no value if it occurs after the deadline |
+
+RT-friendly scheduling in seL4:
+
+![seL4 Benno scheduling](../image/seL4-Benno-scheduling.png)
