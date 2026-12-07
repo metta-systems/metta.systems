@@ -1,6 +1,6 @@
 +++
 title "Translation Tables"
-weight 20
+weight 62
 +++
 
 Topic: How to achieve "universal" translation tables management.

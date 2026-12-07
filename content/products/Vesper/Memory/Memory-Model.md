@@ -1,6 +1,6 @@
 +++
 title "Memory Model"
-weight 10
+weight 61
 +++
 
 Vesper provides address spaces and the operations to map and unmap frames in them, through

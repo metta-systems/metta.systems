@@ -1,6 +1,6 @@
 +++
 title "Thread migration vs Rendezvous"
-weight 20
+weight 72
 +++
 
 Source: [@fordEvolvingMachMigrating1994]

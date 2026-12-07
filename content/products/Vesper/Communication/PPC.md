@@ -1,9 +1,9 @@
 +++
-title "Cross-Domain Communication (PPC)"
-weight 10
+title "Cross-Domain Communication"
+weight 71
 +++
 
-## Cross-Domain Communication (PPC)
+## Protected Procedure Calls
 
 Single address space enables zero-copy via shared buffers. No marshaling needed - just grant the capability.
 

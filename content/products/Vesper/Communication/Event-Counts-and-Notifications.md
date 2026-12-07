@@ -1,6 +1,6 @@
 +++
 title "Async Primitives: Notifications vs Event Counts"
-weight 40
+weight 74
 +++
 
 ## Async Primitives: Notifications vs Event Counts

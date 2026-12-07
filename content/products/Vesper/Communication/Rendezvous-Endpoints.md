@@ -1,6 +1,6 @@
 +++
 title "Rendezvous Endpoints"
-weight 70
+weight 77
 +++
 
 Describe a fully userspace rendezvous system built atop normal Invocations.

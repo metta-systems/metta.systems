@@ -1,6 +1,6 @@
 +++
 title "Memory Allocation"
-weight 30
+weight 63
 +++
 
 https://lib.rs/crates/ralloc - used in Redox
