@@ -207,4 +207,4 @@ thread continues to idle, but on the client’s original processor in the contex
 
 #### Fluke
 
-Utah-Mach. [@fordEvolvingMachMigrating1994] changed Mach IPC semantics to migrating RPC which is based on thread migration between address spaces, similar to the ''Clouds model [@bernabeu-aubanArchitectureRaKernel1988].'' Substantial performance gain was achieved, a factor of 3 to 4.
+Utah-Mach. [@fordEvolvingMachMigrating1994] changed Mach IPC semantics to migrating RPC which is based on thread migration between address spaces, similar to the "Clouds model" [@bernabeu-aubanArchitectureRaKernel1988]. Substantial performance gain was achieved, a factor of 3 to 4.
