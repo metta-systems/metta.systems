@@ -32,7 +32,7 @@ One approach to increasing the application of the PoLP in UNIX systems is to add
 
 ## Why Use a Capability-based System?
 
-Capability-based systems address the issues raised above of OS security. They are fundamentally implemented around the PoLP and around [confinement](http://research.microsoft.com/en-us/um/people/blampson/11-confinement/acrobat.pdf) – the ability to erect information flow barriers between different users/processes. Resource access and sharing must be tightly controlled according to specific, and restricting policies with a variety of desirable properties. This is one of the historical motivations of capability-based systems.
+Capability-based systems address the issues raised above of OS security. They are fundamentally implemented around the PoLP and around confinement [@lampsonNoteConfinementProblem1973] – the ability to erect information flow barriers between different users/processes. Resource access and sharing must be tightly controlled according to specific, and restricting policies with a variety of desirable properties. This is one of the historical motivations of capability-based systems.
 
 Capability-based systems address the issues around effectively harnessing system resources. They enable the safe and controlled access to resources that are very low-level. The expectation is that high-level abstractions such as processes, and UNIX-style mapping and unmapping are implemented in the system within the **components** via the low-level resource access. In this way, high-level abstractions are built on the those at a lower-level, which is often the foundation for good system design (see Hydra, above).
 

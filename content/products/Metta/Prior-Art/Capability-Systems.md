@@ -459,9 +459,8 @@ Capability allows execution of a particular call context. Some of the contexts a
     - [composite/capinv.c at ppos · gwsystems/composite](https://github.com/gwsystems/composite/blob/ppos/src/kernel/capinv.c)
 
 Original capabilities paper:
-- [Dennis And Van Horn](https://wiki.c2.com/?DennisAndVanHorn)
-
-![Programming semantics for multiprogrammed computations, J.Dennis and E.C. Van Horn.pdf](/doc/Programming-semantics-for-multiprogrammed-computations,-J.Dennis-and-E.C.-Van-Horn.pdf)
+- Programming Semantics for Multiprogrammed Computers [@dennisProgrammingSemanticsMultiprogrammed1966]
+- [Dennis And Van Horn](https://wiki.c2.com/?DennisAndVanHorn) on the C2 wiki
 
 - [KeyKOS Architecture-Major microkernel features](http://www.cap-lore.com/CapTheory/KK/Arch/Major.Micro.html)
 - [Differences Between Coyotos and EROS — A Quick Summary](https://web.archive.org/web/20160427231521/http://www.coyotos.org/docs/misc/eros-comparison.html)
@@ -470,4 +469,4 @@ Additional fast capability system papers about EROS (successor of KeyKOS):
 [EROS A Capability System]
 ![EROS A Capability System](/doc/EROS-A-Capability-System.pdf)
 
-![EROS A fast Capability System](/doc/EROS-A-fast-Capability-System.pdf)
+- EROS: A Fast Capability System [@shapiroEROSFastCapability1999]

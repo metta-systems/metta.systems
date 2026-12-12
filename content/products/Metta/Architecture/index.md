@@ -134,7 +134,7 @@ Components export functionality through one or more interfaces. Kernel and users
 
 Library components define the base substrate upon which the whole applications are built. Library components are real components and they export typed interfaces just like any other component does. Most library components are colocated into the same protection domain as the application using them.
 
-Dynamic loader (Sjofn), similar to [OMOS server](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.44.2856), is used to perform component relocation and linking. Employed memory and loading models allow to share code and static data between all domains efficiently.
+Dynamic loader (Sjofn), similar to OMOS server [@omos], is used to perform component relocation and linking. Employed memory and loading models allow to share code and static data between all domains efficiently.
 
 Meta-objects (in OMOS sense) are used to create generator interfaces which instantiate modules, used by application.
 
