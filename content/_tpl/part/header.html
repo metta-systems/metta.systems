@@ -1,5 +1,5 @@
 {% set here = page.url if page else "" %}
-<a class="brand" href="{{ url('/') }}">{% include "_tpl/part/brand_mark.html" %}<span>metta.systems</span></a>
+<a class="brand" href="{{ url('/') }}">{% include "_tpl/part/icon/brand_mark.html" %}<span>metta.systems</span></a>
 <nav class="site-nav" aria-label="Main navigation">
     <a href="{{ url('/') }}"{% if here == url('/') or here is startingwith(url('/products/index.md')) %} aria-current="true"{% endif %}>Products</a>
     <a href="{{ url('/journal/index.md') }}"{% if here is startingwith(url('/journal/index.md')) %} aria-current="true"{% endif %}>Journal</a>

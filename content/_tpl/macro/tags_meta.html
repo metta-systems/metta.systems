@@ -1,5 +1,5 @@
-{% macro tags_meta(_page) %}
-{% for tag in _page.tags | sort %}
+{% macro tags_meta(page) %}
+{% for tag in page.tags | sort %}
     <a class="label" href="{{ term_url("tags", tag) }}">{{ tag }}</a>
 {% endfor %}
 {% endmacro %}

@@ -91,12 +91,16 @@ h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-weight: 700; color: v
 .entry-list span { font-weight: var(--entry-weight); }
 .entry-list small { display: block; font-size: 14px; font-weight: 400; }
 .entry-list time { font-size: 15px; white-space: nowrap; }
+/* A section's pages: no icon, titles lined up with the section's title. */
+.entry-list ul { margin: 0; padding: 0; list-style: none; }
+.entry-list ul a { grid-template-columns: 1fr auto; padding-left: 42px; }
 .more-link { display: inline-block; margin: 16px 0 0; color: var(--link); font-weight: 600; }
 .more-link:hover { text-decoration: underline; }
 
 .columns { display: grid; gap: 36px; align-items: start; }
 .columns > * { min-width: 0; }
 aside .entry-list a { gap: 10px; font-size: 0.92em; }
+aside .entry-list ul a { padding-left: 36px; }
 aside .entry-list time { font-size: 14px; }
 .scenery { display: block; width: 100%; background: center bottom / cover no-repeat; }
 
@@ -140,6 +144,7 @@ page-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; ma
     post-header > column:last-child { text-align: left; }
     .post-toc { float: none; margin: 0 0 20px; }
     .entry-list a { gap: 10px; }
+    .entry-list ul a { padding-left: 36px; }
     .entry-list time { font-size: 13px; }
 }
 @media print {

@@ -1,13 +1,13 @@
 {% extends "products/Mimisbrunnr/_base.html" %}
+{% from "_tpl/macro/breadcrumbs.html" import breadcrumbs %}
 
-{% block title %}{% include "_tpl/part/document_title.html" %} &middot; Mímisbrunnr{% endblock title %}
+{% block title %}{{ page.title }} &middot; Mímisbrunnr{% endblock title %}
 
 {% block content %}
 <div class="band prose">
-    {% set product = page_by_path("/products/Mimisbrunnr/") %}
-    <nav class="document-trail" aria-label="Breadcrumb"><a href="{{ product.url }}">Mímisbrunnr</a> / {% include "_tpl/part/document_title.html" %}</nav>
+    {{ breadcrumbs(ancestors, page, "/products/Mimisbrunnr/") }}
     <article class="frame">
-        <h1 class="ruled">{% include "_tpl/part/document_title.html" %}</h1>
+        <h1 class="ruled">{{ page.title }}</h1>
         <div class="document-body">
         {% if page.description %}<p>{{ page.description }}</p>{% endif %}
         {{ content }}

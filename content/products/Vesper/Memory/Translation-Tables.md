@@ -166,7 +166,7 @@ Sv32 has 2 stages, Sv39 has 3 stages, Sv48 has 4 stages:
 
 ## MIPS mappings
 
-https://docs.rs/mips/0.2.1/mips/paging/index.html
+<https://docs.rs/mips/0.2.1/mips/paging/index.html>
 
 @sa [Mapper trait](https://docs.rs/mips/0.2.1/mips/paging/trait.Mapper.html)
 

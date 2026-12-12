@@ -1,4 +1,5 @@
 {% extends "products/Metta/_base.html" %}
+{% from "_tpl/macro/toc_children.html" import toc_children %}
 
 {% block title %}{{ page.title }}{% endblock title %}
 {% block body_class %}product-page metta-page has-scenery{% endblock body_class %}
@@ -28,7 +29,18 @@
 </section>
 
 <section class="band">
+  <div class="window">
+      <h2 class="window-tab">About</h2>
+      <div class="window-body">{{ content }}</div>
+  </div>
+</section>
+
+<section class="band">
     <div class="columns metta-columns">
+        <div class="window" id="documentation">
+            <h2 class="window-tab">In this section</h2>
+            <div class="window-body">{{ toc_children(children) }}</div>
+        </div>
         <div class="window" id="design">
             <h2 class="window-tab">System Design</h2>
             <div class="window-body system-design">
@@ -37,16 +49,8 @@
                 <div><b>Capabilities</b><small>(authority)</small></div><div><b>Objects</b><small>(resources)</small></div><div><b>Schedulers</b><small>(time, budget)</small></div>
             </div>
         </div>
-        <div class="window">
-            <h2 class="window-tab">In this section</h2>
-            <div class="window-body">{{ content }}</div>
-        </div>
     </div>
     <div class="columns metta-columns">
-        <div class="window" id="documentation">
-            <h2 class="window-tab">Documentation</h2>
-            <div class="window-body">{% include "_tpl/part/document_list.html" %}</div>
-        </div>
         <div><h2 class="ruled">From the Journal</h2>{% include "_tpl/part/journal_list.html" %}</div>
     </div>
 </section>

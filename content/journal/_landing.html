@@ -9,7 +9,7 @@
         <h1 class="ruled">Journal</h1>
         <ul class="entry-list">
         {% for post in paginator.items %}
-            <li><a href="{{ post.url }}">{% include "_tpl/part/entry_icon.html" %}<span>{{ post.title }}</span><time datetime="{{ post.date }}">{{ post.date | date("%b %d, %Y") }}</time></a></li>
+            <li><a href="{{ post.url }}">{% include "_tpl/part/icon/entry_icon.html" %}<span>{{ post.title }}</span><time datetime="{{ post.date }}">{{ post.date | date("%b %d, %Y") }}</time></a></li>
         {% endfor %}
         {# for post in paginator.items %}
           <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>

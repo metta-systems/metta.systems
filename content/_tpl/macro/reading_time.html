@@ -1,9 +1,9 @@
-{% macro reading_time(_post) %}
-    {% if _post.reading_time == 0 %}
+{% macro reading_time(page) %}
+    {% if page.reading_time == 0 %}
         less than a minute
-    {% elif _post.reading_time == 1 %}
+    {% elif page.reading_time == 1 %}
         about a minute
     {% else %}
-        {{ _post.reading_time }} minutes
+        {{ page.reading_time }} minutes
     {% endif %}
 {% endmacro %}

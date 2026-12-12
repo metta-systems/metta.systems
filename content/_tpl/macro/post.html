@@ -1,58 +1,36 @@
 {% from "_tpl/macro/post_meta.html" import post_meta %}
+{% from "_tpl/macro/toc.html" import toc %}
 {# `content`, `previous` and `next` are the page's own variables: a macro does not see the caller's. #}
-{% macro post_body(post, content, previous=none, next=none, link=false, read_more=false, toc_depth=0) %}
+{% macro post_body(_post, content, previous=none, next=none, link=false, read_more=false, toc_depth=0) %}
 
 <article{% if read_more %} class="post-preview"{% endif %}>
     <post-header>
         <column>
             {% if link %}
-            <h1 class="post-title"><a href="{{ post.url }}">{{ post.title }}</a></h1>
+            <h1 class="post-title"><a href="{{ _post.url }}">{{ _post.title }}</a></h1>
             {% else %}
-            <h1 class="post-title">{{ post.title }}</h1>
+            <h1 class="post-title">{{ _post.title }}</h1>
             {% endif %}
         </column>
         <column>
-            <span class="post-date">{{ post_meta(post) }}</span>
+            <span class="post-date">{{ post_meta(_post) }}</span>
         </column>
     </post-header>
-    {% if toc_depth > 0 %}
-    <div class="post-toc">
-        {% if post.toc %}
-            <ul>
-            {% for h1 in post.toc %}
-                <li>
-                    <a href="{{ h1.permalink }}">{{ h1.title }}</a>
-                    {% if toc_depth > 1 %}
-                    {% if h1.children %}
-                        <ul>
-                            {% for h2 in h1.children %}
-                                <li>
-                                    <a href="{{ h2.permalink }}">{{ h2.title }}</a>
-                                </li>
-                            {% endfor %}
-                        </ul>
-                    {% endif %}
-                    {% endif %}
-                </li>
-            {% endfor %}
-            </ul>
-        {% endif %}
-    </div>
-    {% endif %}
+    {{ toc(_post, toc_depth) }}
     <div class="post-body">
         {% if read_more %}
-            {% if post.summary %}
-            {{ post.summary }}
-            <a href="{{ post.url }}#continue-reading">Read more <i class="lni lni-arrow-right-circle"></i></a>
-            {% elif post.description %}
-            {{ post.description }}
-            <a href="{{ post.url }}">Read more <i class="lni lni-arrow-right-circle"></i></a>
+            {% if _post.summary %}
+            {{ _post.summary }}
+            <a href="{{ _post.url }}#continue-reading">Read more <i class="lni lni-arrow-right-circle"></i></a>
+            {% elif _post.description %}
+            {{ _post.description }}
+            <a href="{{ _post.url }}">Read more <i class="lni lni-arrow-right-circle"></i></a>
             {% else %}
             {{ content }}
             {% endif %}
         {% else %}
             {{ content }}
-            {% with page = post %}{% include "_tpl/part/references.html" %}{% endwith %}
+            {% with page = _post %}{% include "_tpl/part/references.html" %}{% endwith %}
         {% endif %}
     </div>
     {% if not read_more %}

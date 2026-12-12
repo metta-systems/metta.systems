@@ -1,0 +1,16 @@
+{% macro toc_children(children) %}
+<ul class="entry-list">
+{% for entry in children %}
+    <li><a href="{{ entry.url }}">{% include "_tpl/part/icon/entry_icon.html" %}<span>{{ entry.title }}{% if entry.description %}<small>{{ entry.description }}</small>{% endif %}</span></a>
+    {% if entry.source is endingwith("/index.md") %}
+        <ul>
+        {% set section = entry %}
+        {% for entry in children_of(section) %}
+        <li><a href="{{ entry.url }}"><span>{{ entry.title }}</span></a></li>
+        {% endfor %}
+        </ul>
+    {% endif %}
+    </li>
+{% endfor %}
+</ul>
+{% endmacro %}

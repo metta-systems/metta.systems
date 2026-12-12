@@ -1,0 +1,10 @@
+{# Trail down from `root` to the current page. #}
+{% macro breadcrumbs(ancestors, page, root) %}
+{% set root_url = page_by_path(root).url %}
+<nav class="document-trail" aria-label="Breadcrumb">
+    {%- for ancestor in ancestors if ancestor.url is startingwith(root_url) -%}
+    <a href="{{ ancestor.url }}">{{ ancestor.title }}</a> /
+    {% endfor -%}
+    <span aria-current="page">{{ page.title }}</span>
+</nav>
+{% endmacro %}

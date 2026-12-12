@@ -1,7 +1,22 @@
 {% macro toc(page, depth) %}
-{% if page.toc %}<div class="post-toc"><ul>
-{% for h1 in page.toc %}<li><a href="{{ h1.permalink }}">{{ h1.title }}</a>
-  {% if depth > 1 and h1.children %}<ul>{% for h2 in h1.children %}<li><a href="{{ h2.permalink }}">{{ h2.title }}</a></li>{% endfor %}</ul>{% endif %}
-</li>{% endfor %}
-</ul></div>{% endif %}
+{% if page.toc and depth > 0 %}
+<div class="post-toc">
+    <ul>
+        {% for h1 in page.toc %}
+        <li>
+            <a href="{{ h1.permalink }}">{{ h1.title }}</a>
+            {% if depth > 1 and h1.children %}
+            <ul>
+                {% for h2 in h1.children %}
+                <li>
+                    <a href="{{ h2.permalink }}">{{ h2.title }}</a>
+                </li>
+                {% endfor %}
+            </ul>
+            {% endif %}
+        </li>
+        {% endfor %}
+    </ul>
+</div>
+{% endif %}
 {% endmacro %}
