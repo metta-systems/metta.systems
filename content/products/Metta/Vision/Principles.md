@@ -1,5 +1,6 @@
 +++
 title "Principles"
+weight 3
 +++
 
  * Efficiency: Multiple tasks efficiently operating on audio and video data (or any other data streams f.ex. network traffic) in realtime.

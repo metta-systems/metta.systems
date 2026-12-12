@@ -1,9 +1,7 @@
 +++
 title "Vision"
 weight 1
+layout "_subsection.html"
 +++
 
-Goals
-Manifest
-Principles
-Contexts and Modalities
+Overall vision direction as a multipurpose network oriented distributed personal OS.

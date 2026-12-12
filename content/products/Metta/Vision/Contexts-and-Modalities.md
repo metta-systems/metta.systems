@@ -1,5 +1,6 @@
 +++
 title "Contexts and Modalities"
+weight 4
 +++
 
 Central to your workflow are modalities, or contexts. We'll call your current context the "focus context" or simply your focus. Managing the foci efficiently is what makes Metta worthwhile.

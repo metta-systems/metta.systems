@@ -3,6 +3,7 @@ title "Manifesto"
 date "2014-01-15"
 tags "metta"
 aliases "/misc/manifesto/"
+weight 2
 +++
 ### Metta
 

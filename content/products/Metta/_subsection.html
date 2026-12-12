@@ -1,0 +1,18 @@
+{% extends "products/Metta/_base.html" %}
+{% from "_tpl/macro/breadcrumbs.html" import breadcrumbs %}
+{% from "_tpl/macro/toc_children.html" import toc_children %}
+
+{% block title %}{{ page.title }} &middot; Mettā{% endblock title %}
+
+{% block content %}
+<div class="band prose">
+    {{ breadcrumbs(ancestors, page, "/products/Metta/") }}
+    <article class="window">
+        <h1 class="window-tab">{{ page.title }}</h1>
+        {% if content %}
+        <div class="window-body">{{ content }}</div>
+        {% endif %}
+        <div class="window-body">{{ toc_children(children) }}</div>
+    </article>
+</div>
+{% endblock content %}

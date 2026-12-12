@@ -1,5 +1,6 @@
 +++
 title "Goals"
+weight 1
 +++
 
 My goal is to make Mettā the platform for social, efficient and fun life on the internet. I call such internet egocentric, because it revolves around your needs and desires. It's not about corporations and websites, it's about your personality, you creating and sharing with your friends and colleagues.
